@@ -1,11 +1,13 @@
-Ce wiki est un template qui vous est proposé afin de réaliser le wiki documentant votre projet pour le cours Admin II.  
-
 # Accueil
 
 ## Informations sur le groupe
 
-* Membres du groupe
-* Lien vers le Docker Hub
+### Membres du groupe  
+- Louis De Wilde  
+- Tommy Riquet  
+- Quentin Roeland  
+
+### Lien vers le Docker Hub
 
 ## Répartition des tâches
 
