@@ -1,12 +1,30 @@
 * [[Schéma WoodyToys]]
 
-# Service A
+# Service DNS
 * [[Analyse service A]]
 * [[Etat des configurations du service A]]
 * [[Documentation du service A]]
 * [[Sécurisation du service A]]
 
-# Service B 
+# Service Web
+* [[Analyse service B]]
+* [[Etat des configurations du service B]]
+* [[Documentation du service B]]
+* [[Sécurisation du service B]]
+
+# Service Internes
+* [[Analyse service B]]
+* [[Etat des configurations du service B]]
+* [[Documentation du service B]]
+* [[Sécurisation du service B]]
+
+# Service Mail
+* [[Analyse service B]]
+* [[Etat des configurations du service B]]
+* [[Documentation du service B]]
+* [[Sécurisation du service B]]
+
+# Service VOIP
 * [[Analyse service B]]
 * [[Etat des configurations du service B]]
 * [[Documentation du service B]]
