@@ -7,10 +7,10 @@
 * [[Sécurisation du service A]]
 
 # Service B 
-* Analyse service B
-* Etat des configurations du service B
-* Documentation du service B
-* Sécurisation du service B
+* [[Analyse service B]]
+* [[Etat des configurations du service B]]
+* [[Documentation du service B]]
+* [[Sécurisation du service B]]
 
 # Prototype
 
