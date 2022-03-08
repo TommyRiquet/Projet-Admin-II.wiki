@@ -15,9 +15,9 @@
 
 |   | DNS  | Web  | Services internes  | Mail  | VoIP  | Prototype   |
 |---|---|---|---|---|---|---|
-| **Analyse**  | <nom étudiant>  | <nom étudiant>  | <nom étudiant>  | <nom étudiant>  | <nom étudiant>  | <nom étudiant>  |
-| **Configuration**  |   |   |   |   |   |   |
-| **Documentation**  |   |   |   |   |   |   |
+| **Analyse**  | Quentin  | Tommy  | Louis  | Louis  | Tommy  | Quentin  |
+| **Configuration**  |  Tommy | Quentin  | Quentin  | Tommy  |  Louis |  Louis |
+| **Documentation**  | Louis  |  Louis |  Tommy |  Quentin |  Quentin |  Tommy |
 | **Sécurisation**  |   |   |   |   |   |   |
 
 
