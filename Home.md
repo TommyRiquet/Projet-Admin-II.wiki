@@ -2,8 +2,7 @@
 
 ## Informations sur le groupe
 
-### Membres du groupe  
-- Louis De Wilde (MES)  
+### Membres du groupe   
 - Tommy Riquet  
 - Quentin Roeland  
 
