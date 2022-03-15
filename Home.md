@@ -14,9 +14,9 @@
 
 |   | DNS  | Web  | Services internes  | Mail  | VoIP  | Prototype   |
 |---|---|---|---|---|---|---|
-| **Analyse**  | Quentin  | Tommy  | Louis  | Louis  | Tommy  | Quentin  |
-| **Configuration**  |  Tommy | Quentin  | Quentin  | Tommy  |  Louis |  Louis |
-| **Documentation**  | Louis  |  Louis |  Tommy |  Quentin |  Quentin |  Tommy |
+| **Analyse**  | Quentin  | Tommy  | |   | Tommy  | Quentin  |
+| **Configuration**  |  Tommy | Quentin  | Quentin  | Tommy  |   |   |
+| **Documentation**  |   |   |  Tommy |  Quentin |  Quentin |  Tommy |
 | **Sécurisation**  |   |   |   |   |   |   |
 
 
