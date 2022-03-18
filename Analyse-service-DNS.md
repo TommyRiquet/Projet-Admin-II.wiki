@@ -26,8 +26,7 @@ Le client a aussi besoin d'un résolveur, donc d'un DNS Externe qui se chargera 
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à l'analyse, nous préconisons la solution du NAS parce que <argument 1> et <argument 2>.  Le modèle XX avec des disques durs YY paraît particulièrement adapté au client parce que <argument 3> et <argument 4>.  Le NAS possède en plus un serveur web permettant de consulter les photos depuis l'extérieur du réseau domestique du client.  (etc.) 
-
+Suite à notre analyse des différentes solutions envisagée, nous avons choisi de garder BIND9. Ce dernier nous permet toutes les utilisation dont nous avons besoin pour le DNS, c'est à dire un SOA interne et externe mais aussi un résolveur. De plus il est sécuriser 
 
 ## Eléments de configuration
 
