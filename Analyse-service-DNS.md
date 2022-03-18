@@ -7,8 +7,6 @@ Le client a aussi besoin d'un résolveur, donc d'un DNS Externe qui se chargera 
 
 # Identification et comparaison des solutions possibles
 
-Par ex : 
-
 ## Descriptif des solutions possibles
 - A. BIND9 : BIND est le plus utilisé , 79% des serveurs en 2008 d'après Wikipedia, BIND9 est la dernière version de celui-ci 
 - B. Microsoft DNS : Service DNS de Microsoft 
