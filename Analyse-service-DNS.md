@@ -26,12 +26,13 @@ Le client a aussi besoin d'un résolveur, donc d'un DNS Externe qui se chargera 
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à notre analyse des différentes solutions envisagée, nous avons choisi de garder BIND9. Ce dernier nous permet toutes les utilisation dont nous avons besoin pour le DNS, c'est à dire un SOA interne et externe mais aussi un résolveur. De plus il est sécuriser 
+Suite à notre analyse des différentes solutions envisagées, nous avons choisi de garder BIND9. Ce dernier nous permet toutes les utilisations dont nous avons besoin pour le DNS, c'est à dire un SOA interne et externe mais aussi un résolveur. De plus il est sécurisé 
 
 ## Eléments de configuration
 
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
 
 
-- [x] Sur le Server DNS, installer la configuration DNS 
+- [x] Faites un `docker build . -t dns`,pour créer l'image 
+- [X] Lancez votre image avec `docker run dns`
 
