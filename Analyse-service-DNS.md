@@ -18,12 +18,12 @@ Par ex :
 
 ## Comparatif (non finalisé)
 
-| Solution |  Sécurité	|   Utilisation	|  Avantage 	|   Inconvénient |
-|---   |---	|---	|---	|---	|
-| A     |   - ACL<br>-Chroot<br>-Setuid<br>-Dynamic Update Security	|   	|   -Le plus utilisé<br>-Facile d'utilisation	|   -Lourd	|
-| B  	|   	|   	|   	|   <br>-sous Windows Server	|
-| C  	|   	|   	|   -Hyper léger<br>-sous Linux	|   	|
-| D  	|   -SecureOS kernel<br>-Service DNS Guard	|   	|   -Orienté séciruté	|   -Difficile d'implémenter	|
+| Solution |  Sécurité	|   Avantage 	|   Inconvénient |
+|---   |---	|---	|---	|
+| A     |   - ACL<br>-Chroot<br>-Setuid<br>-Dynamic Update Security|   -Le plus utilisé<br>-Facile d'utilisation	|   -Lourd	|
+| B  	|  -Microsoft defender<br>	|  -mise a jours rapide<br>-grosse équipe	|   -sous Windows Server<br>	|
+| C  	|   	|   -Hyper léger<br>-sous Linux	|   -très vulnérable<br>	|
+| D  	|   -SecureOS kernel<br>-Service DNS Guard	|   -Orienté séciruté	|   -Difficile d'implémenter	|
 
 
 ## Choix, descriptif précis et justification de la solution
