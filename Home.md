@@ -14,10 +14,10 @@
 
 |   | DNS  | Web  | Services internes  | Mail  | VoIP  | Prototype   |
 |---|---|---|---|---|---|---|
-| **Analyse**  | Quentin  | Tommy  | |   | Tommy  | Quentin  |
+| **Analyse**  | Quentin  | Tommy  | Tommy | Quentin  |  | |
 | **Configuration**  |  Tommy | Quentin  | Quentin  | Tommy  |   |   |
-| **Documentation**  |   |   |  Tommy |  Quentin |  Quentin |  Tommy |
-| **Sécurisation**  |   |   |   |   |   |   |
+| **Documentation**  |  Quentin | Tommy  |  Tommy |  Quentin |  | |
+| **Sécurisation**  |  Tommy | Quentin  | Quentin  |  Tommy |   |   |
 
 
 ## Plan de travail
