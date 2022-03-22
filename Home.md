@@ -5,6 +5,7 @@
 ### Membres du groupe   
 - Tommy Riquet  
 - Quentin Roeland  
+- Louis De Wilde
 
 ### Lien vers le Docker Hub
 
@@ -14,10 +15,10 @@
 
 |   | DNS  | Web  | Services internes  | Mail  | VoIP  | Prototype   |
 |---|---|---|---|---|---|---|
-| **Analyse**  | Quentin  | Tommy  | Tommy | Quentin  |  | |
-| **Configuration**  |  Tommy | Quentin  | Quentin  | Tommy  |   |   |
-| **Documentation**  |  Quentin | Tommy  |  Tommy |  Quentin |  | |
-| **Sécurisation**  |  Tommy | Quentin  | Quentin  |  Tommy |   |   |
+| **Analyse**  | Quentin  | Tommy  | Tommy |  Quentin | Louis | Louis |
+| **Configuration**  |  Tommy | Louis  | Quentin  | Louis  |  Tommy |  Quentin  |
+| **Documentation**  |  Louis |  Tommy |  Louis |  Quentin | Quentin | Tommy |
+| **Sécurisation**  |  Quentin | Louis  | Tommy |  Tommy |  Louis |  Quentin |
 
 
 ## Plan de travail
