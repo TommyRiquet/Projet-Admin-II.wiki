@@ -33,6 +33,9 @@ Suite à notre analyse des différentes solutions envisagées, nous avons choisi
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
 
 
-- [x] Faites un `docker build . -t dns`,pour créer l'image 
-- [X] Lancez votre image avec `docker run dns`
+- [X] Configurer les options dans `config/named.conf.options`  
+- [X] Configurer les RR dans `config/db.l2-7.ephec-ti.be`  
+- [X] Ajouter la zone `l2-7.ephec-ti.be` dans `config/named.conf.local`
+- [X] Créer un container Docker pour le service DNS sur base du Dockerfile  
+- [X] Lancer le Container Docker en spécifiant les ports tcp et udp  
 
