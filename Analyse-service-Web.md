@@ -3,8 +3,8 @@
 Le client présente quelques besoins techniques dans le cahier de charges:  
 - 3 site webs :  
 1.Un portail Web public pour les visiteurs  
-2.Un site de vente en ligne pour les revendeurs B2B
-3.Un Intranet pour les employés au sein de l'entreprise  
+2.Un site de vente en ligne pour les revendeurs B2B  
+3.Un Intranet pour les employés au sein de l'entreprise    
 - Site statique en HTML/CSS et dynamique en PHP/MySQL  
 - Une DB pour contenir les données du site de vente ( clients, commandes, livraison, etc...)
 - Un protocole qui permet aux différents sites web d'être sécurisés
