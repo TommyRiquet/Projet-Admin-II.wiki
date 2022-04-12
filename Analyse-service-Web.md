@@ -1,3 +1,9 @@
+# Analyse du service Web
+
+Responsable : [Tommy Riquet](https://github.com/TommyRiquet)
+
+Statut de l'étape : en cours de réalisation  
+
 # Besoins techniques
 
 Le client présente quelques besoins techniques dans le cahier de charges:  
