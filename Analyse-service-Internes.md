@@ -8,35 +8,19 @@ Statut de l'étape : Pas commencée
 
 - SOA Interne
 - Résolveur Interne
-- Serveur web Interne ERP
 - [Schéma d'addressage](https://github.com/TommyRiquet/Projet-Admin-II/wiki/Sch%C3%A9ma-WoodyToys)
 
 ## Identification et comparaison des solutions possibles
 
-### SOA / Résolveur Interne
-#### Descriptif des solutions possibles
+### Résolveur Interne
+#### Comparatif des solutions possibles 
 
-
-#### Comparatif
-
-| Solution |  Disponibilité	|  Configuration  |  Prix  |  Performance  |
-|---   |---	|---	|---	|---	|
-| A     |   	|   |   |   |
-| B  	|       |   |   |   |
-| C  	|       |   |   |   | 
-
-
-### Serveur web ERP Interne 
-#### Descriptif des solutions possibles
-
-
-#### Comparatif
-
-| Solution |  Disponibilité	|  Configuration  |  Prix  |  Performance  |
-|---   |---	|---	|---	|---	|
-| A     |   |   |   |   |
-| B  	|   |   |   |   |
-| C  	|   |   |   |   | 
+| Solution |  Sécurité	|  Fonction(s)  |  Prix  | 
+|---   |---	|---	|---	|
+| BIND9     |   DNSSEC	|  SOA Externe et Interne, Résolveur |  Gratuit  | 
+| Microsoft DNS  |   DNSSEC    |  SOA Externe et Interne, Résolveur |  Payant | 
+| DnsMasq  	|    DNSSEC   |  Résolveur |  Gratuit  | 
+| Secure64 DNS |   DNSSEC    |  SOA Externe et Interne |  Payant |
 
 
 Lister les candidats répondant aux besoins techniques.  Décrire leurs spécificités, et les comparant sur base d'éléments étayés par des sources fiables (ex : si vous indiquez que tel logiciel est plus rapide que tel autre, fournissez une référence vers un benchmark comparatif). 
@@ -47,9 +31,12 @@ Parmi les candidats identifiés plus haut, présenter celui qui a été choisi. 
 
 ## Schéma du réseau WoodyToys
 
-<Lien permettant l'affichage du schéma global>
+![schéma architecture réseau WoodyToys](https://user-images.githubusercontent.com/71312500/162999577-53557f1c-b9e3-4766-8dcc-a8b976d2e311.png)
 
-Présenter et justifier l'agencement des éléments de ce service spécifique dans le schéma réseau global de l'infrastructure telle qu'elle pourrait être déployée dans l'entreprise.  
+Ce schéma est divisé en 3 zones ;  
+-La DMZ (Demilitarized Zone) composé des services accessible de l'extérieur et l'intérieur du réseau  
+-La Zone Interne composé des services internes du réseau  
+-Le Lan composé des différents postes clients  
 
 
 ## Liste des tâches
