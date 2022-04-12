@@ -1,12 +1,13 @@
 # Analyse du service Mail
 
-Responsable : [nom de l'étudiant]
-
-Statut de l'étape : Pas commencée / en cours de réalisation / en cours d'évaluation / validée
-
 ## Besoins techniques 
 
-Au départ du cahier des charges, lister les éléments qu'il faudra mettre en place (ex : serveur de fichier, base de données, ...).  Ces éléments doivent être génériques et ne pas encore identifier de solution précise (par ex.  ne pas mentionner à ce stade que vous allez déployer une DB MySQL) 
+Sur base du cahier des charges, on en déduit que le client voudrait fournir a tout ses employés un adresse mail au format spécifique  nom.prenom@woodytoys.be. Il souhaite également des adresse générique qui redirige vers certain domaine de l'entreprise telle que contact@woodytoys.be qui redirige vers le secrétariat et b2b@woodytoys.be qui redirige vers les commerciaux.
+
+### demande particulière 
+
+- Les employés doivent posséder un client mail classique et non un webmail pour pouvoir envoyer et consulter les mail dans l'entreprise.
+- Les adresses mail doivent être accessible a tout moment et a n'importe quel endroit 
 
 ## Identification et comparaison des solutions possibles
 
