@@ -1,3 +1,3 @@
 
-![schéma architecture réseau WoodyToys](https://user-images.githubusercontent.com/71373028/161580462-536f645c-468f-488f-8d7c-4089bb0ed18f.jpg)
+![schéma architecture réseau WoodyToys](https://user-images.githubusercontent.com/71312500/162999577-53557f1c-b9e3-4766-8dcc-a8b976d2e311.png)
 
