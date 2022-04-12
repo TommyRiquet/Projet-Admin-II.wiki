@@ -16,7 +16,7 @@ Ils ont organisés de la manière suivante :
 
 ## Procédure en cas d'ajout d'une nouvelle page web
 
-<Liste des commandes avec explication de chaque étape>
+ajouter le record dans le fichier DNS/conf/db.l2-7.ephec-ti.be et recrée l'image puis relancer le container 
 
 # Troubleshooting
 
@@ -25,13 +25,13 @@ Ils ont organisés de la manière suivante :
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
 - Logs : Fichiers /X/Y/logs.log
-- Procédure de test 1 : Taper la commande "...." pour tester la joignabilité du service.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
-- Procédure de test 2 : Taper la commande "...." pour tester si le service répond XX à une requête YY.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
+- Procédure de test 1 : nslookup <nom de domaine>
+- Procédure de test 2 : dig [server] [name] [type]
 
 ## Erreurs fréquentes
 
 - Oubli de la configuration des ports UDP => le service n'est pas joignable
-- Permissions incorrectes sur le fichier XXX  => La page demandée ne s'affiche pas
+- Mauvais mapping de port a l'execution du container  => le service n'est pas joignable
 
 
 
