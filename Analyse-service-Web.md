@@ -26,8 +26,8 @@ Le client présente quelques besoins techniques dans le cahier de charges:
 
 ## Choix, descriptif précis et justification de la solution
 
-#### Serveur NGINX HTTPS
-Suite à l'analyse, nous avons décidé d'utiliser NGINX avec un Protocol HTTPS 
+#### Serveur Apache HTTPS
+Suite à l'analyse, nous avons décidé d'utiliser Apache avec un Protocol HTTPS 
 
 
 ## Eléments de configuration
