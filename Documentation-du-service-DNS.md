@@ -11,8 +11,7 @@ Ils ont organisés de la manière suivante :
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
- -# apt update && apt upgrade -y 
-
+ recrée l'image et relancer le service
 
 ## Procédure en cas d'ajout d'un record
 
