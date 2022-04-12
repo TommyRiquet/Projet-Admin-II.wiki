@@ -39,3 +39,16 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 - [X] Créer un container Docker pour le service DNS sur base du Dockerfile  
 - [X] Lancer le Container Docker en spécifiant les ports tcp et udp  
 
+## Source 
+
+- https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software 
+- //BIND//
+- https://en.wikipedia.org/wiki/BIND
+- https://bind9.readthedocs.io/en/latest/security.html#dynamic-update-security
+- //Dnsmasq//
+- https://en.wikipedia.org/wiki/Dnsmasq
+- https://unit42.paloaltonetworks.com/overview-of-dnsmasq-vulnerabilities-the-dangers-of-dns-cache-poisoning/
+- //Secure64//
+- https://en.wikipedia.org/wiki/Secure64_Software
+- //Microsoft_DNS//
+- https://en.wikipedia.org/wiki/Microsoft_DNS
