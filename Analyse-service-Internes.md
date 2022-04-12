@@ -1,14 +1,43 @@
 # Analyse du service Internes
 
-Responsable : [nom de l'étudiant]
+Responsable : [Tommy Riquet](https://github.com/TommyRiquet)
 
-Statut de l'étape : Pas commencée / en cours de réalisation / en cours d'évaluation / validée
+Statut de l'étape : Pas commencée
 
 ## Besoins techniques 
 
-Au départ du cahier des charges, lister les éléments qu'il faudra mettre en place (ex : serveur de fichier, base de données, ...).  Ces éléments doivent être génériques et ne pas encore identifier de solution précise (par ex.  ne pas mentionner à ce stade que vous allez déployer une DB MySQL) 
+- SOA Interne
+- Résolveur Interne
+- Serveur web Interne ERP
+- [Schéma d'addressage](https://github.com/TommyRiquet/Projet-Admin-II/wiki/Sch%C3%A9ma-WoodyToys)
 
 ## Identification et comparaison des solutions possibles
+
+### SOA / Résolveur Interne
+#### Descriptif des solutions possibles
+
+
+#### Comparatif
+
+| Solution |  Disponibilité	|  Configuration  |  Prix  |  Performance  |
+|---   |---	|---	|---	|---	|
+| A     |   	|   |   |   |
+| B  	|       |   |   |   |
+| C  	|       |   |   |   | 
+
+
+### Serveur web ERP Interne 
+#### Descriptif des solutions possibles
+
+
+#### Comparatif
+
+| Solution |  Disponibilité	|  Configuration  |  Prix  |  Performance  |
+|---   |---	|---	|---	|---	|
+| A     |   |   |   |   |
+| B  	|   |   |   |   |
+| C  	|   |   |   |   | 
+
 
 Lister les candidats répondant aux besoins techniques.  Décrire leurs spécificités, et les comparant sur base d'éléments étayés par des sources fiables (ex : si vous indiquez que tel logiciel est plus rapide que tel autre, fournissez une référence vers un benchmark comparatif). 
 
