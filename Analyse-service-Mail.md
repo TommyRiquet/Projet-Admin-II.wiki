@@ -30,16 +30,15 @@ Sur base du cahier des charges, on en déduit que le client voudrait fournir a t
 
 ## Choix et justification d'une solution
 
-postfix
+### Postfix : 
+Ce service est assez complet, il a une architecture orienté sécurité et permet l'ajout d'un antispam. De plus, la communauté autour de ce service est très active et la documentation est bien fournie. Postfix sera associer a Dovecot pour la réception et la gestion des mails avec POP/IMAP car Dovecot est le meilleur sereur pour ca et possède également une forte documentation.
 
 ## Liste des tâches
 
-Présentation des tâches à effectuer pour configurer le service.  Le responsable de la configuration coche les cases réalisées au fur et à mesure de l'avancement.  
-
-Ex : 
-
-- [] Installer le serveur, 
-- [] Limiter les requêtes aux clients internes
-- [] Ecrire le fichier de zone
-- [] Connecter la base de données au serveur web
-- [] ... 
+- [x] Installation du serveur SMTP avec Postfix
+- [x] Installation du serveur POP/IMAP avec Dovecot
+- [x] Définition du nom de domaine
+- [x] Attribution des adresses mail aux employés
+- [x] Stocker les identifiants des employés dans la base de données
+- [x]Les boites mails sont consultables depuis le serveur, l'entreprise et l'extérieur
+- [x] On peut envoyer un mail depuis l'entreprise vers n'importe ou et inversément
