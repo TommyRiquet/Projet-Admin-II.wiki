@@ -13,7 +13,7 @@ Le client présente quelques besoins techniques dans le cahier de charges:
 
 ## Descriptif des solutions possibles
 - A. Apache : le web server le plus populaire   
-- B. NGINX : server web open source
+- B. NGINX : server web open source  
 - C. ISS : server web de Microsoft
 
 ## Comparatif
@@ -21,13 +21,13 @@ Le client présente quelques besoins techniques dans le cahier de charges:
 | Solution |  Disponibilité	|  Configuration  |  Prix  |  Performance  |
 |---   |---	|---	|---	|---	|
 | A     |   Unix et Windows	|   Modulaire	|   Gratuit	|   Stable et sécurisé	|
-| B  	|   Unix et Windows	|   Facile mais pas modulaire	|   Gratuit	|   Très bonne performance	|
+| B  	|   Unix et Windows	|   Facile mais moins modulaire	|   Gratuit	|   Très bonne performance	|
 | C  	|   Windows |   Limité	|   Payant 	|  Modéré  | 
 
 ## Choix, descriptif précis et justification de la solution
 
-#### Serveur APACHE HTTPS
-Suite à l'analyse, nous avons décidé d'utiliser APACHE avec un Protocol HTTPS 
+#### Serveur NGINX HTTPS
+Suite à l'analyse, nous avons décidé d'utiliser NGINX avec un Protocol HTTPS 
 
 
 ## Eléments de configuration
