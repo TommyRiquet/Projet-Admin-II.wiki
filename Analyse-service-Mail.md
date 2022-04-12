@@ -21,16 +21,16 @@ Sur base du cahier des charges, on en déduit que le client voudrait fournir a t
 
 - Dovecot: Serveur POP/IMAP destiné a la gestion et a la récupération de mail sur les système Linux et axer sur la sécurité. Il utilise pour ca configuration les formats mail mbox et Maildir.
 
+### Comparatif 
+| Solution | Avantage | Inconvénient | Sécurité |
+|---|---|---|---|
+| Exim| - configuration flexible | - considérer comme peu sécuriser | - antispam |
+| Postfix | - compatible sendmail - beaucoup de paramètre - grande capacité sur les files d'attente - compatible Dovecot | - difficulté de configuration en fonction de la machine client | - architecture sécuriser - antispam possible à installé |
+| Sendmail | -portable - flexible | - difficile à personnaliser - sécurité critiqué - lenteur et maintenance difficile | - sécurité inadéquate |
+
 ## Choix et justification d'une solution
 
-Parmi les candidats identifiés plus haut, présenter celui qui a été choisi.  Indiquez quels éléments ont permis de sélectionner cette solution particulière, et mettez en avant en quoi elle convient spécifiquement au besoin client.  
-
-## Schéma du réseau WoodyToys
-
-<Lien permettant l'affichage du schéma global>
-
-Présenter et justifier l'agencement des éléments de ce service spécifique dans le schéma réseau global de l'infrastructure telle qu'elle pourrait être déployée dans l'entreprise.  
-
+postfix
 
 ## Liste des tâches
 
