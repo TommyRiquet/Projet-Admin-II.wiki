@@ -14,7 +14,7 @@ Ils ont organisés de la manière suivante :
  -# apt update && apt upgrade -y 
 
 
-## Procédure en cas d'ajout d'une nouvelle page web
+## Procédure en cas d'ajout d'un record
 
 ajouter le record dans le fichier DNS/conf/db.l2-7.ephec-ti.be et recrée l'image puis relancer le container 
 
