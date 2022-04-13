@@ -36,20 +36,20 @@ Présenter et justifier l'agencement des éléments de ce service spécifique da
 Présentation des tâches à effectuer pour configurer le service.  Le responsable de la configuration coche les cases réalisées au fur et à mesure de l'avancement.  
 
 En Interne : 
--[] Chaque employé a à disposition un identifiant SIP et possède une boite vocale.
+-[ ] Chaque employé a à disposition un identifiant SIP et possède une boite vocale.
 
--[] La communication entre services est fonctionnelle.
+-[ ] La communication entre services est fonctionnelle.
 
--[] Le directeur et la secrétaire peuvent appeler n'importe quel employé.
+-[ ] Le directeur et la secrétaire peuvent appeler n'importe quel employé.
 
--[] Le service comptable doit disposer d'un numéro unique.
+-[ ] Le service comptable doit disposer d'un numéro unique.
 
--[] Les appels extérieurs sont redirigés vers la secrétaire.
+-[ ] Les appels extérieurs sont redirigés vers la secrétaire.
 
--[] Les appels vers la dirrection son rediriger vers la secrétaire.
+-[ ] Les appels vers la dirrection son rediriger vers la secrétaire.
 
 En externe :
--[] L'entreprise a l'adresse « contact@l2-5.ephec-ti.be » comme identifiant SIP publique et permet la communication avec n'importe adresse SIP publique.
+-[ ] L'entreprise a l'adresse « contact@l2-5.ephec-ti.be » comme identifiant SIP publique et permet la communication avec n'importe adresse SIP publique.
 
--[] Le directeur, la secrétaire, les services commerciaux et comptables doivent pouvoir joindre l'extérieur.
+-[ ] Le directeur, la secrétaire, les services commerciaux et comptables doivent pouvoir joindre l'extérieur.
 
