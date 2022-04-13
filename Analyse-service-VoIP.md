@@ -1,21 +1,29 @@
 # Analyse du service VoIP
 
-Responsable : [nom de l'étudiant]
+Responsable : [Louis]
 
-Statut de l'étape : Pas commencée / en cours de réalisation / en cours d'évaluation / validée
+Statut de l'étape : En cours
 
 ## Besoins techniques 
-
-Au départ du cahier des charges, lister les éléments qu'il faudra mettre en place (ex : serveur de fichier, base de données, ...).  Ces éléments doivent être génériques et ne pas encore identifier de solution précise (par ex.  ne pas mentionner à ce stade que vous allez déployer une DB MySQL) 
+* Un serveur VoIP.
+* Un plan d'adressage en téléphonie IP.
+* Communication internes et externes vers l'entreprise à partir de tout type de terminal (Ordinateur, Téléphone,..).
+* Une boite a message vocaux est disponible.
+* Le plan d'addressage dois permetre la fussion du reseau avec celui d'une entreprise concurente rachtée sans demander de modification.
+* possiblilitée d'ajouter des fonctionnalités supplémentaires comme de la vidéoconférence et permettre la communication à partir d'un téléphone ou d'une passerelle SIP vers la téléphonie traditionnelle.
 
 ## Identification et comparaison des solutions possibles
 
 Lister les candidats répondant aux besoins techniques.  Décrire leurs spécificités, et les comparant sur base d'éléments étayés par des sources fiables (ex : si vous indiquez que tel logiciel est plus rapide que tel autre, fournissez une référence vers un benchmark comparatif). 
 
 ## Choix et justification d'une solution
-
-Parmi les candidats identifiés plus haut, présenter celui qui a été choisi.  Indiquez quels éléments ont permis de sélectionner cette solution particulière, et mettez en avant en quoi elle convient spécifiquement au besoin client.  
-
+### Descriptif des differentes solution disponible
+* asterisk
+Il est utiliser dans énormément de secteurs, Asterisk est un framework gratuit et open source permettant de mettre en place un réseau de communication Ip. Il utilise les hôtes comme serveurs de communication et construit ainsi les systèmes IP PBX, passerelle VoIP,... Contrairement à certains serveurs VoIP, celui-ci supporte toujours les communications analogique.
+*Issabel
+Issabel n'est pas uniquement un serveur VoIP gratuit open source mais incorpore egalement une base de donnée ,PBX et un serveur mail, Issabel est basé sur Asterisk. Il fournit également un outil de vidéoconférence appelé "Issabel Meet" et des intégrations CRM permettant un contact plus facile et efficace avec les clients.
+*3cx
+3cx est un produit closed source et payant bien qu'offrant une periode gratuite d'un an et etant a un prix plutot faible. Il offre pas mal de fonctionalitée comme ces alternative opensource (communication crossplatform , PBX, ...).
 ## Schéma du réseau WoodyToys
 
 <Lien permettant l'affichage du schéma global>
