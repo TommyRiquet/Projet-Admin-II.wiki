@@ -14,16 +14,16 @@ Statut de l'étape : En cours
 
 ## Identification et comparaison des solutions possibles
 
-Lister les candidats répondant aux besoins techniques.  Décrire leurs spécificités, et les comparant sur base d'éléments étayés par des sources fiables (ex : si vous indiquez que tel logiciel est plus rapide que tel autre, fournissez une référence vers un benchmark comparatif). 
-
-## Choix et justification d'une solution
-### Descriptif des differentes solution disponible
 * asterisk
 Il est utiliser dans énormément de secteurs, Asterisk est un framework gratuit et open source permettant de mettre en place un réseau de communication Ip. Il utilise les hôtes comme serveurs de communication et construit ainsi les systèmes IP PBX, passerelle VoIP,... Contrairement à certains serveurs VoIP, celui-ci supporte toujours les communications analogique.
 * Issabel
 Issabel n'est pas uniquement un serveur VoIP gratuit open source mais incorpore egalement une base de donnée ,PBX et un serveur mail, Issabel est basé sur Asterisk. Il fournit également un outil de vidéoconférence appelé "Issabel Meet" et des intégrations CRM permettant un contact plus facile et efficace avec les clients.
 * 3cx
 3cx est un produit closed source et payant bien qu'offrant une periode gratuite d'un an et etant a un prix plutot faible. Il offre pas mal de fonctionalitée comme ces alternative opensource (communication crossplatform , PBX, ...).
+
+## Choix et justification d'une solution
+Apres une analyse aprofondie des differentes option qui s'offrai a nous, nous avons opté pour Asterisk qui reprend les critères demandés par notre client. Celui-ci permet la mise en place d'un serveur VoIP complet comprenant un accès réseau VoIP à distance et en interne, un serveur stockant les messages vocaux et mettant à disposition le choix entre des appels vidéos et audio. Le serveur supporte toujours les communications analogiques. De plus l'utilisation de l'interface web en tant que softphone est idéale pour la secrétaire et ce serveur VoIP lui permettra de pouvoir rediriger les appels destinés au directeur. Il existe également une application « Asterisk Connect » permettant de se connecter à Asterisk sur smartphone ce qui est indispensables pour les commerciaux lors de leurs déplacements. Contrairement à 3CX qui met en place un système d'abonnement par poste utilisateur, celui-ci est totalement gratuit, libre d'utilisation et possèdent une documentation et une communauté bien plus considérable comparé à Issabel, ce qui facilite la la configuration et la recherche d'informations, de plus contraitrement a Issabel Asterisk n'embarque pas de fonctionalitée qui nous seron superflue comme le mail.
+
 ## Schéma du réseau WoodyToys
 
 <Lien permettant l'affichage du schéma global>
@@ -35,10 +35,21 @@ Présenter et justifier l'agencement des éléments de ce service spécifique da
 
 Présentation des tâches à effectuer pour configurer le service.  Le responsable de la configuration coche les cases réalisées au fur et à mesure de l'avancement.  
 
-Ex : 
+En Interne : 
+-[] Chaque employé a à disposition un identifiant SIP et possède une boite vocale.
 
-- [] Installer le serveur, 
-- [] Limiter les requêtes aux clients internes
-- [] Ecrire le fichier de zone
-- [] Connecter la base de données au serveur web
-- [] ... 
+-[] La communication entre services est fonctionnelle.
+
+-[] Le directeur et la secrétaire peuvent appeler n'importe quel employé.
+
+-[] Le service comptable doit disposer d'un numéro unique.
+
+-[] Les appels extérieurs sont redirigés vers la secrétaire.
+
+-[] Les appels vers la dirrection son rediriger vers la secrétaire.
+
+En externe :
+-[] L'entreprise a l'adresse « contact@l2-5.ephec-ti.be » comme identifiant SIP publique et permet la communication avec n'importe adresse SIP publique.
+
+-[] Le directeur, la secrétaire, les services commerciaux et comptables doivent pouvoir joindre l'extérieur.
+
