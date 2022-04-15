@@ -29,14 +29,16 @@ Le client présente quelques besoins techniques dans le cahier de charges:
 
 #### Serveur Apache HTTPS
 Suite à l'analyse, nous avons décidé d'utiliser Apache, car même si NGINX est plus performant, Apache propose une documentation plus complète et plus d'exemples que ce dernier.
-Étant le leader en terme de popularité, Apache est plus complète et il sera plus facile de trouver des réponses à nos éventuelles questions lors de  à la configuration  
+Étant le leader en terme de popularité, Apache est plus complète et il sera plus facile de trouver des réponses à nos éventuelles questions lors de  la configuration. 
 
 
 ## Eléments de configuration
 
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
 
-- [ ] 
-- [ ] 
-- [ ] 
+- Vérifier la compatibilité du serveur avec les prérequis d'Apache  
+- Installer Apache sur la machine
+- Configurer les différents fichiers responsable du bon fonctionnement du serveur Web
+- Mettre en place HTTPS
+- Déployer la configuration dans un container Docker sur la machine 
 
