@@ -7,10 +7,9 @@ Statut de l'étape : en cours de réalisation
 # Besoins techniques
 
 Le client présente quelques besoins techniques dans le cahier de charges:  
-- 3 site webs :  
+- 2 sites web :  
 1.Un portail Web public pour les visiteurs  
 2.Un site de vente en ligne pour les revendeurs B2B  
-3.Un Intranet pour les employés au sein de l'entreprise    
 - Site statique en HTML/CSS et dynamique en PHP/MySQL  
 - Une DB pour contenir les données du site de vente ( clients, commandes, livraison, etc...)
 - Un protocole qui permet aux différents sites web d'être sécurisés
@@ -18,22 +17,19 @@ Le client présente quelques besoins techniques dans le cahier de charges:
 # Identification et comparaison des solutions possibles
 
 ## Descriptif des solutions possibles
-- A. Apache : le web server le plus populaire   
-- B. NGINX : server web open source  
-- C. ISS : server web de Microsoft
-
 ## Comparatif
 
-| Solution |  Disponibilité	|  Configuration  |  Prix  |  Performance  |
-|---   |---	|---	|---	|---	|
-| A     |   Unix et Windows	|   Modulaire	|   Gratuit	|   Stable et sécurisé	|
-| B  	|   Unix et Windows	|   Facile mais moins modulaire	|   Gratuit	|   Très bonne performance	|
-| C  	|   Windows |   Limité	|   Payant 	|  Modéré  | 
+| Solution | Open Source |  Disponibilité | Configuration | Prix | Performance | Documentation |
+|---|---|---|---|---|---|---|
+| Apache| Oui | Unix et Windows	| Modulaire |   Gratuit	| Lourd | Très complète avec plein d'exemples |
+| NGINX | Oui| Unix et Windows | Facile mais moins modulaire | Gratuit | Léger et très rapide | Assez complète |
+| Microsoft IIS| Non | Windows | Limité	| Payant | Modéré | Insuffisante |
 
 ## Choix, descriptif précis et justification de la solution
 
 #### Serveur Apache HTTPS
-Suite à l'analyse, nous avons décidé d'utiliser Apache avec un Protocol HTTPS 
+Suite à l'analyse, nous avons décidé d'utiliser Apache, car même si NGINX est plus performant, Apache propose une documentation plus complète et plus d'exemples que ce dernier.
+Étant le leader en terme de popularité, Apache est plus complète et il sera plus facile de trouver des réponses à nos éventuelles questions lors de  à la configuration  
 
 
 ## Eléments de configuration
