@@ -15,25 +15,64 @@ Statut de l'étape : Pas commencée
 ### SOA Interne / Résolveur Interne
 #### Comparatif des solutions possibles 
 
-L'analyse du SOA Interne et du Résolveur sera la même que l'analyse du SOA Externe.
+L'analyse du SOA Interne et du Résolveur sera la même que l'analyse du SOA Externe.  
 [Voir Analyse DNS](https://github.com/TommyRiquet/Projet-Admin-II/wiki/Analyse-service-DNS)
+
+
+
+### Gestionnaire de partage de fichiers
+#### Comparatif des solutions possibles
+
+-
+-
+-
+-
+-
+
 
 ## Schéma du réseau WoodyToys
 
-![schéma architecture réseau WoodyToys](https://user-images.githubusercontent.com/71312500/162999577-53557f1c-b9e3-4766-8dcc-a8b976d2e311.png)
+![schema_archi_WoodyToys](https://user-images.githubusercontent.com/71312500/163816069-a1133922-cdda-4a0e-9867-a3978ef7ed5e.jpg)
+
 
 Ce schéma est divisé en 3 zones ;  
 -La DMZ (Demilitarized Zone) composé des services accessible de l'extérieur et l'intérieur du réseau  
 -La Zone Interne composé des services internes du réseau  
 -Le Lan composé des différents postes clients  
 
+Le SOA Interne et le Résolveur se trouve tous les deux dans la zone Interne, car ils ne sont pas accessibles de l'extérieur.  
+
+<br/>
+Voici un tableau représentant l'adressage IP du réseau  
+
+| DMZ |  192.168.0.0/24 |  
+|---|---|
+| SOA Externe | 192.168.0.1 |
+| Serveur Web | 192.168.0.2 |
+| Serveur Mail | 192.168.0.3 |
+| Serveur VoiP | 192.168.0.4 |
+
+| Zone Interne |  192.168.255.0/24 |  
+|---|---|
+| SOA Interne | 192.168.255.1 |
+| Résolveur Interne | 192.168.255.2 |
+| File Server | 192.168.255.3 |
+| Database | 192.168.255.4 |
+
+| LAN | |  
+|---|---|
+|  Direction | 192.168.1.0/24 |
+|  Commerciaux | 192.168.2.0/24 |
+|  Hangar | 192.168.3.0/24 |
+|  Atelier | 192.168.4.0/24 |
+|  Comptabilité | 192.168.5.0/24 |
+|  Secrétariats | 192.168.6.0/24 |
+
 
 ## Liste des tâches
 
-Présentation des tâches à effectuer pour configurer le service.  Le responsable de la configuration coche les cases réalisées au fur et à mesure de l'avancement.  
-
-Ex : 
-
-- [] Installer le serveur BIND9, 
-- [] Ecrire le fichier de zone
-- [] ... 
+-  Installer le Résolveur 
+-  Installer le SOA Interne 
+-  Ecrire le fichier de zone correspondant au schéma d'adressage 
+-  Installer le Serveur de fichier 
+-  Configurer le Serveur de fichier
