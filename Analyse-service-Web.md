@@ -43,3 +43,12 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 - Déployer la configuration dans un container Docker sur la machine 
 - Configurer le backend en PHP pour la communication avec la DB
 
+
+## Sources
+https://fr.wikipedia.org/wiki/Serveur_web
+https://fr.wikipedia.org/wiki/Apache_HTTP_Server
+https://httpd.apache.org/
+https://fr.wikipedia.org/wiki/NGINX
+https://www.nginx.com/
+https://fr.wikipedia.org/wiki/Internet_Information_Services
+https://www.iis.net/
