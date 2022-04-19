@@ -41,4 +41,5 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 - Configurer les différents fichiers responsable du bon fonctionnement du serveur Web
 - Mettre en place HTTPS
 - Déployer la configuration dans un container Docker sur la machine 
+- Configurer le backend en PHP pour la communication avec la DB
 
