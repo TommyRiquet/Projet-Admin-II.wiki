@@ -41,14 +41,10 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 
 ## Source 
 
-- https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software 
-- //BIND//
-- https://en.wikipedia.org/wiki/BIND
-- https://bind9.readthedocs.io/en/latest/security.html#dynamic-update-security
-- //Dnsmasq//
-- https://en.wikipedia.org/wiki/Dnsmasq
-- https://unit42.paloaltonetworks.com/overview-of-dnsmasq-vulnerabilities-the-dangers-of-dns-cache-poisoning/
-- //Secure64//
-- https://en.wikipedia.org/wiki/Secure64_Software
-- //Microsoft_DNS//
-- https://en.wikipedia.org/wiki/Microsoft_DNS
+https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software  
+https://en.wikipedia.org/wiki/BIND  
+https://bind9.readthedocs.io/en/latest/security.html#dynamic-update-security  
+https://en.wikipedia.org/wiki/Dnsmasq  
+https://unit42.paloaltonetworks.com/overview-of-dnsmasq-vulnerabilities-the-dangers-of-dns-cache-poisoning/  
+https://en.wikipedia.org/wiki/Secure64_Software  
+https://en.wikipedia.org/wiki/Microsoft_DNS  
