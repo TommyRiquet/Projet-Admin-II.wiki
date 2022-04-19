@@ -13,9 +13,9 @@ Sur base du cahier des charges, on en déduit que le client voudrait fournir a t
 
 ### SMTP 
 
-- 1. Sendmail: C'est un service opensource classique de MTA qui sait supporter plusieurs sorte de transfert de mail, il est flexible et facile a configurer mais il devient de plus en plus rare et est assez lent avec une maintenance difficile.
-- 2. Postfix: Ce MTA ce place comme alternative a sendmail, Postfix est plus rapide, facile a utilisé et sécurisé, il peut ressembler a sendmail mais reste malgré tout très différent. Plusieurs système Unix l'utilise par défaut tel que Mac OS X ou d'autre distributions GNU/Linux. Il gère la majorité des cas d'utilisation professionnelle et permet d'éviter les spams.
-- 3. Exim: Il est configurable a souhaits et possède des fonctionnalités qui ne ce trouve sur aucun autre MTA. Par contre il suit le modèle ou un seul programme gère toutes les fonctionnalité du MTA, ce qui peut être considérer comme non sécuriser a cause du manque de séparation mais qui permet un configuration flexible.
+- A. Sendmail: C'est un service opensource classique de MTA qui sait supporter plusieurs sorte de transfert de mail, il est flexible et facile a configurer mais il devient de plus en plus rare et est assez lent avec une maintenance difficile.
+- B. Postfix: Ce MTA ce place comme alternative a sendmail, Postfix est plus rapide, facile a utilisé et sécurisé, il peut ressembler a sendmail mais reste malgré tout très différent. Plusieurs système Unix l'utilise par défaut tel que Mac OS X ou d'autre distributions GNU/Linux. Il gère la majorité des cas d'utilisation professionnelle et permet d'éviter les spams.
+- C. Exim: Il est configurable a souhaits et possède des fonctionnalités qui ne ce trouve sur aucun autre MTA. Par contre il suit le modèle ou un seul programme gère toutes les fonctionnalité du MTA, ce qui peut être considérer comme non sécuriser a cause du manque de séparation mais qui permet un configuration flexible.
 
 ### POP/IMAP 
 
