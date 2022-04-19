@@ -26,11 +26,11 @@
 | Semaine  | A terminer  |
 |---|---|
 | S4  | Mise en place des outils  |
-| S5  | Configuration DNS   |
-| S6  |  |
-| S7  |   |
-| S8  |   |
-| S9  |   |
+| S5  | Analyse DNS + Config DNS   |
+| S6  |  Réflexion sur le projet |
+| S7  |   Analyse Web + Début Config web|
+| S8  |   Début Analyse Services Internes + Analyse Mail + Analyse VoIP|
+| S9  |   Analyse Prototype + Début config général|
 | S10  |   |
 | S11  |   |
 | S12  |   |
