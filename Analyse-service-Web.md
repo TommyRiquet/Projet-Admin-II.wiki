@@ -21,8 +21,8 @@ Le client présente quelques besoins techniques dans le cahier de charges:
 
 | Solution | Open Source |  Disponibilité | Configuration | Prix | Performance | Documentation |
 |---|---|---|---|---|---|---|
-| Apache| Oui | Unix et Windows	| Modulaire |   Gratuit	| Lourd | Très complète avec plein d'exemples |
-| NGINX | Oui| Unix et Windows | Facile mais moins modulaire | Gratuit | Léger et très rapide | Assez complète |
+| Apache| Oui | Unix et Windows	| Modulaire |   Gratuit	| Modéré | Très complète avec plein d'exemples |
+| NGINX | Oui| Unix et Windows | Modulaire | Gratuit | Léger et très rapide | Suffisante |
 | Microsoft IIS| Non | Windows | Limité	| Payant | Modéré | Insuffisante |
 
 ## Choix, descriptif précis et justification de la solution
