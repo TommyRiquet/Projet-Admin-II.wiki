@@ -14,11 +14,11 @@ Statut de l'étape : En cours
 
 ## Identification et comparaison des solutions possibles
 
-* # asterisk
+* ### asterisk  
 Il est utiliser dans énormément de secteurs, Asterisk est un framework gratuit et open source permettant de mettre en place un réseau de communication Ip. Il utilise les hôtes comme serveurs de communication et construit ainsi les systèmes IP PBX, passerelle VoIP,... Contrairement à certains serveurs VoIP, celui-ci supporte toujours les communications analogique.
-* # Issabel
+* ### Issabel  
 Issabel n'est pas uniquement un serveur VoIP gratuit open source mais incorpore egalement une base de donnée ,PBX et un serveur mail, Issabel est basé sur Asterisk. Il fournit également un outil de vidéoconférence appelé "Issabel Meet" et des intégrations CRM permettant un contact plus facile et efficace avec les clients.
-* # 3cx
+* ### 3cx  
 3cx est un produit closed source et payant bien qu'offrant une periode gratuite d'un an et etant a un prix plutot faible. Il offre pas mal de fonctionalitée comme ces alternative opensource (communication crossplatform , PBX, ...).
 
 ## Choix et justification d'une solution
