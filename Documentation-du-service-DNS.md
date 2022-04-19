@@ -23,7 +23,6 @@ ajouter le record dans le fichier DNS/conf/db.l2-7.ephec-ti.be et recrée l'imag
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
-- Logs : Fichiers /X/Y/logs.log
 - Procédure de test 1 : nslookup <nom de domaine>
 - Procédure de test 2 : dig [server] [name] [type]
 
