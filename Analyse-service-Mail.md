@@ -44,7 +44,7 @@ Ce service est assez complet, il a une architecture orienté sécurité et perme
 - [x] On peut envoyer un mail depuis l'entreprise vers n'importe ou et inversément
 
 ## Source 
-https://mailtrap.io/blog/postfix-sendmail-exim/#:~:text=Sendmail%20is%20a%20poor%20competitor,handles%20queuing%20better%20and%20faster
-https://linuxhint.com/postfix_vs_sendmail/
-https://fr.wikipedia.org/wiki/Dovecot
-https://fr.wikipedia.org/wiki/Postfix
+https://mailtrap.io/blog/postfix-sendmail-exim/#:~:text=Sendmail%20is%20a%20poor%20competitor,handles%20queuing%20better%20and%20faster  
+https://linuxhint.com/postfix_vs_sendmail/  
+https://fr.wikipedia.org/wiki/Dovecot  
+https://fr.wikipedia.org/wiki/Postfix  
