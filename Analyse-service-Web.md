@@ -25,7 +25,7 @@ Le client présente quelques besoins techniques dans le cahier de charges:
 
 | Solution | Open Source |  Système(s) d'exploitation | Flexibilité | Prix | Performance | Documentation |
 |---|---|---|---|---|---|---|
-| Apache | Oui | Unix et Windows | Modulaire | Gratuit | ¹Contenu Statique : Lent<br>¹Contenu Dynamique : Rapide  | Très complète avec plein d'exemples |
+| Apache | Oui | Unix et Windows | Modulaire | Gratuit | ¹Statique : Lent<br>¹Dynamique : Rapide  | Très complète avec plein d'exemples |
 | NGINX | Oui| Unix et Windows | Modulaire depuis NGINX version 1.11.5 | Gratuit | ²Léger et très rapide | Complète |
 | Microsoft IIS | Non | Windows | Limité | Payant | ³Lourd | Insuffisante |
 
