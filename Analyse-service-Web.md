@@ -23,12 +23,16 @@ Le client présente quelques besoins techniques dans le cahier de charges:
 
 ## Comparatif
 
-| Solution | Open Source |  Disponibilité | Configuration | Prix | Performance | Documentation |
+| Solution | Open Source |  Système(s) d'exploitation | Flexibilité | Prix | Performance | Documentation |
 |---|---|---|---|---|---|---|
-| Apache| Oui | Unix et Windows	| Modulaire |   Gratuit	| Lourd | Très complète avec plein d'exemples |
-| NGINX | Oui| Unix et Windows | Modulaire | Gratuit | Léger et très rapide | Complète |
-| Microsoft IIS| Non | Windows | Limité	| Payant | Lourd | Insuffisante |
+| Apache | Oui | Unix et Windows | Modulaire | Gratuit | ¹Contenu Statique : Lent<br>¹Contenu Dynamique : Rapide  | Très complète avec plein d'exemples |
+| NGINX | Oui| Unix et Windows | Modulaire depuis NGINX version 1.11.5 | Gratuit | ²Léger et très rapide | Complète |
+| Microsoft IIS | Non | Windows | Limité | Payant | ³Lourd | Insuffisante |
 
+¹[Benchmark ( Apache - NGINX )](https://hackr.io/blog/nginx-vs-apache)  
+²[Benchmark 2 ( Apache - NGINX )](https://www.rootusers.com/linux-web-server-performance-benchmark-2016-results/)  
+³[Benchmark ( Microsoft IIS )](https://www.rootusers.com/windows-iis-speed-test-benchmark-2017-results/)  
+  
 ## Choix, descriptif précis et justification de la solution
 
 #### Serveur Apache HTTPS
@@ -50,10 +54,15 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 
 
 ## Sources
-https://fr.wikipedia.org/wiki/Serveur_web  
-https://fr.wikipedia.org/wiki/Apache_HTTP_Server  
-https://httpd.apache.org/    
-https://fr.wikipedia.org/wiki/NGINX  
-https://www.nginx.com/  
-https://fr.wikipedia.org/wiki/Internet_Information_Services  
-https://www.iis.net/  
+
+##### Wikipedia, _Serveur Web_, [En ligne], https://fr.wikipedia.org/wiki/Serveur_web  , (Consulté le 15 avril 2022 ).  
+##### Wikipedia, _APACHE HTTP Server_, [En ligne], https://fr.wikipedia.org/wiki/Apache_HTTP_Server , (Consulté le 15 avril 2022 ).  
+##### Wikipedia, _NGINX_, [En ligne], https://fr.wikipedia.org/wiki/NGINX   , (Consulté le 15 avril 2022 ).  
+##### Wikipedia, _Microsoft IIS_, [En ligne], https://fr.wikipedia.org/wiki/Internet_Information_Services  , (Consulté le 15 avril 2022 ).  
+  
+##### Apache, [En ligne], https://httpd.apache.org/ , (Consulté le 15 avril 2022 ).  
+##### Nginx , [En ligne], https://www.nginx.com/, (Consulté le 15 avril 2022 ).  
+##### Microsoft IIS , [En ligne], https://www.iis.net/  , (Consulté le 15 avril 2022 ).  
+
+##### Benchmark, [En ligne], https://hackr.io/blog/nginx-vs-apache , (Consulté le 16 avril 2022 ).  
+
