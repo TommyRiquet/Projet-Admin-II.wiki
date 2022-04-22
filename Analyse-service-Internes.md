@@ -21,19 +21,21 @@ L'analyse du SOA Interne et du Résolveur sera la même que l'analyse du SOA Ext
 
 
 
-### Gestionnaire de partage de fichiers
+### Partage de fichiers
 #### Comparatif des solutions possibles
 
-FTP (File Transfer Protocol) 
-SMB (Server Message Block) sur un réseau local 
-CIFS (Common Internet File System) 
-NFS (Network File System) 
-NCP (Netware Core Protocol)
+| Solution | Protocole |  OS | Open source | Documentation |
+|---|---|---|---|---|
+| Samba | SMB (Server Message Block)/CIFS(Common Internet File System) | Windows, Unix et MacOS | Oui |Très Complète | 
+| ProFTPd | FTP (File Transfer Protocol) | Unix | Oui | Insuffisante |  
+| FileZilla Server | FTP (File Transfer Protocol) | Windows | Oui | Suffisante |  
+| NFS Server | NFS (Network File System)   | Principalement Unix | Oui | Suffisante | 
 
 ## Choix, descriptif précis et justification de la solution
-#### Samba qui utilise SMB
-Compatibilité avec tous les systèmes d'exploitation
-Hiérarchisation des fichiers
+#### Samba
+Suite à l'analyse faite précédemment, nous avons décidé d'utiliser Samba pour implémenter un serveur de fichiers dans le réseau.
+Samba est compatible avec tous les Systèmes d'exploitation, et possède une hiérarchisation des fichiers qui est très utile dans l'utilisation d'un serveur de fichiers
+Samba possède aussi une grande documentation, traduite en plusieurs langages, et de très nombreux tutoriels sur Internet pour résoudre les éventuels problèmes qu'on pourrait rencontrer lors de l'implémentation. 
 
 
 ## Liste des tâches
@@ -46,5 +48,19 @@ Hiérarchisation des fichiers
 
 
 ## Sources
-https://fr.wikipedia.org/wiki/Serveur_de_fichiers
-https://fr.wikipedia.org/wiki/Samba_(informatique)
+https://fr.wikipedia.org/wiki/Serveur_de_fichiers  
+https://fr.wikipedia.org/wiki/Serveur_FTP  
+  
+https://www.samba.org/ 
+https://fr.wikipedia.org/wiki/Samba_(informatique)  
+https://wiki.samba.org/index.php/User_Documentation   
+  
+https://doc.ubuntu-fr.org/nfs  
+https://fr.wikipedia.org/wiki/Network_File_System  
+  
+http://www.proftpd.org/  
+https://github.com/proftpd/proftpd  
+https://fr.wikipedia.org/wiki/ProFTPd   
+  
+https://wiki.filezilla-project.org/Main_Page  
+https://wiki.filezilla-project.org/Documentation  
