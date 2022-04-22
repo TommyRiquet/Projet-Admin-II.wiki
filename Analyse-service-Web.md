@@ -7,29 +7,34 @@ Statut de l'étape : en cours de réalisation
 # Besoins techniques
 
 Le client présente quelques besoins techniques dans le cahier de charges:  
-- 2 sites web :  
-1.Un portail Web public pour les visiteurs  
-2.Un site de vente en ligne pour les revendeurs B2B  
-- Site statique en HTML/CSS et dynamique en PHP/MySQL  
+- 2 sites web hébergés sur un serveur web :  
+1. Un portail Web public pour les visiteurs en HTML/CSS  
+2. Un site de vente en ligne pour les revendeurs B2B en PHP/MySQL  
 - Une DB pour contenir les données du site de vente ( clients, commandes, livraison, etc...)
-- Un protocole qui permet aux différents sites web d'être sécurisés
 
 # Identification et comparaison des solutions possibles
 
-## Descriptif des solutions possibles
+## Descriptif des solutions possibles  
+
+- Apache : Le plus populaire, a été crée par la fondation Apache en 1995, il propose un serveur HTTP classique
+- NGINX : Le plus performant, écrit par Igor Sysoev en 2004 , il propose un serveur Web en plus d'un reverse proxy
+- IIS : Serveur Web proposé par Microsoft en 1995 sous Windows NT 3.51
+
+
 ## Comparatif
 
 | Solution | Open Source |  Disponibilité | Configuration | Prix | Performance | Documentation |
 |---|---|---|---|---|---|---|
-| Apache| Oui | Unix et Windows	| Modulaire |   Gratuit	| Modéré | Très complète avec plein d'exemples |
-| NGINX | Oui| Unix et Windows | Modulaire | Gratuit | Léger et très rapide | Suffisante |
-| Microsoft IIS| Non | Windows | Limité	| Payant | Modéré | Insuffisante |
+| Apache| Oui | Unix et Windows	| Modulaire |   Gratuit	| Lourd | Très complète avec plein d'exemples |
+| NGINX | Oui| Unix et Windows | Modulaire | Gratuit | Léger et très rapide | Complète |
+| Microsoft IIS| Non | Windows | Limité	| Payant | Lourd | Insuffisante |
 
 ## Choix, descriptif précis et justification de la solution
 
 #### Serveur Apache HTTPS
-Suite à l'analyse, nous avons décidé d'utiliser Apache, car même si NGINX est plus performant, Apache propose une documentation plus complète et plus d'exemples que ce dernier.
-Étant le leader en terme de popularité, Apache est plus complète et il sera plus facile de trouver des réponses à nos éventuelles questions lors de  la configuration. 
+Suite à l'analyse, nous avons décidé d'utiliser Apache, car même si NGINX est plus performant, Apache propose un module PHP très simple à implémenter, dont nous aurons besoin .  
+Si l'utilisation d'un reverse proxy était demandé, nous aurions pu utiliser NGINX, mais ce n'est pas le cas.  
+Étant le leader en terme de popularité, Apache est plus complète et il sera plus facile de trouver des réponses à nos éventuelles questions lors de  la configuration.  
 
 
 ## Eléments de configuration
