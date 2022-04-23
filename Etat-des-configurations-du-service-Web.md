@@ -5,12 +5,12 @@ Toutes les fonctionnalités ont été configurées (cfr [lien vers la liste des 
 Voici les fonctionnalités qui fonctionnent : 
 
 
-[ v ] Vérifier la compatibilité du serveur avec les prérequis d'Apache  
-[ v ]Installer Apache sur la machine  
-[ v ]Configurer les différents fichiers responsable du bon fonctionnement du serveur Web  
-[   ]Mettre en place HTTPS  
-[ v ]Déployer la configuration dans un container Docker sur la machine  
-[ v ]Configurer le backend en PHP pour la communication avec la DB  
+- [x] Vérifier la compatibilité du serveur avec les prérequis d'Apache  
+- [x] Installer Apache sur la machine  
+- [x] Configurer les différents fichiers responsable du bon fonctionnement du serveur Web  
+- [ ] Mettre en place HTTPS  
+- [x] Déployer la configuration dans un container Docker sur la machine  
+- [x] Configurer le backend en PHP pour la communication avec la DB  
 
 Ne fonctionnent pas : 
 
