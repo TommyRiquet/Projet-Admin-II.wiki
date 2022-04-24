@@ -7,7 +7,7 @@ Statut de l'étape : en cours de réalisation
 # Besoins techniques
 
 Le client présente quelques besoins techniques dans le cahier de charges:  
-- 2 sites web hébergés sur un serveur web :  
+- 2 sites web hébergés sur un [serveur web](https://github.com/TommyRiquet/Projet-Admin-II/wiki/Sch%C3%A9ma-WoodyToys) :  
 1. Un portail Web public pour les visiteurs en HTML/CSS  
 2. Un site de vente en ligne pour les revendeurs B2B en PHP/MySQL  
 - Une DB pour contenir les données du site de vente ( clients, commandes, livraison, etc...)
@@ -16,30 +16,29 @@ Le client présente quelques besoins techniques dans le cahier de charges:
 
 ## Descriptif des solutions possibles  
 
-- Apache : Le plus populaire, a été crée par la fondation Apache en 1995, il propose un serveur HTTP classique
-- NGINX : Le plus performant, écrit par Igor Sysoev en 2004 , il propose un serveur Web en plus d'un reverse proxy
-- IIS : Serveur Web proposé par Microsoft en 1995 sous Windows NT 3.51
+- Apache : Le plus populaire, a été crée par la fondation Apache en 1995², il propose un serveur HTTP classique⁵
+- NGINX : Le plus performant, écrit par Igor Sysoev en 2004³ , il propose un serveur Web en plus d'un reverse proxy⁶
+- IIS : Serveur Web proposé par Microsoft en 1995 sous Windows NT 3.51⁴
 
 
 ## Comparatif
 
 | Solution | Open Source |  Système(s) d'exploitation | Flexibilité | Prix | Performance | Documentation |
 |---|---|---|---|---|---|---|
-| Apache | Oui | Unix et Windows | Modulaire | Gratuit | ¹Statique : Lent<br>¹Dynamique : Rapide  | Très complète avec plein d'exemples |
-| NGINX | Oui| Unix et Windows | Modulaire depuis NGINX version 1.11.5 | Gratuit | ²Léger et très rapide | Complète |
-| Microsoft IIS | Non | Windows | Limité | Payant | ³Lourd | Insuffisante |
+| Apache | Oui | Unix et Windows | Modulaire | Gratuit | *Statique : Lent<br>*Dynamique : Rapide  | Très complète avec plein d'exemples |
+| NGINX | Oui| Unix et Windows | Modulaire depuis NGINX version 1.11.5 | Gratuit | **Léger et très rapide | Complète |
+| Microsoft IIS | Non | Windows | Limité | Payant | ***Lourd | Insuffisante |
 
-¹[Benchmark ( Apache - NGINX )](https://hackr.io/blog/nginx-vs-apache)  
-²[Benchmark 2 ( Apache - NGINX )](https://www.rootusers.com/linux-web-server-performance-benchmark-2016-results/)  
-³[Benchmark ( Microsoft IIS )](https://www.rootusers.com/windows-iis-speed-test-benchmark-2017-results/)  
+*[Benchmark ( Apache - NGINX )](https://hackr.io/blog/nginx-vs-apache)  
+**[Benchmark 2 ( Apache - NGINX )](https://www.rootusers.com/linux-web-server-performance-benchmark-2016-results/)  
+***[Benchmark ( Microsoft IIS )](https://www.rootusers.com/windows-iis-speed-test-benchmark-2017-results/)  
   
 ## Choix, descriptif précis et justification de la solution
 
 #### Serveur Apache HTTPS
 Suite à l'analyse, nous avons décidé d'utiliser Apache, car même si NGINX est plus performant, Apache propose un module PHP très simple à implémenter, dont nous aurons besoin .  
-Si l'utilisation d'un reverse proxy était demandé, nous aurions pu utiliser NGINX, mais ce n'est pas le cas.  
-Étant le leader en terme de popularité, Apache est plus complète et il sera plus facile de trouver des réponses à nos éventuelles questions lors de  la configuration.  
-
+Apache est aussi favoris de part sa simplicité de configuration, par rapport à NGINX. Il est beaucoup plus facile à installer et à configurer que ce dernier.  
+NGINX propose par contre un reverse proxy intégré, mais après discussion, des solutions existent aussi du coté de chez Apache.   
 
 ## Eléments de configuration
 
@@ -55,14 +54,14 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 
 ## Sources
 
-##### Wikipedia, _Serveur Web_, [En ligne], https://fr.wikipedia.org/wiki/Serveur_web  , (Consulté le 15 avril 2022 ).  
-##### Wikipedia, _APACHE HTTP Server_, [En ligne], https://fr.wikipedia.org/wiki/Apache_HTTP_Server , (Consulté le 15 avril 2022 ).  
-##### Wikipedia, _NGINX_, [En ligne], https://fr.wikipedia.org/wiki/NGINX   , (Consulté le 15 avril 2022 ).  
-##### Wikipedia, _Microsoft IIS_, [En ligne], https://fr.wikipedia.org/wiki/Internet_Information_Services  , (Consulté le 15 avril 2022 ).  
+##### ¹Wikipedia, _Serveur Web_, [En ligne], https://fr.wikipedia.org/wiki/Serveur_web  , (Consulté le 15 avril 2022 ).  
+##### ²Wikipedia, _APACHE HTTP Server_, [En ligne], https://fr.wikipedia.org/wiki/Apache_HTTP_Server , (Consulté le 15 avril 2022 ).  
+##### ³Wikipedia, _NGINX_, [En ligne], https://fr.wikipedia.org/wiki/NGINX   , (Consulté le 15 avril 2022 ).  
+##### ⁴Wikipedia, _Microsoft IIS_, [En ligne], https://fr.wikipedia.org/wiki/Internet_Information_Services  , (Consulté le 15 avril 2022 ).  
   
-##### Apache, [En ligne], https://httpd.apache.org/ , (Consulté le 15 avril 2022 ).  
-##### Nginx , [En ligne], https://www.nginx.com/, (Consulté le 15 avril 2022 ).  
-##### Microsoft IIS , [En ligne], https://www.iis.net/  , (Consulté le 15 avril 2022 ).  
+##### ⁵Apache, [En ligne], https://httpd.apache.org/ , (Consulté le 15 avril 2022 ).  
+##### ⁶Nginx , [En ligne], https://www.nginx.com/, (Consulté le 15 avril 2022 ).  
+##### ⁷Microsoft IIS , [En ligne], https://www.iis.net/  , (Consulté le 15 avril 2022 ).  
 
 ##### Benchmark, [En ligne], https://hackr.io/blog/nginx-vs-apache , (Consulté le 16 avril 2022 ).  
 
