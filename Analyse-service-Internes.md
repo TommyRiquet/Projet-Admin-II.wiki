@@ -39,7 +39,7 @@ NFS server : Serveur NFS sous Linux
 ## Choix, descriptif précis et justification de la solution
 #### Samba
 Suite à l'analyse faite précédemment, nous avons décidé d'utiliser Samba pour implémenter un serveur de fichiers dans le réseau.  
-Samba est compatible avec tous les Systèmes d'exploitation, et peut s'intégrer à un domaine Active Directory, pour gérer les identifications et les authentifications au réseau , peu importe l'OS de la machine client.
+Samba est compatible avec tous les Systèmes d'exploitation, et peut s'intégrer à un domaine Active Directory, pour gérer les identifications et les authentifications au réseau , peu importe l'OS de la machine client.  
 Samba possède aussi une grande documentation, traduite en plusieurs langages, et de très nombreux tutoriels sur Internet pour résoudre les éventuels problèmes qu'on pourrait rencontrer lors de l'implémentation. 
 
 
