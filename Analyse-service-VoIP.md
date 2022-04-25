@@ -15,18 +15,18 @@ Statut de l'étape : En cours
 ## Identification et comparaison des solutions possibles
 
 * ### asterisk
-Utilisé dans énormément de secteurs, Asterisk est un framework gratuit et open source permettant de mettre en place un réseau de communication IP. Il utilise les hôtes comme serveurs de communication et construit ainsi les systèmes IP PBX, passerelle VoIP,... Contrairement à certains serveurs VoIP, celui-ci supporte toujours les communications analogique.
+Utilisé dans énormément de secteurs, Asterisk est un framework gratuit et open source permettant de mettre en place un réseau de communication IP. Il utilise les hôtes comme serveurs de communication et construit ainsi les systèmes IP PBX, passerelle VoIP,... Contrairement à certains serveurs VoIP, celui-ci supporte toujours les communications analogiques.
 * ### Issabel  
-Issabel n'est pas uniquement un serveur VoIP gratuit open source mais incorpore egalement une base de donnée ,PBX et un serveur mail, Issabel est basé sur Asterisk. Il fournit également un outil de vidéoconférence appelé "Issabel Meet" et des intégrations CRM permettant un contact plus facile et efficace avec les clients.
+Issabel n'est pas uniquement un serveur VoIP gratuit open source mais il incorpore également une base de donnée, un commutateur PBX et un serveur mail. Issabel basé sur Asterisk. Il fournit de plus un outil de vidéoconférence appelé "Issabel Meet" et des intégrations CRM permettant un contact plus facile et plus efficace avec les clients.
 * ### 3cx  
-3cx est un produit closed source et payant bien qu'offrant une periode gratuite d'un an et etant a un prix plutot faible. Il offre pas mal de fonctionalitée comme ces alternative opensource (communication crossplatform , PBX, ...).
+3cx est un produit closed source et payant, bien qu'offrant une période gratuite d'un an et qu'exigeant un prix relativement faible. Il offre beaucoup de fonctionnalités comme ses alternatives opensource (communication crossplatform , PBX, ...).
 
 
 | Solution |  Prix |   Supporté sur |  Types de communication |   Fonctionnalités |  Avantages |   Désavantages |
 |---  |---  |---  |---  |---  |---  |--- |
-| Asterisk |	Logiciel libre |	Linux |	Vidéoconférence, messagerie SMS, transmission et réception de fax |	Interface web, Voicemail, supporte les softphones, transferts, enregistrements d'appels et est possible de passer par une application mobile |	Permet un accès au réseau VoIP à distance en connexion WiFi, Prise en charge de la plupart des terminaux, boîte vocale, Appel vidéo et audio |	Débit dépendant de la bande passante de la connexion internet |
-| Issabel |  Logiciel libre |  Windows, MacOS et Linux |  fonctionnalités de « Call Center », appels audio et vidéoconférences |  Conversion de fax à emails, softphones et voicemail |  Activement en développement, Intégrations des CRM les plus utilisés, Outil de vidéoconférence |  Peu utilisé comparé aux autres serveurs VoIP, documentation éparse |
-| 3cx |  Logiciel propriétaire |  Windows, linux, macOS, Android, iOS, Web |  appels vidéos ou audios |  Softphones, files d'attente, intégration facebook et CRM |  fonctionnalité de cloud, simple d'installation et d'administration |  Le système d'abonnement peut devenir très vite coûteux selon le nombre d'employés |
+| Asterisk |	Logiciel libre |	Linux |	Vidéoconférence, messagerie SMS, transmission et réception de fax |	Interface web, Voicemail, supporte les softphones, transferts et enregistrements d'appels, possibilité d'y accéder via une application mobile |	Permet un accès au réseau VoIP à distance en connexion WiFi, prise en charge de la plupart des terminaux, boîte vocale, appels vidéos et audios |	Débit dépendant de la bande passante de la connexion internet |
+| Issabel |  Logiciel libre |  Windows, MacOS et Linux |  Fonctionnalités de « Call Center », appels audio et vidéoconférences |  Conversion de fax en emails, softphones et voicemail |  Activement en développement, intégration des CRM les plus utilisés, outils de vidéoconférence |  Peu utilisé comparé aux autres serveurs VoIP, documentation éparse |
+| 3cx |  Logiciel propriétaire |  Windows, Linux, MacOS, Android, IOS, Web |  appels vidéos ou audios |  Softphones, files d'attente, intégration facebook et CRM |  Fonctionnalité de cloud, simple d'installation et d'administration |  Le système d'abonnement peut devenir très vite coûteux selon le nombre d'employés |
 
 
 
