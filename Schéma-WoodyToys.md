@@ -1,6 +1,7 @@
 ## Schéma du réseau WoodyToys
 
-![Diagram](https://user-images.githubusercontent.com/71312500/164027196-62664381-afeb-46f7-a4bb-d6d541657047.jpg)
+![schema_archi_WoodyToys_1_1](https://user-images.githubusercontent.com/71373028/165080745-2fa08a86-bb2f-4f21-afe6-5d84432c1c8d.jpg)
+
 
 
 Ce schéma est divisé en 3 zones ;  
