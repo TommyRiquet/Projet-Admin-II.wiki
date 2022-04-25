@@ -7,15 +7,15 @@ Statut de l'étape : En cours
 ## Besoins techniques 
 * Un serveur VoIP.
 * Un plan d'adressage en téléphonie IP.
-* Communication internes et externes vers l'entreprise à partir de tout type de terminal (Ordinateur, Téléphone IP, Smartphone..).
-* Une boite a message vocaux est disponible.
-* Le plan d'addressage dois permetre la fussion du reseau avec celui d'une entreprise concurente rachtée sans demander de modification.
-* possiblilitée d'ajouter des fonctionnalités supplémentaires comme de la vidéoconférence et permettre la communication à partir d'un téléphone ou d'une passerelle SIP vers la téléphonie traditionnelle.
+* Communications internes et externes vers l'entreprise à partir de tout type de terminal (Ordinateur, Téléphone IP, Smartphone..).
+* Une boîte à messages vocaux est disponible.
+* Le plan d'addressage doit permettre la fusion du réseau avec celui d'une entreprise concurrente rachetée, et ce sans demander de modification.
+* La possibilité d'ajouter des fonctionnalités supplémentaires comme de la vidéoconférence et de permettre la communication à partir d'un téléphone ou d'une passerelle SIP vers la téléphonie traditionnelle.
 
 ## Identification et comparaison des solutions possibles
 
-* ### asterisk  
-Il est utiliser dans énormément de secteurs, Asterisk est un framework gratuit et open source permettant de mettre en place un réseau de communication Ip. Il utilise les hôtes comme serveurs de communication et construit ainsi les systèmes IP PBX, passerelle VoIP,... Contrairement à certains serveurs VoIP, celui-ci supporte toujours les communications analogique.
+* ### asterisk
+Utilisé dans énormément de secteurs, Asterisk est un framework gratuit et open source permettant de mettre en place un réseau de communication IP. Il utilise les hôtes comme serveurs de communication et construit ainsi les systèmes IP PBX, passerelle VoIP,... Contrairement à certains serveurs VoIP, celui-ci supporte toujours les communications analogique.
 * ### Issabel  
 Issabel n'est pas uniquement un serveur VoIP gratuit open source mais incorpore egalement une base de donnée ,PBX et un serveur mail, Issabel est basé sur Asterisk. Il fournit également un outil de vidéoconférence appelé "Issabel Meet" et des intégrations CRM permettant un contact plus facile et efficace avec les clients.
 * ### 3cx  
