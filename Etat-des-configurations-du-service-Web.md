@@ -14,4 +14,7 @@ Voici les fonctionnalités qui fonctionnent :
 
 Ne fonctionnent pas : 
 
-- https : les certificas doivent encore etre generer
+- https : les certificats doivent encore être générer
+
+Comment vérifier ?:
+Ouvrir la page web www.l2-7.ephec-ti.be ou b2b.l2-7.ephec-ti.be
