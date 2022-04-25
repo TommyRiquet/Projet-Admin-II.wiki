@@ -20,19 +20,21 @@ Afin de contrôler le traffic web généré par les employés, un proxy HTTP pou
 L'analyse du SOA Interne et du Résolveur sera la même que l'analyse du SOA Externe.  
 [Voir Analyse DNS](https://github.com/TommyRiquet/Projet-Admin-II/wiki/Analyse-service-DNS)
 
-### Partage de fichiers
+### Partage de fichiers  
+  
+Samba : logiciel développé par "The Samba Team" en 1992, qui permet l'implémentation des protocoles SMB/CIFS de Windows sur des machines Linux⁵  
+ProFTPD : Serveur FTP libre sous Unix développé en 2000¹⁰  
+Filezilla Server : Serveur FTP sous Windows développé par Tim Kosse¹⁵ en 2001  
+NFS server : Serveur NFS sous Linux   
+  
 #### Comparatif des solutions possibles  
-Samba : logiciel développé par "The Samba Team" en 1992, qui permet l'implémentation des protocoles SMB/CIFS de Windows sur des machines Linux⁵
-ProFTPD : Serveur FTP libre sous Unix développé en 2000¹⁰
-Filezilla Server : Serveur FTP sous Windows développé par Tim Kosse¹⁵ en 2001
-NFS server : Serveur NFS sous Linux 
 
-| Solution | Protocole |  OS | Open source | Documentation |
-|---|---|---|---|---|
-| Samba | SMB (Server Message Block)/CIFS(Common Internet File System)⁴ | Windows, Unix⁴ et MacOS⁵ | Oui |Très Complète⁶ | 
-| ProFTPd | FTP (File Transfer Protocol)⁹ | Unix⁹ | Oui¹⁰ | Suffisante¹¹ |  
-| FileZilla Server | FTP (File Transfer Protocol)¹⁵ | Windows¹⁵ | Non¹³ | Suffisante¹⁴ |  
-| NFS Server | NFS (Network File System)⁸   | Principalement Unix⁸ | Oui | Suffisante⁷ | 
+| Solution | Protocole |  OS | Open source |  Client-Serveur | IPV6 |Documentation |
+|---|---|---|---|---|---|---|
+| Samba | SMB (Server Message Block)<br>CIFS(Common Internet File System)⁴ | Windows, Unix⁴ et MacOS⁵ | Oui | Oui | Oui | Très Complète⁶ |
+| ProFTPd | FTP (File Transfer Protocol)⁹ | Unix⁹ | Oui¹⁰ |   Oui |Oui| Suffisante¹¹ |
+| FileZilla Server | FTP (File Transfer Protocol)¹⁵ | Windows¹⁵ | Non¹³ |  Oui | Oui | Suffisante¹⁴ |
+| NFS Server | NFS (Network File System)⁸   | Principalement Unix⁸ | Oui |  Oui | Oui | Suffisante⁷ |
 
 ## Choix, descriptif précis et justification de la solution
 #### Samba
