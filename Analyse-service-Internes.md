@@ -8,7 +8,7 @@ Statut de l'étape : Pas commencée
 
 - SOA Interne pour la zone woodytoys.be(l2-7.ephec-ti.be)
 - Résolveur Interne pour effectuer des requêtes récursives, afin de ne pas dépendre de fournisseurs de services extérieurs pour la résolution de noms¹
-- Serveur de fichiers pour permettre aux postes clients de se partager des fichiers
+- Serveur de fichiers pour permettre aux postes clients de se partager des fichiers à travers le réseau
 - [Schéma d'addressage des IPs](https://github.com/TommyRiquet/Projet-Admin-II/wiki/Sch%C3%A9ma-WoodyToys)
   
 Afin de contrôler le traffic web généré par les employés, un proxy HTTP pourra être envisagé ([voir Sécurisation](https://github.com/TommyRiquet/Projet-Admin-II/wiki/S%C3%A9curisation-du-service-Internes))    
