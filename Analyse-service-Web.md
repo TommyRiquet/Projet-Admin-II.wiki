@@ -27,7 +27,7 @@ Le client présente quelques besoins techniques dans le cahier de charges:
 |---|---|---|---|---|---|---|
 | Apache | Oui | Unix et Windows | ****Modulaire | Gratuit | *Statique : Lent<br>*Dynamique : Rapide  | Très complète avec plein d'exemples |
 | NGINX | Oui| Unix et Windows | ****Modulaire depuis NGINX version 1.11.5 | Gratuit | **Léger et très rapide | Complète |
-| Microsoft IIS | Non | Windows | ****Modulaire depuis IIS 8 | Payant(License Windows)⁷ | ***Lourd | Insuffisante |
+| Microsoft IIS | Non | Windows | ****Modulaire depuis IIS 8 | Payant(License Windows)⁷ | ***Lent et pas optimisé | Insuffisante |
 
 *[Benchmark ( Apache - NGINX )](https://hackr.io/blog/nginx-vs-apache)  
 **[Benchmark 2 ( Apache - NGINX )](https://www.rootusers.com/linux-web-server-performance-benchmark-2016-results/)  
