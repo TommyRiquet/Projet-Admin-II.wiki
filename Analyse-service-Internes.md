@@ -21,19 +21,23 @@ L'analyse du SOA Interne et du Résolveur sera la même que l'analyse du SOA Ext
 [Voir Analyse DNS](https://github.com/TommyRiquet/Projet-Admin-II/wiki/Analyse-service-DNS)
 
 ### Partage de fichiers
-#### Comparatif des solutions possibles
+#### Comparatif des solutions possibles  
+Samba : logiciel développé par "The Samba Team" en 1992, qui permet l'implémentation des protocoles SMB/CIFS de Windows sur des machines Linux⁵
+ProFTPD : Serveur FTP libre sous Unix développé en 2000¹⁰
+Filezilla Server : Serveur FTP sous Windows développé par Tim Kosse¹⁵ en 2001
+NFS server : Serveur NFS sous Linux 
 
 | Solution | Protocole |  OS | Open source | Documentation |
 |---|---|---|---|---|
-| Samba | SMB (Server Message Block)/CIFS(Common Internet File System) | Windows, Unix et MacOS | Oui |Très Complète | 
-| ProFTPd | FTP (File Transfer Protocol) | Unix | Oui | Insuffisante |  
-| FileZilla Server | FTP (File Transfer Protocol) | Windows | Oui | Suffisante |  
-| NFS Server | NFS (Network File System)   | Principalement Unix | Oui | Suffisante | 
+| Samba | SMB (Server Message Block)/CIFS(Common Internet File System)⁴ | Windows, Unix⁴ et MacOS⁵ | Oui |Très Complète⁶ | 
+| ProFTPd | FTP (File Transfer Protocol)⁹ | Unix⁹ | Oui¹⁰ | Suffisante¹¹ |  
+| FileZilla Server | FTP (File Transfer Protocol)¹⁵ | Windows¹⁵ | Non¹³ | Suffisante¹⁴ |  
+| NFS Server | NFS (Network File System)⁸   | Principalement Unix⁸ | Oui | Suffisante⁷ | 
 
 ## Choix, descriptif précis et justification de la solution
 #### Samba
-Suite à l'analyse faite précédemment, nous avons décidé d'utiliser Samba pour implémenter un serveur de fichiers dans le réseau.
-Samba est compatible avec tous les Systèmes d'exploitation, et possède une hiérarchisation des fichiers qui est très utile dans l'utilisation d'un serveur de fichiers
+Suite à l'analyse faite précédemment, nous avons décidé d'utiliser Samba pour implémenter un serveur de fichiers dans le réseau.  
+Samba est compatible avec tous les Systèmes d'exploitation, et peut s'intégrer à un domaine Active Directory, pour gérer les identifications et les authentifications au réseau , peu importe l'OS de la machine client.
 Samba possède aussi une grande documentation, traduite en plusieurs langages, et de très nombreux tutoriels sur Internet pour résoudre les éventuels problèmes qu'on pourrait rencontrer lors de l'implémentation. 
 
 
@@ -63,14 +67,15 @@ Samba possède aussi une grande documentation, traduite en plusieurs langages, e
 
 #### ProFTPD
 ##### ⁹ProFTPD.org, [En ligne],  http://www.proftpd.org/   , (Consulté le 24 avril 2022 ). 
-##### ¹⁰Github,ProFTPD Repo, [En ligne],  https://github.com/proftpd/proftpd   , (Consulté le 24 avril 2022 ). 
-##### ¹¹Wikipedia, ProFTPD, [En ligne], https://fr.wikipedia.org/wiki/ProFTPd     , (Consulté le 24 avril 2022 ). 
+##### ¹⁰Github,ProFTPD Repo, [En ligne],  https://github.com/proftpd/proftpd   , (Consulté le 24 avril 2022 ).  
+##### ¹¹ProFTPD.org,Documentation, [En ligne],  http://www.proftpd.org/docs/   , (Consulté le 24 avril 2022 ).  
+##### ¹²Wikipedia, ProFTPD, [En ligne], https://fr.wikipedia.org/wiki/ProFTPd     , (Consulté le 24 avril 2022 ). 
 
 #### FileZilla
-##### ¹²wiki.filezilla-project.org, [En ligne], https://wiki.filezilla-project.org/Main_Page    , (Consulté le 24 avril 2022 ). 
-##### ¹³wiki.filezilla-project.org, Documentation,[En ligne],  https://wiki.filezilla-project.org/Documentation  , (Consulté le 24 avril 2022 ). 
+##### ¹³wiki.filezilla-project.org, [En ligne], https://wiki.filezilla-project.org/Main_Page    , (Consulté le 24 avril 2022 ). 
+##### ¹⁴wiki.filezilla-project.org, Documentation,[En ligne],  https://wiki.filezilla-project.org/Documentation  , (Consulté le 24 avril 2022 ). 
+##### ¹⁵Wikipedia, FileZilla Server,[En ligne],   https://fr.wikipedia.org/wiki/FileZilla_Server  , (Consulté le 24 avril 2022 ). 
 
- 
   
   
   
