@@ -32,7 +32,7 @@ Issabel n'est pas uniquement un serveur VoIP gratuit open source mais il incorpo
 
 
 ## Choix et justification d'une solution
-Apres une analyse aprofondie des differentes option qui s'offrai a nous, nous avons opté pour Asterisk qui reprend les critères demandés par notre client. Celui-ci permet la mise en place d'un serveur VoIP complet comprenant un accès réseau VoIP à distance et en interne, un serveur stockant les messages vocaux et mettant à disposition le choix entre des appels vidéos et audio. Le serveur supporte toujours les communications analogiques. De plus l'utilisation de l'interface web en tant que softphone est idéale pour la secrétaire et ce serveur VoIP lui permettra de pouvoir rediriger les appels destinés au directeur. Il existe également une application « Asterisk Connect » permettant de se connecter à Asterisk sur smartphone ce qui est indispensables pour les commerciaux lors de leurs déplacements. Contrairement à 3CX qui met en place un système d'abonnement par poste utilisateur, celui-ci est totalement gratuit, libre d'utilisation et possèdent une documentation et une communauté bien plus considérable comparé à Issabel, ce qui facilite la la configuration et la recherche d'informations, de plus contraitrement a Issabel Asterisk n'embarque pas de fonctionalitée qui nous seron superflue comme le mail.
+Après une analyse approfondie des différentes options qui s'offraient à nous, nous avons opté pour Asterisk, qui reprend les critères demandés par notre client. Celui-ci permet la mise en place d'un serveur VoIP complet comprenant un accès réseau VoIP à distance et en interne, un serveur stockant les messages vocaux et mettant à disposition le choix entre des appels audios et/ou vidéos. Le serveur supporte toujours les communications analogiques.  De plus l'utilisation de l'interface web en tant que softphone est idéale pour la secrétaire et ce serveur VoIP lui permettra de pouvoir rediriger les appels destinés au directeur, par exemple. Il existe également une application « Asterisk Connect » permettant de se connecter à Asterisk sur smartphone, ce qui est indispensable pour les commerciaux lors de leurs déplacements.   Contrairement à 3CX qui met en place un système d'abonnement par poste utilisateur, celui-ci est totalement gratuit et libre d'utilisation. De plus, il possède une documentation et une communauté bien plus considérable comparées à celles d'Issabel, ce qui facilite la configuration et la recherche d'information. Enfin, contraitrement à Issabel, Asterisk n'embarque pas de fonctionnalités qui nous seront superflues, comme le mail.
 
 ## Schéma du réseau WoodyToys
 
@@ -43,27 +43,27 @@ Présenter et justifier l'agencement des éléments de ce service spécifique da
 
 ## Liste des tâches
 
-Présentation des tâches à effectuer pour configurer le service.  Le responsable de la configuration coche les cases réalisées au fur et à mesure de l'avancement.  
+Présentation des tâches à effectuer pour configurer le service. Le responsable de la configuration coche les cases réalisées au fur et à mesure de l'avancement.  
 
 En Interne : 
-- [ ] Chaque employé a à disposition un identifiant SIP et possède une boite vocale.
+- [ ] Chaque employé.e a à disposition un identifiant SIP et possède une boite vocale.
 
-- [ ] La communication entre services est fonctionnelle.
+- [ ] La communication entre les services est fonctionnelle.
 
-- [ ] Le directeur et la secrétaire peuvent appeler n'importe quel employé.
+- [ ] Le directeur et la secrétaire peuvent appeler n'importe quel employé.e.
 
-- [ ] Le service comptable doit disposer d'un numéro unique.
+- [ ] Le service comptable dispose d'un numéro unique.
 
-- [ ] Les appels extérieurs sont redirigés vers la secrétaire.
+- [ ] Les appels extérieurs sont automatiquement redirigés vers la secrétaire.
 
-- [ ] Les appels vers la dirrection son rediriger vers la secrétaire.
+- [ ] Les appels vers la direction (internes ou externes) sont redirigés vers la secrétaire.
 
 En externe :
-- [ ] L'entreprise a l'adresse « contact@l2-5.ephec-ti.be » comme identifiant SIP publique et permet la communication avec n'importe adresse SIP publique.
+- [ ] L'entreprise possède l'adresse « contact@l2-5.ephec-ti.be » comme identifiant SIP publique et celle-ci permet la communication avec n'importe quelle adresse SIP publique.
 
-- [ ] Le directeur, la secrétaire, les services commerciaux et comptables doivent pouvoir joindre l'extérieur.
+- [ ] Le directeur, la secrétaire, les services commerciaux et les comptables doivent pouvoir joindre l'extérieur.
 
 ## Sources
 https://fr.wikipedia.org/wiki/Asterisk_(logiciel)  
 https://en.wikipedia.org/wiki/Issabel  
-https://en.wikipedia.org/wiki/3CX  
+https://en.wikipedia.org/wiki/3CX
