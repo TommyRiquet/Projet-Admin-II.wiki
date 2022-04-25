@@ -17,7 +17,7 @@ Le client présente quelques besoins techniques dans le cahier de charges:
 ## Descriptif des solutions possibles  
 
 - Apache : Le plus populaire, a été crée par la fondation Apache en 1995², il propose un serveur HTTP classique⁵
-- NGINX : Le plus performant, écrit par Igor Sysoev en 2004³ , il propose un serveur Web en plus d'un reverse proxy⁶
+- NGINX : Le plus performant, écrit par Igor Sysoev en 2004³ , il propose un serveur Web en plus d'un reverse proxy⁷
 - IIS : Serveur Web proposé par Microsoft en 1995 sous Windows NT 3.51⁴
 
 
@@ -27,7 +27,7 @@ Le client présente quelques besoins techniques dans le cahier de charges:
 |---|---|---|---|---|---|---|
 | Apache | Oui | Unix et Windows | ****Modulaire | Gratuit | *Statique : Lent<br>*Dynamique : Rapide  | Très complète avec plein d'exemples |
 | NGINX | Oui| Unix et Windows | ****Modulaire depuis NGINX version 1.11.5 | Gratuit | **Léger et très rapide | Complète |
-| Microsoft IIS | Non | Windows | ****Modulaire depuis IIS 8 | Payant(License Windows)⁷ | ***Lent et pas optimisé | Insuffisante |
+| Microsoft IIS | Non | Windows | ****Modulaire depuis IIS 8 | Payant(License Windows)⁸ | ***Lent et pas optimisé | Insuffisante |
 
 *[Benchmark ( Apache - NGINX )](https://hackr.io/blog/nginx-vs-apache)  
 **[Benchmark 2 ( Apache - NGINX )](https://www.rootusers.com/linux-web-server-performance-benchmark-2016-results/)  
@@ -39,7 +39,7 @@ Le client présente quelques besoins techniques dans le cahier de charges:
 #### Serveur Apache HTTPS
 Suite à l'analyse, nous avons décidé d'utiliser Apache, car même si NGINX est plus performant**, Apache propose un module PHP très simple à implémenter, dont nous aurons besoin .  
 Apache est aussi favoris de part sa simplicité de configuration, par rapport à NGINX. Il est beaucoup plus facile à installer et à configurer que ce dernier.  
-NGINX propose par contre un reverse proxy intégré⁶, mais après discussion, des solutions existent aussi du coté de chez Apache⁸.   
+NGINX propose par contre un reverse proxy intégré⁷, mais après discussion, des solutions existent aussi du coté de chez Apache⁶.   
 
 ## Eléments de configuration
 
@@ -61,10 +61,12 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 ##### ⁴Wikipedia, _Microsoft IIS_, [En ligne], https://fr.wikipedia.org/wiki/Internet_Information_Services  , (Consulté le 15 avril 2022 ).  
   
 ##### ⁵Apache, [En ligne], https://httpd.apache.org/ , (Consulté le 15 avril 2022 ).  
-##### ⁸Apache, Security Tips, [En ligne], https://httpd.apache.org/docs/2.4/fr/misc/security_tips.html , (Consulté le 15 avril 2022 ).  
-##### ⁶Nginx , [En ligne], https://www.nginx.com/, (Consulté le 15 avril 2022 ).  
-##### ⁷Microsoft IIS , [En ligne], https://www.iis.net/  , (Consulté le 15 avril 2022 ).  
-
+##### ⁶Apache, Security Tips, [En ligne], https://httpd.apache.org/docs/2.4/fr/misc/security_tips.html , (Consulté le 15 avril 2022 ).  
+##### ⁷Nginx , [En ligne], https://www.nginx.com/, (Consulté le 15 avril 2022 ).  
+##### ⁸Microsoft IIS , [En ligne], https://www.iis.net/  , (Consulté le 15 avril 2022 ).  
+  
+  
+#### Benchmarks
 ##### Hackr.io, Benchmark ( Apache - NGINX ), [En ligne], https://hackr.io/blog/nginx-vs-apache , (Consulté le 22 avril 2022 ).  
 ##### Rootusers.com, Benchmark 2 ( Apache - NGINX ), [En ligne], https://www.rootusers.com/linux-web-server-performance-benchmark-2016-results/, (Consulté le 22 avril 2022 ).  
 ##### Rootusers, Benchmark ( Microsoft IIS ), [En ligne], https://www.rootusers.com/windows-iis-speed-test-benchmark-2017-results/ , (Consulté le 22 avril 2022 ).  
