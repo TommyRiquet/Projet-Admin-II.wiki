@@ -7,7 +7,7 @@ Statut de l'étape : En cours
 ## Besoins techniques 
 * Un serveur VoIP.
 * Un plan d'adressage en téléphonie IP.
-* Communication internes et externes vers l'entreprise à partir de tout type de terminal (Ordinateur, Téléphone,..).
+* Communication internes et externes vers l'entreprise à partir de tout type de terminal (Ordinateur, Téléphone IP, Smartphone..).
 * Une boite a message vocaux est disponible.
 * Le plan d'addressage dois permetre la fussion du reseau avec celui d'une entreprise concurente rachtée sans demander de modification.
 * possiblilitée d'ajouter des fonctionnalités supplémentaires comme de la vidéoconférence et permettre la communication à partir d'un téléphone ou d'une passerelle SIP vers la téléphonie traditionnelle.
@@ -24,8 +24,8 @@ Issabel n'est pas uniquement un serveur VoIP gratuit open source mais incorpore 
 
 | Solution |  Prix |   Supporté sur |  Types de communication |   Fonctionnalités |  Avantages |   Désavantages |
 |---  |---  |---  |---  |---  |---  |--- |
-| Asterisk |	Logiciel libre |	Linux |	Vidéoconférence, messagerie SMS, transmission et réception de fax |	Interface web, Voicemail, supporte les softphones, transferts, enregistrements d'appels et est possible de passer par une application mobile |	Permet un accès au réseau VoIP à distance en connexion WiFi, Prise en charge de la plupart des terminaux, serveur de messages vocaux, Appel vidéo et audio |	Débit dépendant de la bande passante de la connexion internet |
-| Issabel |  Logiciel libre |  Windows, MacOS et Linux |  fonctionnalités de « Call Center », appels audio et vidéoconférences	Conversion de fax à emails, supporte les softphones et possède un voicemail |  Activement en développement, Intégrations des CRM les plus utilisés, Outil de vidéoconférence |  Peu utilisé comparé aux autres serveurs VoIP, difficulté à trouver de la documentation |
+| Asterisk |	Logiciel libre |	Linux |	Vidéoconférence, messagerie SMS, transmission et réception de fax |	Interface web, Voicemail, supporte les softphones, transferts, enregistrements d'appels et est possible de passer par une application mobile |	Permet un accès au réseau VoIP à distance en connexion WiFi, Prise en charge de la plupart des terminaux, boîte vocale, Appel vidéo et audio |	Débit dépendant de la bande passante de la connexion internet |
+| Issabel |  Logiciel libre |  Windows, MacOS et Linux |  fonctionnalités de « Call Center », appels audio et vidéoconférences	Conversion de fax à emails, softphones et voicemail |  Activement en développement, Intégrations des CRM les plus utilisés, Outil de vidéoconférence |  Peu utilisé comparé aux autres serveurs VoIP, documentation éparse |
 | 3cx |  Logiciel propriétaire |  Windows, linux, macOS, Android, iOS, Web |  appels vidéos ou audios |  Softphones, files d'attente, intégration facebook et CRM |  fonctionnalité de cloud, simple d'installation et d'administration |  Le système d'abonnement peut devenir très vite coûteux selon le nombre d'employés |
 
 
