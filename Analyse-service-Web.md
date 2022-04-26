@@ -11,7 +11,7 @@ Le client présente quelques besoins techniques dans le cahier de charges:
 1. Un portail Web public pour les visiteurs en HTML/CSS  
 2. Un site de vente en ligne pour les revendeurs B2B en PHP/MySQL  
 - Une DB pour contenir les données du site de vente ( clients, commandes, livraison, etc...)
-- [Schéma d'addressage](https://github.com/TommyRiquet/Projet-Admin-II/wiki/Sch%C3%A9ma-WoodyToys) : 
+- [Schéma](https://github.com/TommyRiquet/Projet-Admin-II/wiki/Sch%C3%A9ma-WoodyToys) : 
 Le serveur Web se trouve dans la DMZ car il doit être accessible par les visiteurs de l'extérieur  
 
 # Identification et comparaison des solutions possibles
