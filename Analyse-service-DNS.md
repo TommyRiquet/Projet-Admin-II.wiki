@@ -8,25 +8,25 @@ Le client a aussi besoin d'un résolveur, donc d'un DNS Externe qui se chargera 
 # Identification et comparaison des solutions possibles
 
 ## Descriptif des solutions possibles
-- A. BIND9 : BIND est le plus utilisé , 79% des serveurs en 2008 d'après Wikipedia, BIND9 est la dernière version de celui-ci 
-- B. Microsoft DNS : Service DNS de Microsoft 
-- C. Dnsmasq : server léger sous Linux, utilisé pour un petit réseau ou un poste de travail⁴
-- D. Secure64 DNS : Crée par Secure64 Software Corporation , il est utilisé par quelques grosses boites tel que Verizon ou Movistar
+- A. BIND9 : BIND est le plus utilisé , 79% des serveurs en 2008 d'après Wikipedia, BIND9 est la dernière version de celui-ci¹ ² 
+- B. Microsoft DNS : Service DNS de Microsoft¹ ⁷
+- C. Dnsmasq : server léger sous Linux, utilisé pour un petit réseau ou un poste de travail¹ ⁴
+- D. Secure64 DNS : Crée par Secure64 Software Corporation , il est utilisé par quelques grosses boites tel que Verizon ou Movistar¹ ⁶
 
 
 ## Comparatif (non finalisé)
 
-| Solution |  Sécurité	|   Avantage 	|   Inconvénient |
-|---   |---	|---	|---	|
-| A     |   - ACL<br>-Chroot<br>-Setuid<br>-Dynamic Update Security|   -Le plus utilisé<br>-Facile d'utilisation	|   -Lourd	|
-| B  	|  -Microsoft defender<br>	|  -mise a jours rapide<br>-grosse équipe	|   -sous Windows Server<br>	|
-| C  	|   	|   -Hyper léger<br>-sous Linux	|   -très vulnérable<br> -limité au réseaux raccorder a un modem et virtuel	|
-| D  	|   -SecureOS kernel<br>-Service DNS Guard	|   -Orienté sécurité	|   -Difficile d'implémenter	|
+| Solution | open source | déploiement |  Sécurité | Documentation | prix |
+|---   |---	|---	|---	|---   |---   |
+| A     | oui | -Windows<br>-Unix<br>-le plus deploiyé |  - ACL<br>-Chroot<br>-Setuid<br>-Dynamic Update Security| -Documentation riche et bien expliquée | gratuit | 
+| B  	| non | -Windows | -Microsoft defender<br> | -documentation complète  |gratuit |
+| C  	| oui | -Unix<br>-Dans une maison ou environnement virtuel | -vulnérable | -documentation restreinte avec peu d'exemple | gratuit |
+| D  	| non |  -Windows<br>-Unix | -SecureOS kernel<br>-Service DNS Guard | documentation très peu fournie | gratuit|
 
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à notre analyse des différentes solutions envisagées, nous avons choisi de garder BIND9. Ce dernier nous permet toutes les utilisations dont nous avons besoin pour le DNS, c'est-à-dire un SOA interne et externe, mais aussi un résolveur. De plus, il offre une grande sécurité ce qui convient parfaitement pour la demande du client. 
+Suite à notre analyse des différentes solutions envisagées, nous avons choisi de garder BIND9. Ce dernier nous permet toutes les utilisations dont nous avons besoin pour le DNS, c'est-à-dire un SOA interne et externe, mais aussi un résolveur. De plus, il offre une grande sécurité grâce a des acces-list ce qui permet de limiter les postes pouvant accéder a certaine information, le chroot pour pouvoir changer le répertoire racine, le Setuid nous permet de changer les droit utilisateur, et pour finir la dinamic update security permet de crypter l'authentification ce qui évite l'utilisation d'adresse ip ou préfix réseaux³ ce qui convient parfaitement pour la demande du client. 
 
 ## Eléments de configuration
 
