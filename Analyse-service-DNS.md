@@ -10,7 +10,7 @@ Le client a aussi besoin d'un résolveur, donc d'un DNS Externe qui se chargera 
 ## Descriptif des solutions possibles
 - A. BIND9 : BIND est le plus utilisé , 79% des serveurs en 2008 d'après Wikipedia, BIND9 est la dernière version de celui-ci 
 - B. Microsoft DNS : Service DNS de Microsoft 
-- C. Dnsmasq : server léger sous Linux, utilisé pour un petit réseau ou un poste de travail
+- C. Dnsmasq : server léger sous Linux, utilisé pour un petit réseau ou un poste de travail⁴
 - D. Secure64 DNS : Crée par Secure64 Software Corporation , il est utilisé par quelques grosses boites tel que Verizon ou Movistar
 
 
@@ -20,7 +20,7 @@ Le client a aussi besoin d'un résolveur, donc d'un DNS Externe qui se chargera 
 |---   |---	|---	|---	|
 | A     |   - ACL<br>-Chroot<br>-Setuid<br>-Dynamic Update Security|   -Le plus utilisé<br>-Facile d'utilisation	|   -Lourd	|
 | B  	|  -Microsoft defender<br>	|  -mise a jours rapide<br>-grosse équipe	|   -sous Windows Server<br>	|
-| C  	|   	|   -Hyper léger<br>-sous Linux	|   -très vulnérable<br>	|
+| C  	|   	|   -Hyper léger<br>-sous Linux	|   -très vulnérable<br> -limité au réseaux raccorder a un modem et virtuel	|
 | D  	|   -SecureOS kernel<br>-Service DNS Guard	|   -Orienté sécurité	|   -Difficile d'implémenter	|
 
 
@@ -41,12 +41,12 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 
 ## Source 
 
-https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software  
-https://en.wikipedia.org/wiki/BIND  
-https://bind9.readthedocs.io/en/latest/security.html#dynamic-update-security  
-⁴https://en.wikipedia.org/wiki/Dnsmasq  
-https://unit42.paloaltonetworks.com/overview-of-dnsmasq-vulnerabilities-the-dangers-of-dns-cache-poisoning/  
-https://en.wikipedia.org/wiki/Secure64_Software  
-https://en.wikipedia.org/wiki/Microsoft_DNS  
+#### ¹Wikipédia, _Comparison of DNS server software_, [en ligne], https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software  
+#### ²Wikipédia, _BIND_, [en ligne], https://en.wikipedia.org/wiki/BIND  
+#### ³Bind9, _dynamic update security_, [en ligne], https://bind9.readthedocs.io/en/latest/security.html#dynamic-update-security  
+#### ⁴Wikipédia, _Dnsmasq_, [en ligne], https://en.wikipedia.org/wiki/Dnsmasq  
+#### ⁵Unit42, _overview of dnsmasq vulnerabilities the dangers of dns cache poisoning_, [en ligne], https://unit42.paloaltonetworks.com/overview-of-dnsmasq-vulnerabilities-the-dangers-of-dns-cache-poisoning/  
+#### ⁶Wikipédia, _Secure64 Software_, [en ligne], https://en.wikipedia.org/wiki/Secure64_Software  
+#### ⁷Wikipédia, _Microsoft DNS_, [en ligne], https://en.wikipedia.org/wiki/Microsoft_DNS  
 
 
