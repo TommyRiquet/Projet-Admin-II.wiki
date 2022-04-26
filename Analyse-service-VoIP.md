@@ -40,6 +40,33 @@ Après une analyse approfondie des différentes options qui s'offraient à nous,
 
 Présenter et justifier l'agencement des éléments de ce service spécifique dans le schéma réseau global de l'infrastructure telle qu'elle pourrait être déployée dans l'entreprise.  
 
+## Plan de numérotation :
+
+|  Département | Numéro |
+|--- |--- |
+| Direction  | 50  |
+| Secrétariat | 100 |
+| Atelier | 150 |
+| Hangar | 200 |
+| Comptabilité poste commun |	250 |
+| Comptabilité poste numéro 1 |	251 |
+| Comptabilité poste numéro 2 |	252 |
+| Commerciaux poste numéro 1 |	300 |
+| Commerciaux poste numéro 2 |	301 |
+
+50 -> 99 = Direction
+
+100 -> 149 = Secrétariat
+
+150 -> 199 = Atelier
+
+200 -> 249 = Hangar
+
+250 -> 299 = Comptabilité
+
+300 -> 349 = Commerciaux
+
+Le plan de numérotation est organisée de telle façon à avoir un numéro unique pour chaque poste. Chaque service a un maximum de 49 postes c'est à dire par exemple le service comptabilité est caractérisé par un numéro de 250 à 299 et à chaque nouveau poste, le numéro est incrémenté de 1.
 
 ## Liste des tâches
 
