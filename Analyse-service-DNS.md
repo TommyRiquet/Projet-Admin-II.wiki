@@ -26,7 +26,7 @@ Le client a aussi besoin d'un résolveur, donc d'un DNS Externe qui se chargera 
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à notre analyse des différentes solutions envisagées, nous avons choisi de garder BIND9. Ce dernier nous permet toutes les utilisations dont nous avons besoin pour le DNS, c'est-à-dire un SOA interne et externe, mais aussi un résolveur. De plus, il offre une grande sécurité grâce a des acces-list ce qui permet de limiter les postes pouvant accéder a certaine information, le chroot pour pouvoir changer le répertoire racine, le Setuid nous permet de changer les droit utilisateur, et pour finir la dinamic update security permet de crypter l'authentification ce qui évite l'utilisation d'adresse ip ou préfix réseaux³ ce qui convient parfaitement pour la demande du client. 
+Suite à notre analyse des différentes solutions envisagées, nous avons choisi de garder BIND9. Ce dernier nous permet toutes les utilisations dont nous avons besoin pour le DNS, c'est-à-dire un SOA interne et externe, mais aussi un résolveur. De plus, il offre une grande sécurité grâce a des acces-list ce qui permet de limiter les postes pouvant accéder a certaines informations, le chroot pour pouvoir changer le répertoire racine, le Setuid nous permet de changer les droits utilisateurs, et pour finir la dinamic update security permet de crypter l'authentification ce qui évite l'utilisation d'adresse ip ou préfix réseaux³ ce qui convient parfaitement pour la demande du client. 
 
 ## Eléments de configuration
 
