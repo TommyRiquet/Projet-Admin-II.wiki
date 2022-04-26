@@ -6,7 +6,7 @@
 
 Ce schéma est divisé en 3 zones ;  
 -La DMZ (Demilitarized Zone) composé des services accessible de l'extérieur et l'intérieur du réseau  
--La Zone Interne composé des services internes du réseau  
+-La Zone Interne composé des services internes du réseau  (uniquement accessible depuis l'intérieur)
 -Le Lan composé des différents postes clients  
 
 
