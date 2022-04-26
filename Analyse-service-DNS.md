@@ -48,3 +48,4 @@ https://en.wikipedia.org/wiki/Dnsmasq
 https://unit42.paloaltonetworks.com/overview-of-dnsmasq-vulnerabilities-the-dangers-of-dns-cache-poisoning/  
 https://en.wikipedia.org/wiki/Secure64_Software  
 https://en.wikipedia.org/wiki/Microsoft_DNS  
+
