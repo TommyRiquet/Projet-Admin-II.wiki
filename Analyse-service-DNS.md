@@ -14,19 +14,19 @@ Le client a aussi besoin d'un résolveur, donc d'un DNS Externe qui se chargera 
 - D. Secure64 DNS : Crée par Secure64 Software Corporation , il est utilisé par quelques grosses boites tel que Verizon ou Movistar¹ ⁶
 
 
-## Comparatif (non finalisé)
+## Comparatif 
 
-| Solution | open source | déploiement |  Sécurité | Documentation | prix |
-|---   |---	|---	|---	|---   |---   |
-| A     | oui | -Windows<br>-Unix<br>-le plus deploiyé |  - ACL<br>-Chroot<br>-Setuid<br>-Dynamic Update Security| -Documentation riche et bien expliquée | gratuit | 
-| B  	| non | -Windows | -Microsoft defender<br> | -documentation complète  |gratuit |
-| C  	| oui | -Unix<br>-Dans une maison ou environnement virtuel | -vulnérable | -documentation restreinte avec peu d'exemple | gratuit |
-| D  	| non |  -Windows<br>-Unix | -SecureOS kernel<br>-Service DNS Guard | documentation très peu fournie | gratuit|
+| Solution | open source | déploiement |  Sécurité | Fonction | Documentation | prix |
+|---   |---	|---	|---	|---   |---   |---   |
+| A     | oui | -Windows<br>-Unix<br>-le plus deploiyé |  - ACL<br>-Chroot<br>-Setuid<br>-Dynamic Update Security| -resoler<br>-SOA interne<br>-SOA externe | -Documentation riche et bien expliquée | gratuit | 
+| B  	| non | -Windows | -Microsoft defender<br> | -SOA externe<br>-SOA interne | -documentation complète  |gratuit |
+| C  	| oui | -Unix | -vulnérable | -resolveur uniquement | -documentation restreinte avec peu d'exemple | gratuit |
+| D  	| non |  -Windows<br>-Unix | -SecureOS kernel<br>-Service DNS Guard | -SOA interne<br>-SOA externe | documentation très peu fournie | gratuit|
 
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à notre analyse des différentes solutions envisagées, nous avons choisi de garder BIND9. Ce dernier nous permet toutes les utilisations dont nous avons besoin pour le DNS, c'est-à-dire un SOA interne et externe, mais aussi un résolveur. De plus, il offre une grande sécurité grâce a des acces-list ce qui permet de limiter les postes pouvant accéder a certaines informations, le chroot pour pouvoir changer le répertoire racine, le Setuid nous permet de changer les droits utilisateurs, et pour finir la dinamic update security permet de crypter l'authentification ce qui évite l'utilisation d'adresse ip ou préfix réseaux³ ce qui convient parfaitement pour la demande du client. 
+Suite à notre analyse des différentes solutions envisagées, nous avons choisi de garder BIND9. Ce dernier nous permet toutes les utilisations dont nous avons besoin pour le DNS, c'est-à-dire un SOA interne et externe, mais aussi un résolveur. [De plus, il offre une grande sécurité grâce a des acces-list ce qui permet de limiter les postes pouvant accéder a certaines informations, le chroot pour pouvoir changer le répertoire racine, le Setuid nous permet de changer les droits utilisateurs, et pour finir la dinamic update security permet de crypter l'authentification ce qui évite l'utilisation d'adresse ip ou préfix réseaux³] (a modifier)  ce qui convient parfaitement pour la demande du client. 
 
 ## Eléments de configuration
 
