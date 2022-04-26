@@ -44,27 +44,16 @@ Présenter et justifier l'agencement des éléments de ce service spécifique da
 
 |  Département | Numéro |
 |--- |--- |
-| Direction  | 50  |
-| Secrétariat | 100 |
-| Atelier | 150 |
-| Hangar | 200 |
+| Direction  | 50 -> 99  |
+| Secrétariat | 100 -> 149 |
+| Atelier | 150 -> 199 |
+| Hangar | 200 -> 249 |
 | Comptabilité poste commun |	250 |
 | Comptabilité poste numéro 1 |	251 |
-| Comptabilité poste numéro 2 |	252 |
+| Comptabilité poste numéro 2 |	252 -> 299|
 | Commerciaux poste numéro 1 |	300 |
-| Commerciaux poste numéro 2 |	301 |
+| Commerciaux poste numéro 2 |	301 -> 349 |
 
-50 -> 99 = Direction
-
-100 -> 149 = Secrétariat
-
-150 -> 199 = Atelier
-
-200 -> 249 = Hangar
-
-250 -> 299 = Comptabilité
-
-300 -> 349 = Commerciaux
 
 Le plan de numérotation est organisée de telle façon à avoir un numéro unique pour chaque poste. Chaque service a un maximum de 49 postes c'est à dire par exemple le service comptabilité est caractérisé par un numéro de 250 à 299 et à chaque nouveau poste, le numéro est incrémenté de 1.
 
