@@ -32,16 +32,32 @@ Ils sont organisés de la manière suivante :
 
 ## Procédures et collecte d'information
 
-En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
+##### En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
-- Logs : Fichiers /X/Y/logs.log
-- Procédure de test 1 : Taper la commande "...." pour tester la joignabilité du service.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
+###### Les Logs
+Les logs relatifs à Apache2 se trouve dans le repertoire suivant :   
+/var/log/apache2/error.log  
+  
+Les logs du Site Vitrine se trouvent dans le fichiers /WoodyToys_error_logs/vitrine/vitrine_errors.log  
+Les logs du Site B2B se trouvent dans le fichiers /WoodyToys_error_logs/b2b/b2b_errors.log   
+  
+Nous avons décidé de séparer les logs des deux sites web dans deux fichiers de logs distincts pour bien dissocier les erreurs des différents sites web.   
+  
+###### Les Tests   
+
+Procédure de test du site vitrine :   
+Taper la commande "ping www.l2-7.ephec-ti.be" pour tester la joignabilité du site web vitrine.   
+Si le service ne répond pas aux pings, le site web vitrine n'est plus joignable.  
+
+- Procédure de test du site b2b :  
+Taper la commande "ping b2b.l2-7.ephec-ti.be" pour tester la joignabilité du site web b2b.  
+Si le service ne répond pas aux pings, le site web b2b n'est plus joignable.  
+  
 - Procédure de test 2 : Taper la commande "...." pour tester si le service répond XX à une requête YY.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
 
 ## Erreurs fréquentes
 
-- Oubli de la configuration des ports UDP => le service n'est pas joignable
-- Permissions incorrectes sur le fichier XXX  => La page demandée ne s'affiche pas
+- Erreur de syntaxe dans la configuration => le service n'est pas accessible.
 - ... 
 
 
