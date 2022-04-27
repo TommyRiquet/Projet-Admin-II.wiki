@@ -1,4 +1,5 @@
-* Identification des risques
+* Identification des risques  
+  * DoS/DDoS ou "attaque par dénis de service" : c'est le fait de surcharger un server en envoyer une surcharge du nombre de requête  
 
 * Contre-mesures contrant les risques identifiés
 
