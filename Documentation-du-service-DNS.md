@@ -10,12 +10,20 @@ Ils ont organisés de la manière suivante :
 # Maintenance
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
+### via docker :
+ * recrée l'image et relancer le service
 
- recrée l'image et relancer le service
+### hors de docker :
+ * mettre a jour le package de bind avec la commande :`sudo apt update && sudo apt upgrade`
+ * redemarer le service avec la commande :`sudo service bind9 restart`
+
 
 ## Procédure en cas d'ajout d'un record
-
-ajouter le record dans le fichier DNS/conf/db.l2-7.ephec-ti.be et recrée l'image puis relancer le container 
+### via docker :
+  ajouter le record dans le fichier DNS/conf/db.l2-7.ephec-ti.be et recrée l'image puis relancer le container 
+### hors de docker :
+ * ajouter le record dans le fichier DNS/conf/db.l2-7.ephec-ti.be 
+ * redemarer le service avec la commande :`sudo service bind9 restart`
 
 # Troubleshooting
 
