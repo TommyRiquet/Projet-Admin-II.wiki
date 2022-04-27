@@ -1,13 +1,14 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service A se trouvent ici (lien vers le répertoire github correspondant). 
+Les fichiers de configuration du service Web se trouvent [ici](https://github.com/TommyRiquet/Projet-Admin-II/tree/main/DMZ/WEB). 
 
-Ils ont organisés de la manière suivante : 
+Ils sont organisés de la manière suivante : 
 
-- Les utilisateurs sont définis dans le fichier xxx.cfg
-- Le service principal est configuré dans le fichier yyy.cfg
-- ... 
-- ... 
+- Les fichiers relatifs à la base de données sont définis dans le répertoire DB
+- Le fichier de configuration d'Apache2 se trouve dans config/apache2.conf
+- Les VirtualHost des différents site se trouve dans config/sites-available
+- Les fichiers du site web vitrine se trouve dans www/WoodyToys/vitrine
+- Les fichiers du site web dynamique se trouve dans www/WoodyToys/b2b
 
 # Maintenance
 
