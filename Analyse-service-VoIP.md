@@ -14,12 +14,12 @@ Statut de l'étape : En cours
 
 ## Identification et comparaison des solutions possibles
 
-* ### asterisk
-Utilisé dans énormément de secteurs, Asterisk est un framework gratuit et open source permettant de mettre en place un réseau de communication IP. Il utilise les hôtes comme serveurs de communication et construit ainsi les systèmes IP PBX, passerelle VoIP,... Contrairement à certains serveurs VoIP, celui-ci supporte toujours les communications analogiques.
+* ### Asterisk
+Logiciel Libre utiliser dans Enormement d'entreprise ,possede entre autre des fonctinalité de messagerie vocal , files d'attente redistribution d'appel. Du a ca nature modulaire il est simple de lui ajouter des modules pour la videoconference par example du plus si le module desirer ne conviens pas il est toujour possible de recompilier les sources.
 * ### Issabel  
-Issabel n'est pas uniquement un serveur VoIP gratuit open source mais il incorpore également une base de donnée, un commutateur PBX et un serveur mail. Issabel basé sur Asterisk. Il fournit de plus un outil de vidéoconférence appelé "Issabel Meet" et des intégrations CRM permettant un contact plus facile et plus efficace avec les clients.
+Issabel est un logiciel de voip opensource qui offre une interface web pour facilité la configuration. Il est basé sur Asterisk et offre un nombre de fonctionalité suplementaire comme les message instantané et un service d'email.
 * ### 3cx  
-3cx est un produit closed source et payant, bien qu'offrant une période gratuite d'un an et qu'exigeant un prix relativement faible. Il offre beaucoup de fonctionnalités comme ses alternatives opensource (communication crossplatform , PBX, ...).
+3cx est un logicile proprietaire et payant.Il propose tout les fontionalité standart d'un logiciel de VOIP mais propose aussi une tres bonne integration avec des CRM. malgrer la nature payante du produit une periode d'essay d'un an gratuite est disponible. Les serveur 3CX sont compatible avec Linux et Windows.
 
 
 | Solution |  Prix |   Supporté sur |  Types de communication |   Fonctionnalités |  Avantages |   Désavantages |
