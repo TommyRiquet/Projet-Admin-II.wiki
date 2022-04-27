@@ -6,7 +6,7 @@ Statut de l'étape : Pas commencée
 
 ## Besoins techniques 
 
-- SOA Interne pour la zone woodytoys.be(l2-7.ephec-ti.be)
+- SOA Interne pour la zone local.woodytoys.be(local.l2-7.ephec-ti.be)
 - Résolveur Interne pour effectuer des requêtes récursives, afin de ne pas dépendre de fournisseurs de services extérieurs pour la résolution de noms¹
 - Serveur de fichiers pour permettre aux postes clients de se partager des fichiers à travers le réseau
 - [Schéma d'addressage des IPs](https://github.com/TommyRiquet/Projet-Admin-II/wiki/Sch%C3%A9ma-WoodyToys) : Les Services Internes se trouvent à l'intérieur de la zone interne car il ne doivent pas être accessibles de l'extérieur.
@@ -17,8 +17,9 @@ Afin de contrôler le traffic web généré par les employés, un proxy HTTP pou
 ### SOA Interne / Résolveur Interne
 #### Comparatif des solutions possibles 
 
-L'analyse du SOA Interne et du Résolveur sera la même que l'analyse du SOA Externe.  
-[Voir Analyse DNS](https://github.com/TommyRiquet/Projet-Admin-II/wiki/Analyse-service-DNS)
+L'analyse du SOA Interne et du Résolveur sera la même que l'analyse du SOA Externe. ([Voir Analyse DNS](https://github.com/TommyRiquet/Projet-Admin-II/wiki/Analyse-service-DNS))  
+Nous utiliserons BIND pour le résolveur et pour le SOA Interne car celui-ci propose déjà les services dont nous avons besoin.  
+
 
 ### Partage de fichiers  
   
@@ -29,12 +30,12 @@ NFS server : Serveur NFS sous Linux
   
 #### Comparatif des solutions possibles  
 
-| Solution | Protocole |  OS | Open source |  Client-Serveur | IPV6 |Documentation |
-|---|---|---|---|---|---|---|
-| Samba | SMB (Server Message Block)<br>CIFS(Common Internet File System)⁴ | Windows, Unix⁴ et MacOS⁵ | Oui | Oui | Oui | Très Complète⁶ |
-| ProFTPd | FTP (File Transfer Protocol)⁹ | Unix⁹ | Oui¹⁰ |   Oui |Oui| Suffisante¹¹ |
-| FileZilla Server | FTP (File Transfer Protocol)¹⁵ | Windows¹⁵ | Non¹³ |  Oui | Oui | Suffisante¹⁴ |
-| NFS Server | NFS (Network File System)⁸   | Principalement Unix⁸ | Oui |  Oui | Oui | Suffisante⁷ |
+| Solution | Protocole |  OS | Open source |  Client-Serveur | IPV6 |Documentation | Shared Folder| User Interface |
+|---|---|---|---|---|---|---|---|---|
+| Samba | SMB (Server Message Block)<br>CIFS(Common Internet File System)⁴ | Windows, Unix⁴ et MacOS⁵ | Oui | Oui | Oui | Très Complète⁶ | Oui | smb4k, LDAP account Manager, Webmin, SMB2WWWW ...¹⁶ |
+| ProFTPd | FTP (File Transfer Protocol)⁹ | Unix⁹ | Oui¹⁰ |   Oui |Oui| Suffisante¹¹ | Oui | ProFTP Administrator, ProFTP Management, Kproftpd...¹⁷|
+| FileZilla Server | FTP (File Transfer Protocol)¹⁵ | Windows¹⁵ | Non¹³ |  Oui | Oui | Suffisante¹⁴ | Oui | Intégré¹³ |
+| NFS Server | NFS (Network File System)⁸   | Principalement Unix⁸ | Oui |  Oui | Oui | Suffisante⁷ | Oui | Simple NFS GUI¹⁸|
 
 ## Choix, descriptif précis et justification de la solution
 #### Samba
@@ -46,10 +47,18 @@ Samba possède aussi une grande documentation, traduite en plusieurs langages, e
 ## Liste des tâches
 
 -  Installer le Résolveur 
--  Installer le SOA Interne 
--  Ecrire le fichier de zone correspondant au schéma d'adressage 
--  Installer le Serveur de fichier 
--  Configurer le Serveur de fichier
+-  Installer le SOA Interne et configurer les fichiers dans `config/named.conf`
+-  Ecrire le fichier de zone correspondant au schéma d'adressage dans `config/db.local.l2-7.ephec-ti.be`
+-  Installer Samba sur le Serveur de fichier 
+-  Créer des fichiers de partage sur le serveur de fichier dans `/home/<username>/sambashare/`
+-  Configurer le fichier en ajoutant `[sambashare]  
+    comment = Samba on Ubuntu  
+    path = /home/username/sambashare  
+    read only = no  
+    browsable = yes  `  
+ dans `/etc/samba/smb.conf`
+
+
 
 
 ## Sources  
@@ -61,17 +70,22 @@ Samba possède aussi une grande documentation, traduite en plusieurs langages, e
 #### Samba
 ##### ⁴Samba, [En ligne], https://www.samba.org/   , (Consulté le 24 avril 2022 ). 
 ##### ⁵Wikipedia, Samba(Informatique) ,[En ligne], https://fr.wikipedia.org/wiki/Samba_(informatique)    , (Consulté le 24 avril 2022 ). 
-##### ⁶Wiki Samba, Documentation,[En ligne],  https://wiki.samba.org/index.php/User_Documentation    , (Consulté le 24 avril 2022 ). 
+##### ⁶Wiki Samba, Documentation,[En ligne],  https://wiki.samba.org/index.php/User_Documentation    , (Consulté le 24 avril 2022 ).  
+##### ¹⁶Samba, GUI Information,[En ligne],  https://www.samba.org/samba/GUI/   , (Consulté le 27 avril 2022 ). 
 
 #### NFS
 ##### ⁷ubuntu-fr.org, Documentation [En ligne], https://doc.ubuntu-fr.org/nfs    , (Consulté le 24 avril 2022 ). 
 ##### ⁸Wikipedia, Network File System [En ligne],  https://fr.wikipedia.org/wiki/Network_File_System   , (Consulté le 24 avril 2022 ). 
+##### ¹⁸Github, Simple NFS GUI[En ligne], https://github.com/Philippe734/Simple.NFS.GUI  , Philippe734 ,(Consulté le 24 avril 2022 ). 
+
 
 #### ProFTPD
 ##### ⁹ProFTPD.org, [En ligne],  http://www.proftpd.org/   , (Consulté le 24 avril 2022 ). 
 ##### ¹⁰Github,ProFTPD Repo, [En ligne],  https://github.com/proftpd/proftpd   , (Consulté le 24 avril 2022 ).  
 ##### ¹¹ProFTPD.org,Documentation, [En ligne],  http://www.proftpd.org/docs/   , (Consulté le 24 avril 2022 ).  
 ##### ¹²Wikipedia, ProFTPD, [En ligne], https://fr.wikipedia.org/wiki/ProFTPd     , (Consulté le 24 avril 2022 ). 
+##### ¹⁷Howtoforge, ProFTPD Web Interface and Gui Tools, [En ligne], https://www.howtoforge.com/proftpd_web_interface_gui_tools     , (Consulté le 27 avril 2022 ). 
+
 
 #### FileZilla
 ##### ¹³wiki.filezilla-project.org, [En ligne], https://wiki.filezilla-project.org/Main_Page    , (Consulté le 24 avril 2022 ). 
