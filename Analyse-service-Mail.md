@@ -2,12 +2,12 @@
 
 ## Besoins techniques 
 
-Sur base du cahier des charges, on en déduit que le client voudrait fournir a tout ses employés un adresse mail au format spécifique  nom.prenom@woodytoys.be. Il souhaite également des adresse générique qui redirige vers certain domaine de l'entreprise telle que contact@woodytoys.be qui redirige vers le secrétariat et b2b@woodytoys.be qui redirige vers les commerciaux.
+Sur base du cahier de charges, le client aurait besoin d'une infrastructure mail. L'infrastructure doit pouvoir supporter :
+* un protocole SMTP pour l'envoie de mail 
+* un protocole IMAP pour la consultation
+* un protocole POP pour pouvoir télécharger ses mail   
 
-### demande particulière 
-
-- Les employés doivent posséder un client mail classique et non un webmail pour pouvoir envoyer et consulter les mail dans l'entreprise.
-- Les adresses mail doivent être accessible a tout moment et a n'importe quel endroit 
+Le client souhaite utiliser un nom de domaine particulier pour les adresse mail de son entreprise de type @woodytoys.be.   
 
 ## Identification et comparaison des solutions possibles
 
