@@ -22,7 +22,7 @@ Ils ont organisés de la manière suivante :
 ### via docker :
   ajouter le record dans le fichier DNS/conf/db.l2-7.ephec-ti.be et recrée l'image puis relancer le container 
 ### hors de docker :
- * ajouter le record dans le fichier DNS/conf/db.l2-7.ephec-ti.be 
+ * ajouter le record dans le fichier /etc/bind/db.l2-7.ephec-ti.be 
  * redemarer le service avec la commande :`sudo service bind9 restart`
 
 # Troubleshooting
