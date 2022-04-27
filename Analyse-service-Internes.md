@@ -17,10 +17,11 @@ Afin de contrôler le traffic web généré par les employés, un proxy HTTP pou
 ### SOA Interne / Résolveur Interne
 #### Comparatif des solutions possibles 
 
-L'analyse du SOA Interne et du Résolveur sera la même que l'analyse du SOA Externe. ([Voir Analyse DNS](https://github.com/TommyRiquet/Projet-Admin-II/wiki/Analyse-service-DNS))  
-Nous utiliserons BIND pour le résolveur et pour le SOA Interne car celui-ci propose déjà les services dont nous avons besoin.  
-
-
+Lors de l'analyse DNS , nous avons déjà parcouru les différentes solutions possible pour le DNS.    
+La solution choisi , BIND, pour le SOA Externe propose aussi un service de résolution de nom et un SOA Interne.  
+Nous utiliserons donc BIND pour notre Résolveur et notre SOA Interne.   
+[Lien vers l'Analyse DNS](https://github.com/TommyRiquet/Projet-Admin-II/wiki/Analyse-service-DNS)  
+  
 ### Partage de fichiers  
   
 Samba : logiciel développé par "The Samba Team" en 1992, qui permet l'implémentation des protocoles SMB/CIFS de Windows sur des machines Linux⁵  
