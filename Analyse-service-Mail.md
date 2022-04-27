@@ -13,25 +13,25 @@ Le client souhaite utiliser un nom de domaine particulier pour les adresse mail 
 
 ### SMTP 
 
-- A. Sendmail: C'est un service opensource classique de MTA qui sait supporter plusieurs sorte de transfert de mail, il est flexible et facile a configurer mais il devient de plus en plus rare et est assez lent avec une maintenance difficile.
-- B. Postfix: Ce MTA ce place comme alternative a sendmail, Postfix est plus rapide, facile a utilisé et sécurisé, il peut ressembler a sendmail mais reste malgré tout très différent. Plusieurs système Unix l'utilise par défaut tel que Mac OS X ou d'autre distributions GNU/Linux. Il gère la majorité des cas d'utilisation professionnelle et permet d'éviter les spams.
-- C. Exim: Il est configurable a souhaits et possède des fonctionnalités qui ne ce trouve sur aucun autre MTA. Par contre il suit le modèle ou un seul programme gère toutes les fonctionnalité du MTA, ce qui peut être considérer comme non sécuriser a cause du manque de séparation mais qui permet un configuration flexible.
+- A. Sendmail: C'est un service open source classique de MTA qui sait supporter plusieurs sorte de transfert de mail¹, il est flexible et facile a configurer mais il devient de plus en plus rare et est assez lent avec une maintenance difficile.
+- B. Postfix: Ce MTA ce place comme alternative a sendmail, Postfix est plus rapide, facile a utilisé et sécurisé, il peut ressembler a sendmail mais reste malgré tout très différent¹. Plusieurs système Unix l'utilise par défaut tel que Mac OS X ou d'autre distributions GNU/Linux. Il gère la majorité des cas d'utilisation professionnelle et permet d'éviter les spams.⁴
+- C. Exim: Il est configurable a souhaits et possède des fonctionnalités qui ne ce trouve sur aucun autre MTA. Par contre il suit le modèle ou un seul programme gère toutes les fonctionnalité du MTA, ce qui peut être considérer comme non sécuriser a cause du manque de séparation mais qui permet un configuration flexible.¹
 
 ### POP/IMAP 
 
-- Dovecot: Serveur POP/IMAP destiné a la gestion et a la récupération de mail sur les système Linux et axer sur la sécurité. Il utilise pour ca configuration les formats mail mbox et Maildir.
+- Dovecot: Serveur POP/IMAP destiné a la gestion et a la récupération de mail sur les système Linux et axer sur la sécurité. Il utilise pour ca configuration les formats mail mbox et Maildir.³
 
 ### Comparatif 
-| Solution | Avantage | Inconvénient | Sécurité |
-|---|---|---|---|
-| Exim| - configuration flexible | - considérer comme peu sécuriser | - antispam |
-| Postfix | - compatible sendmail - beaucoup de paramètre - grande capacité sur les files d'attente - compatible Dovecot | - difficulté de configuration en fonction de la machine client | - architecture sécuriser - antispam possible à installé |
-| Sendmail | -portable - flexible | - difficile à personnaliser - sécurité critiqué - lenteur et maintenance difficile | - sécurité inadéquate |
+| Solution | open source | Supporter sur | Protocole | Avantage | Inconvénient | Sécurité |
+|---   |---   |---   |---   |---   |---   |---   |
+| Exim |  oui | -Unix<br>-Windows<br>⁵ | SMTP | - configuration flexible<br>¹ | - considérer comme peu sécuriser | - antispam<br>⁵ |
+| Postfix | oui | -Unix<br>-MacOS<br>-Linux<br>-etc<br>⁴ | SMTP<br>-SSL<br>-TLS<br>⁶ |- compatible sendmail<br> - beaucoup de paramètre<br> - grande capacité sur les files d'attente <br>- compatible Dovecot<br>-grosse documentation<br>¹ ² | - difficulté de configuration en fonction de la machine client | - architecture sécuriser<br> - antispam possible à installé<br>⁴ |
+| Sendmail | oui | -Unix | -SMTP |-portable<br> - flexible<br>-simple a configurer<br>¹ ² | - difficile à personnaliser <br>- sécurité critiqué<br> - lenteur et maintenance difficile | - sécurité inadéquate |
 
 ## Choix et justification d'une solution
 
 ### Postfix : 
-Ce service est assez complet, il a une architecture orienté sécurité et permet l'ajout d'un antispam. De plus, la communauté autour de ce service est très active et la documentation est bien fournie. Postfix sera associer a Dovecot pour la réception et la gestion des mails avec POP/IMAP car Dovecot est le meilleur sereur pour ca et possède également une forte documentation.
+Ce service est assez complet, il a une architecture orienté sécurité et permet l'ajout d'un antispam. De plus, la communauté autour de ce service est très active et la documentation est bien fournie. Postfix sera associer a Dovecot pour la réception et la gestion des mails avec POP/IMAP car Dovecot est le meilleur sereur pour ça et possède également une forte documentation.
 
 ## Liste des tâches
 
@@ -44,7 +44,9 @@ Ce service est assez complet, il a une architecture orienté sécurité et perme
 - [x] On peut envoyer un mail depuis l'entreprise vers n'importe ou et inversément
 
 ## Source 
-https://mailtrap.io/blog/postfix-sendmail-exim/#:~:text=Sendmail%20is%20a%20poor%20competitor,handles%20queuing%20better%20and%20faster  
-https://linuxhint.com/postfix_vs_sendmail/  
-https://fr.wikipedia.org/wiki/Dovecot  
-https://fr.wikipedia.org/wiki/Postfix  
+#### ¹MAILTRAP, _postfix sendmail exim_, [en ligne], https://mailtrap.io/blog/postfix-sendmail-exim/#:~:text=Sendmail%20is%20a%20poor%20competitor,handles%20queuing%20better%20and%20faster, (consulter le 27/04/2022)  
+#### ²LINUXHINT, _postfix vs sendmail_, [en ligne], https://linuxhint.com/postfix_vs_sendmail/, (consulter le 27/04/2022)
+#### ³WIKIPEDIA, _Dovecot_, [en ligne], https://fr.wikipedia.org/wiki/Dovecot, (consulter le 27/04/2022)  
+#### ⁴WIKIPEDIA, _Postfix_, [en ligne], https://fr.wikipedia.org/wiki/Postfix,(consulter le 27/04/2022)  
+#### ⁵WIKIPEDIA, _exim_, [en ligne], https://fr.wikipedia.org/wiki/Exim, (consulter le 27/04/2022)   
+#### ⁶ALSACREATIONS, _Postfix_, [en ligne], https://www.alsacreations.com/tuto/lire/614-Serveur-mail-Postfix.html#:~:text=Postfix%20est%20le%20serveur%20SMTP,sécurité%2C%20tout%20en%20étant%20extensible., (consulter le 27/04/2022)
