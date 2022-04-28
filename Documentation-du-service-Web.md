@@ -44,8 +44,8 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 Les logs relatifs à Apache2 se trouve dans le repertoire suivant :   
 /var/log/apache2/error.log  
   
-Les logs du Site Vitrine se trouvent dans le fichiers /WoodyToys_error_logs/vitrine/vitrine_errors.log  
-Les logs du Site B2B se trouvent dans le fichiers /WoodyToys_error_logs/b2b/b2b_errors.log   
+Les logs du Site Vitrine se trouvent dans le fichiers /WoodyToys/vitrine/vitrine_errors.log  
+Les logs du Site B2B se trouvent dans le fichiers /WoodyToys/b2b/b2b_errors.log   
   
 Nous avons décidé de séparer les logs des deux sites web dans deux fichiers de logs distincts pour bien dissocier les erreurs des différents sites web.   
   
