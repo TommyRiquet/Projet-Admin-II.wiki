@@ -1,7 +1,8 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service Web se trouvent [ici](https://github.com/TommyRiquet/Projet-Admin-II/tree/main/DMZ/WEB). 
-
+Les fichiers de configuration du service Web se trouvent [ici](https://github.com/TommyRiquet/Projet-Admin-II/tree/main/DMZ/WEB).   
+![image](https://user-images.githubusercontent.com/71312500/165726131-961e49b3-1514-4962-89e1-7e27f1b42670.png)  
+  
 Ils sont organisés de la manière suivante : 
 
 - Les fichiers relatifs à la base de données sont définis dans le répertoire DB
@@ -14,20 +15,25 @@ Ils sont organisés de la manière suivante :
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
-<Liste des commandes avec explication de chaque étape>
-
-## Procédure en cas d'ajout d'un nouvel utilisateur
-
-<Liste des commandes avec explication de chaque étape>
-
-## Procédure en cas de départ d'un employé
-
-<Liste des commandes avec explication de chaque étape>
-
+#### Apache
+- Vérifier la version actuelle d'apache : `apache2 -v`  
+- Arrêter le service Apache2 : `apache2ctl stop`
+- Exécuter la commande d'installation du gestionnaire de package : `sudo apt update` 
+- Redémarrer le service Apache2 : `apache2ctl start` 
+- Revérifier la version : `apache2 -v` 
+  
+#### PHP  
+- a2dismod php(old version)  
+- a2enmod php(last version)  
+  
 ## Procédure en cas d'ajout d'une nouvelle page web
-
-<Liste des commandes avec explication de chaque étape>
-
+  
+- Arrêter le service Apache2 : `apache2ctl stop`
+- Se rendre dans les fichiers correspondants au site web que l'on veut modifier ([Voir Organisation des configurations](https://github.com/TommyRiquet/Projet-Admin-II/wiki/Documentation-du-service-Web#organisation-des-configurations)) 
+- Ajouter la page web dans les fichiers du site web (b2b/vitrine) 
+- Redémarrer le service Apache2 : `apache2ctl start` 
+  
+  
 # Troubleshooting
 
 ## Procédures et collecte d'information
@@ -58,7 +64,7 @@ Si le service ne répond pas aux pings, le site web b2b n'est plus joignable.
 ## Erreurs fréquentes
 
 - Erreur de syntaxe dans la configuration => le service n'est pas accessible.
-- ... 
+
 
 
 
