@@ -59,7 +59,6 @@ Si le service ne répond pas aux pings, le site web vitrine n'est plus joignable
 Taper la commande "ping b2b.l2-7.ephec-ti.be" pour tester la joignabilité du site web b2b.  
 Si le service ne répond pas aux pings, le site web b2b n'est plus joignable.  
   
-- Procédure de test 2 : Taper la commande "...." pour tester si le service répond XX à une requête YY.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
 
 ## Erreurs fréquentes
 
