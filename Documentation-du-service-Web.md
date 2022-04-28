@@ -51,7 +51,7 @@ Nous avons décidé de séparer les logs des deux sites web dans deux fichiers d
   
 ###### Les Tests   
 
-Procédure de test du site vitrine :   
+- Procédure de test du site vitrine :   
 Taper la commande "ping www.l2-7.ephec-ti.be" pour tester la joignabilité du site web vitrine.   
 Si le service ne répond pas aux pings, le site web vitrine n'est plus joignable.  
 
