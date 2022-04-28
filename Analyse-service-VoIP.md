@@ -75,7 +75,7 @@ En Interne :
 - [ ] Les appels vers la direction (internes ou externes) sont redirigés vers la secrétaire.
 
 En externe :
-- [ ] L'entreprise possède l'adresse « contact@l2-5.ephec-ti.be » comme identifiant SIP publique et celle-ci permet la communication avec n'importe quelle adresse SIP publique.
+- [ ] L'entreprise possède l'adresse « contact@l2-7.ephec-ti.be » comme identifiant SIP publique et celle-ci permet la communication avec n'importe quelle adresse SIP publique.
 
 - [ ] Le directeur, la secrétaire, les services commerciaux et les comptables doivent pouvoir joindre l'extérieur.
 
