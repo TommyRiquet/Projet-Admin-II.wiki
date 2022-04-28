@@ -38,9 +38,9 @@ Ils sont organisés de la manière suivante :
 
 ## Procédures et collecte d'information
 
-##### En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
+En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
-###### Les Logs
+##### Les Logs
 Les logs relatifs à Apache2 se trouve dans le repertoire suivant :   
 /var/log/apache2/error.log  
   
@@ -49,20 +49,18 @@ Les logs du Site B2B se trouvent dans le fichiers /WoodyToys_error_logs/b2b/b2b_
   
 Nous avons décidé de séparer les logs des deux sites web dans deux fichiers de logs distincts pour bien dissocier les erreurs des différents sites web.   
   
-###### Les Tests   
+##### Les Tests   
 
-- Procédure de test du site vitrine :   
-Taper la commande "ping www.l2-7.ephec-ti.be" pour tester la joignabilité du site web vitrine.   
+**_Procédure de test du site vitrine_**   
+- Taper la commande "ping www.l2-7.ephec-ti.be" pour tester la joignabilité du site web vitrine.   
 Si le service ne répond pas aux pings, le site web vitrine n'est plus joignable.  
-<br>
-Taper la commande "curl www.l2-7.ephec-ti.be" pour vérifier les fichiers du site web vitrine.   
+- Taper la commande "curl www.l2-7.ephec-ti.be" pour vérifier les fichiers du site web vitrine.   
 Si le service ne renvoie pas le code HTML de la page Index, le problème peut être dans le VirtualHost (config/sites-available/WoodyToys-vitrine.conf).  
 
-- Procédure de test du site b2b :  
-Taper la commande "ping b2b.l2-7.ephec-ti.be" pour tester la joignabilité du site web b2b.  
+**_Procédure de test du site b2b_**  
+- Taper la commande "ping b2b.l2-7.ephec-ti.be" pour tester la joignabilité du site web b2b.  
 Si le service ne répond pas aux pings, le site web b2b n'est plus joignable.  
-<br>
-Taper la commande "curl b2b.l2-7.ephec-ti.be" pour vérifier les fichiers du site web vitrine.   
+- Taper la commande "curl b2b.l2-7.ephec-ti.be" pour vérifier les fichiers du site web vitrine.   
 Si le service ne renvoie pas le code HTML de la page Index, le problème peut être dans le VirtualHost (config/sites-available/WoodyToys-B2B.conf). 
 
 ## Erreurs fréquentes
