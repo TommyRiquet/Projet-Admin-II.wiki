@@ -3,23 +3,23 @@
 ## Besoins techniques 
 
 Sur base du cahier de charges, le client aurait besoin d'une infrastructure mail. L'infrastructure doit pouvoir supporter :
-* un protocole SMTP pour l'envoie de mail 
+* un protocole SMTP pour l'envoi de mail
 * un protocole IMAP pour la consultation
-* un protocole POP pour pouvoir télécharger ses mail   
+* un protocole POP pour pouvoir télécharger ses mails
 
-Le client souhaite utiliser un nom de domaine particulier pour les adresse mail de son entreprise de type @woodytoys.be.   
+Le client souhaite utiliser un nom de domaine particulier pour les adresses mail de son entreprise de type @woodytoys.be.   
 
 ## Identification et comparaison des solutions possibles
 
 ### SMTP 
 
-- A. Sendmail: C'est un service open source classique de MTA qui sait supporter plusieurs sorte de transfert de mail¹, il est flexible et facile a configurer mais il devient de plus en plus rare et est assez lent avec une maintenance difficile.
-- B. Postfix: Ce MTA ce place comme alternative a sendmail, Postfix est plus rapide, facile a utilisé et sécurisé, il peut ressembler a sendmail mais reste malgré tout très différent¹. Plusieurs système Unix l'utilise par défaut tel que Mac OS X ou d'autre distributions GNU/Linux. Il gère la majorité des cas d'utilisation professionnelle et permet d'éviter les spams.⁴
-- C. Exim: Il est configurable a souhaits et possède des fonctionnalités qui ne ce trouve sur aucun autre MTA. Par contre il suit le modèle ou un seul programme gère toutes les fonctionnalité du MTA, ce qui peut être considérer comme non sécuriser a cause du manque de séparation mais qui permet un configuration flexible.¹
+- A. Sendmail: C'est un service open source classique de MTA qui sait supporter plusieurs sortes de transfert de mails, il est flexible et facile à configurer, mais il devient de plus en plus rare et est assez lent avec une maintenance difficile.
+- B. Postfix: Ce MTA ce place comme alternative a sendmail, Postfix est plus rapide, facile à utiliser et sécurisé, il peut ressembler a sendmail, mais reste malgré tout très différent¹. Plusieurs systèmes Unix l'utilisent par défaut tel que Mac OS X ou d'autre distributions GNU/Linux. Il gère la majorité des cas d'utilisation professionnelle et permet d'éviter les spams.⁴
+- C. Exim: Il est configurable à souhaits et possède des fonctionnalités qui ne se trouvent sur aucun autre MTA. Par contre, il suit le modèle ou un seul programme gère toutes les fonctionnalités du MTA, ce qui peut être considéré comme non sécuriser à cause du manque de séparation, mais qui permet une configuration flexible.¹
 
 ### POP/IMAP 
 
-- Dovecot: Serveur POP/IMAP destiné a la gestion et a la récupération de mail sur les système Linux et axer sur la sécurité. Il utilise pour ca configuration les formats mail mbox et Maildir.³
+- Dovecot: Serveur POP/IMAP destiné à la gestion et a la récupération de mail sur les systèmes Linux et axer sur la sécurité. Il utilise pour sa configuration les formats mail mbox et Maildir.³
 
 ### Comparatif 
 | Solution | open source | Supporter sur | Protocole | Avantage | Inconvénient | Sécurité |
@@ -31,7 +31,7 @@ Le client souhaite utiliser un nom de domaine particulier pour les adresse mail 
 ## Choix et justification d'une solution
 
 ### Postfix : 
-Ce service est assez complet, il a une architecture orienté sécurité et permet l'ajout d'un antispam. De plus, la communauté autour de ce service est très active et la documentation est bien fournie. Postfix sera associer a Dovecot pour la réception et la gestion des mails avec POP/IMAP car Dovecot est le meilleur sereur pour ça et possède également une forte documentation.
+Ce service est assez complet, il a une architecture orientée sécurité et permet l'ajout d'un antispam. De plus, la communauté autour de ce service est très active et la documentation est bien fournie. Postfix sera associé à Dovecot pour la réception et la gestion des mails avec POP/IMAP car Dovecot est le meilleur serveur pour ça et possède également une forte documentation.
 
 ## Liste des tâches
 
