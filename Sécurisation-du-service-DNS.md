@@ -16,7 +16,25 @@
 * limiter les requêtes récursives
 
 ##  Choix des contre-mesures et justification.
-*
+* mettre a jour Bind9 : 
+  * `sudo apt-get update;`
+  * `sudo apt-get upgrade -y;`
+  * `sudo apt-get install bind9 bind9-doc dnsutils;`
+
+* configurer DNSSEC : 
+  * commencer par initialiser l'utilisation du DNSSEC dans named.conf.options :
+     * `dnssec-enable yes;`
+     * `dnssec-validation auto;`
+  * générer ensuite deux paires de clés, Key Signing Key (KSK) et Zone Signing Key (ZSK) : 
+     * `dnssec-keygen -a RSASHA256 -b 1024 -f KSK l2-7.ephec-ti.be`
+     * `dnssec-keygen -a RSASHA256 -b 1024 l2-7.ephec-ti.be`
+  * ensuite référencez ces clés dans le fichier de zone du SOA externe : 
+     * `$INCLUDE l2-7.ephec-ti.be.ksk.key`
+     * `$INCLUDE l2-7.ephec-ti.be.zsk.key`
+  * il nous reste plus qu'a signé notre zone dns avec la commande suivante : 
+     * `dnssec-signzone -o l2-7.ephec-ti.be -N INCREMENT -t -k l2-7.ephec-ti.be.ksk.key db.l2-7.ephec-ti.be l2-7.ephec-ti.be.zsk.key`
+  * et pour finir référencer ce fichier a la place de l ancien dans le fichier de zone : 
+     * `file"/etc/bind/l2-7.ephec-ti.be.signed;"`
 
 ##  Identification des risques résiduels (non-couverts par des contre-mesures)
 
