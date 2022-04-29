@@ -48,10 +48,10 @@ NFS server : Serveur NFS sous Linux
 
 | Solution | Protocole |  OS | Open source |  Client-Serveur | IPV6 |Documentation | Shared Folder| User Interface |
 |---|---|---|---|---|---|---|---|---|
-| Samba | SMB (Server Message Block)<br>CIFS(Common Internet File System)⁴ | Windows, Unix⁴ et MacOS⁵ | Oui | Oui | Oui | Très Complète⁶ | Oui | Explorateur de fichier avec l'adresse IP/nom de la machine|
-| ProFTPd | FTP (File Transfer Protocol)⁹ | Unix⁹ | Oui¹⁰ |   Oui |Oui| Suffisante¹¹ | Oui | Client FTP (FileZilla Client)|
-| FileZilla Server | FTP (File Transfer Protocol)¹⁵ | Windows¹⁵ | Non¹³ |  Oui | Oui | Suffisante¹⁴ | Oui | Client FTP (FileZilla Client,CyberDuck...)|
-| NFS Server | NFS (Network File System)⁸   | Principalement Unix⁸ | Oui |  Oui | Oui | Suffisante⁷ | Oui | Linux : Explorateur de fichier  <br> Windows : NFS client (possibilité d'utiliser l'explorateur de fichier mais très complexe)  |
+| Samba | SMB (Server Message Block)<br>CIFS(Common Internet File System)⁴ | Windows, Unix⁴ et MacOS⁵ | Oui | Oui | Oui | Très Complète⁶ | Oui | - Explorateur de fichier avec l'adresse IP/nom de la machine <br> - Utilisation d'une interface Web tel que Smb4K ou Webmin¹⁶|
+| ProFTPd | FTP (File Transfer Protocol)⁹ | Unix⁹ | Oui¹⁰ |   Oui |Oui| Suffisante¹¹ | Oui | - Client FTP (FileZilla Client) <br>|
+| FileZilla Server | FTP (File Transfer Protocol)¹⁵ | Windows¹⁵ | Non¹³ |  Oui | Oui | Suffisante¹⁴ | Oui | - Client FTP (FileZilla Client,CyberDuck...)|
+| NFS Server | NFS (Network File System)⁸   | Principalement Unix⁸ | Oui |  Oui | Oui | Suffisante⁷ | Oui | - Linux : Explorateur de fichier  <br> - Windows : NFS client (possibilité d'utiliser l'explorateur de fichier mais très complexe)  |
 
 
 ## Choix, descriptif précis et justification de la solution
