@@ -18,7 +18,8 @@ Ils sont organisés de la manière suivante :
 #### Apache
 - Vérifier la version actuelle d'apache : `apache2 -v`  
 - Arrêter le service Apache2 : `apache2ctl stop`
-- Exécuter la commande d'installation du gestionnaire de package : `sudo apt update` 
+- Mettre à jour le gestionnaire de package : `apt-get update` et `apt-get upgrade`  
+- Exécuter la commande d'installation du gestionnaire de package : `apt-get install apache2` 
 - Redémarrer le service Apache2 : `apache2ctl start` 
 - Revérifier la version : `apache2 -v` 
   
@@ -65,9 +66,10 @@ Si le service ne renvoie pas le code HTML de la page Index, le problème peut ê
 
 ## Erreurs fréquentes
 
-- Erreur de syntaxe dans la configuration => le service n'est pas accessible.
-
-
+- Droit insuffisant pour accéder aux fichiers => La page ne s'affiche pas et le serveur renvoie une erreur 403 
+- Fichier "index.html" manquant ou inaccessible => La page ne s'affiche pas et le serveur renvoie une erreur 404
+- Port 80 déjà utilisé par un autre processus => Le serveur ne veut pas se lancer
+- Les fichiers de logs ne sont pas crées auparavant => Le serveur Apache ne se lance pas 
 
 
 
