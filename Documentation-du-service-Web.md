@@ -66,10 +66,15 @@ Si le service ne renvoie pas le code HTML de la page Index, le problème peut ê
 
 ## Erreurs fréquentes
 
-- Droit insuffisant pour accéder aux fichiers => La page ne s'affiche pas et le serveur renvoie une erreur 403 
-- Fichier "index.html" manquant ou inaccessible => La page ne s'affiche pas et le serveur renvoie une erreur 404
-- Port 80 déjà utilisé par un autre processus => Le serveur ne veut pas se lancer
-- Les fichiers de logs ne sont pas crées auparavant => Le serveur Apache ne se lance pas 
+- Droit insuffisant pour accéder aux fichiers => La page ne s'affiche pas et le serveur renvoie une erreur 403.  
+  - Modifier les permissions des fichiers avec "chmod".
+- Fichier "index.html" manquant ou inaccessible => La page ne s'affiche pas et le serveur renvoie une erreur 404.  
+  - Créer le fichier "index.html" ou modifier la directive DirectoryIndex pour afficher une page par défaut. 
+- Port 80 déjà utilisé par un autre processus => Le serveur ne veut pas se lancer.  
+  - Identifier le processus qui utilise le port 80 et le couper/changer son port.  
+  - Changer le port utilisé par Apache dans les VirtualHosts.  
+- Les fichiers de logs ne sont pas crées auparavant => Le serveur Apache ne se lance pas.  
+  - Créer les fichiers de logs dans les répertoires correspondant aux sites web.
 
 
 
