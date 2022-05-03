@@ -3,9 +3,8 @@
 ## Besoins techniques 
 
 Sur base du cahier de charges, le client aurait besoin d'une infrastructure mail. L'infrastructure doit pouvoir supporter :
-* un protocole SMTP pour l'envoi de mail
-* un protocole IMAP pour la consultation
-* un protocole POP pour pouvoir télécharger ses mails
+* un server utilisant un protocole SMTP pour l'envoi de mail
+* un server utilisant un protocole IMAP ou POP pour la consultation et le téléchargement de ses mails 
 
 Le client souhaite utiliser un nom de domaine particulier pour les adresses mail de son entreprise de type @woodytoys.be.   
 
