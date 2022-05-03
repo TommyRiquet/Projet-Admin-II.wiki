@@ -5,6 +5,8 @@ Traduction du CdC en besoins techniques.
 Le client a besoin d'un server DNS , utilisé comme SOA Externe et Interne  
 Le client a aussi besoin d'un résolveur, donc d'un DNS Externe qui se chargera de gérer les requêtes de l'extérieur  
 
+le SOA externe sera placer en DMZ pour permettre de maximiser la sécurité du SOA interne qui n'accèdera pas directement à internet avec ce type d'architecture  
+
 # Identification et comparaison des solutions possibles
 
 ## Descriptif des solutions possibles
@@ -30,7 +32,7 @@ Suite à notre analyse des différentes solutions envisagées, nous avons choisi
 * Des acces-liste qui permettent de limiter les postes pouvant accéder à certaine informations³
 * Des chroot pour pouvoir modifier le répertoire racine³
 * Le Setuid qui permet de changer les droit utilisateurs³
-* La dynamic update security qui permet de crypter l'authentification ce qui évite l'utilisation d'adresse ip ou de préfix réseaux³
+* La dynamic update security qui permet de chiffré l'authentification ce qui évite l'utilisation d'adresse ip ou de préfix réseaux³
 
 
 ## Eléments de configuration
