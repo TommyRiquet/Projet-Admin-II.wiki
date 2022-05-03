@@ -31,7 +31,7 @@
 | S7  |   Analyse Web + Début Config web|
 | S8  |   Début Analyse Services Internes + Analyse Mail + Analyse VoIP|
 | S9  |   Analyse Prototype + Début config général|
-| S10  |   |
+| S10  |  Fin des Analyses + Début Sécu/Doc  |
 | S11  |   |
 | S12  |   |
 | Examen  |   |
