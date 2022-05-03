@@ -19,7 +19,7 @@ Ils sont organisés de la manière suivante :
 - Vérifier la version actuelle d'apache : `apache2 -v`  
 - Arrêter le service Apache2 : `apache2ctl stop`  
 - Faire une copy du fichier de configuration d'Apache2 : cp /etc/apache2/apache2.conf /etc/apache2/apache2.conf.bak
-- Mettre à jour le gestionnaire de package : `apt-get update` et `apt-get upgrade`  
+- Mettre à jour le gestionnaire de package : `apt-get update apache2` et `apt-get upgrade apache2`  
 - Exécuter la commande d'installation du gestionnaire de package : `apt-get install apache2` 
 - Redémarrer le service Apache2 : `apache2ctl start` 
 - Revérifier la version : `apache2 -v` 
