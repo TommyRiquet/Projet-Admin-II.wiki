@@ -2,6 +2,15 @@
 
 Explique comment mettre à jour et configurer adéquatement un VPS vierge (ex : mises à jour des packages, installation de Docker, organisation des fichiers, gestion des utilisateurs, …).  
 
+## Connection aux VPS  
+Ouvrir un terminal de commande et taper la commande :  
+- `ssh <nom d'utilisteur>@<adresse ip>`  
+  
+Ensuite entrer la passphrase de votre clé ssh / le mot de passe 
+  
+Exemple :   
+![image](https://user-images.githubusercontent.com/71312500/166817157-4f520a2c-cf6a-4c0d-bb25-7f51eb82c029.png)
+  
 ## Mise à Jour du VPS  
   Pour mettre à jour les packages du VPS :  
   - `apt-get update `
