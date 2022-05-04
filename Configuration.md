@@ -8,19 +8,41 @@ Explication + schéma de toutes les étapes depuis l'édition d'un fichier de co
 
 # Etat d'avancement et de fonctionnement du prototype
 
-## Service 1 : 
+## DMZ
+### DNS : 
 
-Configuré et testé, documentation encore à faire
+    Analyse validé :   
+    Configuration validé :   
+    Documentation validé :   
+    Sécurisation validé :   
 
-## Service 2 : 
+### WEB : 
 
-Configuré, mais bug en cours de résolution : Les utilisateurs internes ne peuvent pas utiliser le service.  
+    Analyse validé :   
+    Configuration validé :   
+    Documentation validé :   
+    Sécurisation validé :  
 
-## Service 3 : 
+### MAIL : 
 
-En cours de configuration
+    Analyse validé :   
+    Configuration validé :   
+    Documentation validé :   
+    Sécurisation validé :  
 
-Etc. 
+### VoIP : 
+
+    Analyse validé :   
+    Configuration validé :   
+    Documentation validé :   
+    Sécurisation validé :  
+
+## Service interne : 
+
+    Analyse validé :   
+    Configuration validé :   
+    Documentation validé :   
+    Sécurisation validé :  
 
 # Organisation du travail
 
