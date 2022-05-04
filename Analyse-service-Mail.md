@@ -18,19 +18,26 @@ Le client souhaite utiliser un nom de domaine particulier pour les adresses mail
 
 ### POP/IMAP 
 
-- Dovecot: Serveur POP/IMAP destiné à la gestion et a la récupération de mail sur les systèmes Linux et axer sur la sécurité. Il utilise pour sa configuration les formats mail mbox et Maildir.³
+- Dovecot avec soit : 
+   - POP qui vient télécharger les mails en local sur le poste de travail 
+   - IMAP qui synchronise en permanence votre poste de travail et le serve contenant les mails
+
+    Dovecot etant un serveur POP/IMAP destiné à la gestion et a la récupération de mail sur les systèmes Linux et axer sur la sécurité. Il utilise pour sa configuration les formats mail mbox et Maildir.³
 
 ### Comparatif 
 | Solution | open source | Supporter sur | Protocole | Avantage | Inconvénient | Sécurité |
 |---   |---   |---   |---   |---   |---   |---   |
 | Exim |  oui | -Unix<br>-Windows<br>⁵ | SMTP | - configuration flexible<br>¹ | - considérer comme peu sécuriser | - antispam<br>⁵ |
 | Postfix | oui | -Unix<br>-MacOS<br>-Linux<br>-etc<br>⁴ | SMTP<br>-SSL<br>-TLS<br>⁶ |- compatible sendmail<br> - beaucoup de paramètre<br> - grande capacité sur les files d'attente <br>- compatible Dovecot<br>-grosse documentation<br>¹ ² | - difficulté de configuration en fonction de la machine client | - architecture sécuriser<br> - antispam possible à installé<br>⁴ |
-| Sendmail | oui | -Unix | -SMTP |-portable<br> - flexible<br>-simple a configurer<br>¹ ² | - difficile à personnaliser <br>- sécurité critiqué<br> - lenteur et maintenance difficile | - sécurité inadéquate |
+| Sendmail | oui | -Unix | -SMTP |-portable<br> - flexible<br>¹ ² | - difficile à personnaliser <br>- sécurité critiqué<br> - lenteur et maintenance difficile | - sécurité inadéquate |
 
 ## Choix et justification d'une solution
 
 ### Postfix : 
 Ce service est assez complet, il a une architecture orientée sécurité et permet l'ajout d'un antispam. De plus, la communauté autour de ce service est très active et la documentation est bien fournie. Postfix sera associé à Dovecot pour la réception et la gestion des mails avec POP/IMAP car Dovecot est le meilleur serveur pour ça et possède également une forte documentation.
+
+### Dovecot : 
+Dovecot avec un protocole IMAP permet une bonne fiabilité du service, et possède une faculté a résoudre certain problème automatiquement. Il possède une sécurité standard et une migration facile déjà intégrer avec la possibilité d'y rajouter des extension. Il possède une capacité autoréparante et une possibilité d'ajout d'extensions ce qui en fait une bonne solution pour nos besoin. 
 
 ## Liste des tâches
 
