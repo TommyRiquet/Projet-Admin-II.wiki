@@ -8,6 +8,8 @@ Sur base du cahier de charges, le client aurait besoin d'une infrastructure mail
 
 Le client souhaite utiliser un nom de domaine particulier pour les adresses mail de son entreprise de type @woodytoys.be.   
 
+  Le server mail sera placer en DMZ car c'est un service assez sensible au attaque externe et que le but de cette zone est de protéger les services les plus fragiles 
+
 ## Identification et comparaison des solutions possibles
 
 ### SMTP 
@@ -28,13 +30,13 @@ Le client souhaite utiliser un nom de domaine particulier pour les adresses mail
 | Solution | open source | Supporter sur | Protocole | Avantage | Inconvénient | Sécurité |
 |---   |---   |---   |---   |---   |---   |---   |
 | Exim |  oui | -Unix<br>-Windows<br>⁵ | SMTP | - configuration flexible<br>¹ | - considérer comme peu sécuriser | - antispam<br>⁵ |
-| Postfix | oui | -Unix<br>-MacOS<br>-Linux<br>-etc<br>⁴ | SMTP<br>-SSL<br>-TLS<br>⁶ |- compatible sendmail<br> - beaucoup de paramètre<br> - grande capacité sur les files d'attente <br>- compatible Dovecot<br>-grosse documentation<br>¹ ² | - difficulté de configuration en fonction de la machine client | - architecture sécuriser<br> - antispam possible à installé<br>⁴ |
+| Postfix | oui | -Unix<br>-MacOS<br>-Linux<br>-etc<br>⁴ | SMTP<br>-SSL<br>-TLS<br>⁶ |- beaucoup de paramètre<br> - grande capacité sur les files d'attente <br>- compatible Dovecot<br>-grosse documentation<br>¹ ² | - difficulté de configuration en fonction de la machine client | - architecture sécuriser<br> - antispam possible à installé<br>⁴ |
 | Sendmail | oui | -Unix | -SMTP |-portable<br> - flexible<br>¹ ² | - difficile à personnaliser <br>- sécurité critiqué<br> - lenteur et maintenance difficile | - sécurité inadéquate |
 
 ## Choix et justification d'une solution
 
 ### Postfix : 
-Ce service est assez complet, il a une architecture orientée sécurité et permet l'ajout d'un antispam. De plus, la communauté autour de ce service est très active et la documentation est bien fournie. Postfix sera associé à Dovecot pour la réception et la gestion des mails avec POP/IMAP car Dovecot est le meilleur serveur pour ça et possède également une forte documentation.
+Ce service possède de base une bonne sécurité, mais possède la capacité d'ajouter des modules qui pourraient nous intéresser, par exemple un anti-spam est installé de base. De plus, la communication entre Postfixet Dovecot est plutôt simple car ces deux servic sont fait pour marcher avec l'autre.
 
 ### Dovecot : 
 Dovecot avec un protocole IMAP permet une bonne fiabilité du service, et possède une faculté a résoudre certain problème automatiquement. Il possède une sécurité standard et une migration facile déjà intégrer avec la possibilité d'y rajouter des extension. Il possède une capacité autoréparante et une possibilité d'ajout d'extensions ce qui en fait une bonne solution pour nos besoin. 
