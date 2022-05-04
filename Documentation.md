@@ -9,8 +9,10 @@ Ouvrir un terminal de commande et taper la commande :
 Ensuite entrer la passphrase de votre clé ssh / le mot de passe 
   
 Exemple :   
-![image](https://user-images.githubusercontent.com/71312500/166817157-4f520a2c-cf6a-4c0d-bb25-7f51eb82c029.png)
+![image](https://user-images.githubusercontent.com/71312500/166817697-03e1124c-b3f8-478b-97f9-a6abc9623043.png)  
   
+![image](https://user-images.githubusercontent.com/71312500/166817884-a81ccfd8-9852-4ddb-b854-424a74072344.png)  
+
 ## Mise à Jour du VPS  
   Pour mettre à jour les packages du VPS :  
   - `apt-get update `
