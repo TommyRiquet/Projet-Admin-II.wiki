@@ -18,14 +18,11 @@ Exemple :
   - `apt-get update `
   - `apt-get upgrade ` 
   
-## Installation des Docker  
-
-
-
 
 # Guide de déploiement 
 
-Explique comment déployer chaque service sur un VPS vierge (idéalement : une commande docker run ou docker-compose up)  
+Explique comment déployer chaque service sur un VPS vierge (idéalement : une commande docker run ou docker-compose up)   
+  
 ## Github  
 Pour ce projet, nous avons utilisé Github pour stocker et se partager les fichiers nécessaire au bon fonctionnement de notre prototype.  
 Github nous a été particulièrement utile pour le déploiement de notre prototype sur les VPS.  
@@ -33,7 +30,7 @@ Grâce à l'outil Git, nous avons pu charger les fichiers sur les différents VP
 - Commande pour récupérer les fichiers  
   - ` git clone https://github.com/TommyRiquet/Projet-Admin-II.git`
 ## Organisation des fichiers 
-  
+Voici un plan de l'architecture des fichiers sur notre Github
 ```
 Projet-Admin-II/  
               ├─ DMZ/  
