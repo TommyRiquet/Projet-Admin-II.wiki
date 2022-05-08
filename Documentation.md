@@ -30,7 +30,9 @@ Grâce à l'outil Git, nous avons pu charger les fichiers sur les différents VP
 - Commande pour récupérer les fichiers  
   - ` git clone https://github.com/TommyRiquet/Projet-Admin-II.git`
 ## Organisation des fichiers 
-Voici un plan de l'architecture des fichiers sur notre Github
+Nous avons décidé de diviser notre prototype en 3 parties, qui représentent chacun une zone différentes ; la `DMZ`, la `Zone Interne` et les `Users`. Chaque zone contient des sous-répertoires qui correspondent aux différents services déployés dans la zone en question. Et chaque sous-répertoire contient les fichiers de configuration des services, ainsi qu'un Dockerfile nécessaire au bon fonctionnement du container Docker.   
+  
+Voici un plan de l'architecture des fichiers sur notre Github :
 ```
 Projet-Admin-II/  
               ├─ DMZ/  
@@ -38,10 +40,42 @@ Projet-Admin-II/
                  │  ├─ WEB/  
                  │  ├─ MAIL/  
                  │  ├─ VOIP/  
+                 │  ├─ docker-compose.yml  
               ├─ Zone Interne/  
                  │  ├─ SOA Interne/  
                  │  ├─ Resolver/  
+                 │  ├─ File Server/  
+                 │  ├─ docker-compose.yml   
               ├─ Users/  
+                 │  ├─ Dockerfile  
 ```  
 
+
 ## Docker  
+
+#### Dockerfile  
+
+Template de Dockerfile : 
+
+``` 
+# Version Ubuntu
+FROM ubuntu:latest
+
+# Installer les outils 
+
+RUN apt update -y && apt upgrade -y
+RUN apt install <nom des outils>
+
+
+# Récupération des fichiers dans le dossier de config
+COPY config/<nom du premier fichier dans le repo> <chemin sur la machine>
+COPY config/<nom du deuxième fichier dans le repo> <chemin sur la machine>
+COPY config/<nom du troisième fichier dans le repo> <chemin sur la machine>
+
+EXPOSE <port>
+
+CMD <commande à exécuter sur le VPS>
+``` 
+
+#### Docker Compose  
+ 
