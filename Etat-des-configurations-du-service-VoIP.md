@@ -1,13 +1,11 @@
 # Etat de fonctionnement
 
-Toutes les fonctionnalités ont été configurées (cfr [lien vers la liste des tâches de l'analyse]). 
+Toutes les fonctionnalités ont été configurées ([Voir Configuration VoIP](https://github.com/TommyRiquet/Projet-Admin-II/tree/main/DMZ/VOIP)). 
 
 Voici les fonctionnalités qui fonctionnent : 
 
-- Fonctionnalité 1
-- Fonctionnalité 2
-- ... 
+- Aucune
 
 Ne fonctionnent pas : 
 
-- Fonctionnalité X : Accès refusés aux clients internes.  Message de log : <..... >.  Pistes suivies : <........ >
+- Tout
