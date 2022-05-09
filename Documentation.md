@@ -1,6 +1,6 @@
 # Maintenance du VPS  
 
-## Gestion des users  
+## Création des Users
 - Commande en cas d'ajout d'un nouvelle utilisateur : 
   - `sudo adduser <nom de l'utilisateur> `
 - Commande pour donner des privilèges à un utilisateur : 
