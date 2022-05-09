@@ -1,7 +1,11 @@
-# Maintenance du VPS
+# Maintenance du VPS  
 
-Explique comment mettre à jour et configurer adéquatement un VPS vierge (ex : mises à jour des packages, installation de Docker, organisation des fichiers, gestion des utilisateurs, …).  
-
+## Gestion des users  
+- Commande en cas d'ajout d'un nouvelle utilisateur : 
+  - `sudo adduser <nom de l'utilisateur> `
+- Commande pour donner des privilèges à un utilisateur : 
+  - `sudo usermod -aG sudo <nom de l'utilisateur>`
+  
 ## Connection aux VPS  
 Ouvrir un terminal de commande et taper la commande :  
 - `ssh <nom d'utilisteur>@<adresse ip>`  
@@ -115,6 +119,7 @@ CMD <commande à exécuter sur le VPS>
 
 #### Docker Compose  
 L'utilisation de docker-compose facilite l'utilisation de plusieurs Dockerfile et facilite aussi la liaison entre ceux-ci.  
+
 ###### Commandes  
 - Executer le docker-compose : 
   - `docker-compose up`
