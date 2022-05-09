@@ -54,7 +54,24 @@ Projet-Admin-II/
 ## Docker  
 
 #### Dockerfile  
-
+L'utilisation de Dockerfile est nécessaire pour le bon fonctionnement des container Docker.  
+Quelques commandes pratiques souvent utilisé lors de l'utilisation de containers/images Docker :  
+###### Commandes  
+- Lancer un container Docker à partir d'une image : 
+  - `docker run <tags> <image>`
+- Démarrer un container Docker : 
+  - `docker start <nom du container>`
+- Stopper un container Docker : 
+  - `docker stop <nom du container>`
+- Afficher les containers disponibles : 
+  - `docker ps -a`
+- Supprimer un container Docker : 
+  - `docker rm <nom du container>`
+- Afficher les images disponibles : 
+  - `docker images`
+- Supprimer une image Docker : 
+  - `docker rmi <nom de l'image>`
+  
 Template de Dockerfile : 
 
 ``` 
@@ -78,6 +95,10 @@ CMD <commande à exécuter sur le VPS>
 ``` 
 
 #### Docker Compose  
+L'utilisation de docker-compose facilite l'utilisation de plusieurs Dockerfile et facilite aussi la liaison entre ceux-ci.  
+###### Commandes  
+- Executer le docker-compose : 
+  - `docker-compose up`
 
 Template de docker-compose: 
 ``` 
