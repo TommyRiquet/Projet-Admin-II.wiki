@@ -17,6 +17,17 @@ Exemple :
   
 ![image](https://user-images.githubusercontent.com/71312500/166817884-a81ccfd8-9852-4ddb-b854-424a74072344.png)  
 
+
+## Création des clés SSH  
+
+- Création des clés SSH : `ssh-keygen`  
+![image](https://user-images.githubusercontent.com/71312500/167467468-0f095c79-dbc5-497a-b796-89599dff2f10.png)
+
+- Copie de la clé sur le server : `ssh-copy-id -i ~/.ssh/<nom de la clé> <User>@<adresse IP du VPS>`
+
+
+
+
 ## Mise à Jour du VPS  
   Pour mettre à jour les packages du VPS :  
   - `apt-get update `
@@ -24,8 +35,6 @@ Exemple :
   
 
 # Guide de déploiement 
-
-Explique comment déployer chaque service sur un VPS vierge (idéalement : une commande docker run ou docker-compose up)   
   
 ## Github  
 Pour ce projet, nous avons utilisé Github pour stocker et se partager les fichiers nécessaire au bon fonctionnement de notre prototype.  
