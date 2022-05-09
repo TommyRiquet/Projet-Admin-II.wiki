@@ -78,4 +78,38 @@ CMD <commande à exécuter sur le VPS>
 ``` 
 
 #### Docker Compose  
- 
+
+Template de docker-compose: 
+``` 
+version: '3'
+
+services:
+  <nom du service>:
+    container_name: <nom du container>
+    build :
+      # directives permettant de pouvoir indiquer au docker-compose où chercher le dockerfile pour l'image du serveur WEB apache
+      context: <file folder>
+      dockerfile: <Chemin vers le Dockerfile>
+    ports:
+      - "<port sur le vps>:<port sur le container>"
+#    networks:
+#      <nom de la zone>:
+#        ipv4_address: <adresse IP du container>
+    links:
+      - <Lien vers d'autre container>
+    volumes:
+      - <Chemin vers le volume>
+
+    environment:
+      MAIN_DOMAIN: ${MAIN_DOMAIN}
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PSW: ${MYSQL_PSW}
+    restart: unless-stopped
+
+networks:
+  <nom du réseau>:
+    ipam:
+      driver: default
+      config:
+        - subnet: <adresse du réseau>
+``` 
