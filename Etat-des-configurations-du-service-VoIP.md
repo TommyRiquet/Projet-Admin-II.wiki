@@ -31,4 +31,7 @@ Le fichier users.conf contient les différents utilisateurs, avec leurs informat
 Nous avons décidé de ne pas modifier le fichier asterisk.conf car la configuration de base suffit à nos besoins.  
 
 
+Ne fonctionnent pas :
 
+-  L'entreprise a l'adresse « contact@l2-7.ephec-ti.be » comme adresse de contact
+-  La communication avec n'importe adresse SIP publique.
