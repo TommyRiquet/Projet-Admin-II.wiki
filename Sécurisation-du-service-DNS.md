@@ -36,7 +36,7 @@
   * il nous reste plus qu'a signé notre zone dns avec la commande suivante : 
      * `dnssec-signzone -o l2-7.ephec-ti.be -N INCREMENT -t -k l2-7.ephec-ti.be.ksk.key db.l2-7.ephec-ti.be l2-7.ephec-ti.be.zsk.key`
   * et pour finir référencer ce fichier a la place de l ancien dans le fichier de zone : 
-     * `file"/etc/bind/l2-7.ephec-ti.be.signed;"`
+     * `file"/etc/bind/l2-7.ephec-ti.be.signed";`
 
 ##  Identification des risques résiduels (non-couverts par des contre-mesures)
 
