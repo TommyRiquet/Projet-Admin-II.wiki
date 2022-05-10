@@ -52,9 +52,9 @@ Dovecot avec un protocole IMAP permet une bonne fiabilité du service, et possè
 - [x] On peut envoyer un mail depuis l'entreprise vers n'importe ou et inversément
 
 ## Source 
-#### ¹MAILTRAP, _postfix sendmail exim_, [en ligne], https://mailtrap.io/blog/postfix-sendmail-exim/#:~:text=Sendmail%20is%20a%20poor%20competitor,handles%20queuing%20better%20and%20faster, (consulter le 27/04/2022)  
-#### ²LINUXHINT, _postfix vs sendmail_, [en ligne], https://linuxhint.com/postfix_vs_sendmail/, (consulter le 27/04/2022)
-#### ³WIKIPEDIA, _Dovecot_, [en ligne], https://fr.wikipedia.org/wiki/Dovecot, (consulter le 27/04/2022)  
-#### ⁴WIKIPEDIA, _Postfix_, [en ligne], https://fr.wikipedia.org/wiki/Postfix,(consulter le 27/04/2022)  
-#### ⁵WIKIPEDIA, _exim_, [en ligne], https://fr.wikipedia.org/wiki/Exim, (consulter le 27/04/2022)   
-#### ⁶ALSACREATIONS, _Postfix_, [en ligne], https://www.alsacreations.com/tuto/lire/614-Serveur-mail-Postfix.html#:~:text=Postfix%20est%20le%20serveur%20SMTP,sécurité%2C%20tout%20en%20étant%20extensible., (consulter le 27/04/2022)
+#### ¹MAILTRAP, _postfix sendmail exim_, [en ligne], https://mailtrap.io/blog/postfix-sendmail-exim/#:~:text=Sendmail%20is%20a%20poor%20competitor,handles%20queuing%20better%20and%20faster, Zakhar Yung, (consulter le 27/04/2022)  
+#### ²LINUXHINT, _postfix vs sendmail_, [en ligne], https://linuxhint.com/postfix_vs_sendmail/, Karim Buzdar, (consulter le 27/04/2022)
+#### ³WIKIPEDIA, _Dovecot_, [en ligne], https://fr.wikipedia.org/w/index.php?title=Dovecot&oldid=179241892, (consulter le 27/04/2022)  
+#### ⁴WIKIPEDIA, _Postfix_, [en ligne], https://fr.wikipedia.org/w/index.php?title=Postfix&oldid=193067295, (consulter le 27/04/2022)  
+#### ⁵WIKIPEDIA, _exim_, [en ligne], https://fr.wikipedia.org/w/index.php?title=Exim&oldid=192718010, (consulter le 27/04/2022)   
+#### ⁶ALSACREATIONS, _Postfix_, [en ligne], https://www.alsacreations.com/tuto/lire/614-Serveur-mail-Postfix.html#:~:text=Postfix%20est%20le%20serveur%20SMTP,sécurité%2C%20tout%20en%20étant%20extensible., Rodolphe, version 2012, (consulter le 27/04/2022)
