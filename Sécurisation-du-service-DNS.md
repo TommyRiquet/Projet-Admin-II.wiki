@@ -25,6 +25,8 @@
   * commencer par initialiser l'utilisation du DNSSEC dans named.conf.options :
      * `dnssec-enable yes;`
      * `dnssec-validation auto;`
+  * installer les outils de bind9 pour la sécurisation : 
+     * `sudo apt install bind9-utils`
   * générer ensuite deux paires de clés, Key Signing Key (KSK) et Zone Signing Key (ZSK) : 
      * `dnssec-keygen -a RSASHA256 -b 1024 -f KSK l2-7.ephec-ti.be`
      * `dnssec-keygen -a RSASHA256 -b 1024 l2-7.ephec-ti.be`
