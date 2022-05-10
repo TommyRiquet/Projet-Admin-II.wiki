@@ -6,6 +6,12 @@
 - Commande pour donner des privilèges à un utilisateur : 
   - `sudo usermod -aG sudo <nom de l'utilisateur>`
   
+#### Liste des utilisateurs  
+- Utilisateur "Tommy" : User sudo
+- Utilisateur "Louis" : User Sudo
+- Utilisateur "Quentin" :  User Sudo
+
+
 ## Connection aux VPS  
 Ouvrir un terminal de commande et taper la commande :  
 - `ssh <nom d'utilisteur>@<adresse ip>`  
@@ -62,6 +68,21 @@ Projet-Admin-II/
               ├─ Users/  
                  │  ├─ Dockerfile  
 ```  
+
+### Exemple de déploiement  
+
+#### Déploiement d'un service DNS  
+- Cloner le repo Github : `git clone https://github.com/TommyRiquet/Projet-Admin-II.git`  
+- Installer docker : Voir installation Docker   
+- Se rendre dans le dossier correspondant au service que l'on veut lancer : `cd /Projet-Admin-II/DMZ/DNS`  
+- Build l'image : `docker build . -t dns`  
+- Lancer le container : `docker run --name dns-container -d -p 53:53/tcp -p 53:53/udp dns`  
+
+
+## Analyse du fonctionnement du groupe  
+Nous utilisons un serveur Discord pour la communication et les réunions.  
+Après avoir diviser le travail entre nous, nous savions  ce que nous devions faire et donc le nombre de réunion est tombé à 0.  
+Cette technique n'est pas optimale car nous n'avancions pas en groupe , et donc certains devaient attendre d'autres et donc perdre du temps.  
 
 
 ## Docker  
