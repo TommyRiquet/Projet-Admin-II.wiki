@@ -4,8 +4,31 @@ Toutes les fonctionnalités ont été configurées ([Voir Configuration VoIP](ht
 
 Voici les fonctionnalités qui fonctionnent : 
 
-- Aucune
+- Installation d'asterisk
+- Configuration des fichiers
+- Cahier de charges : 
+   - Appel de l'extérieur rediriger vers la secrétaire 
+   - La secrétaire peut contacter tous le monde 
+   - Le service comptable peut communiquer avec tout le monde sauf le directeur
+   - Les commerciaux peuvent communiquer avec tout le monde sauf le directeur
+   - Les appels vers la direction sont redirigés vers la secrétaire
+   - Les ouvriers peuvent contacter les autres départements
+   - Les employés ont une boite vocale
+   
 
-Ne fonctionnent pas : 
+## Organisation des fichiers  
+Nous avons divisé la configuration en 4 fichiers :  
+   - sip.conf
+   - extensions.conf
+   - voicemail.conf
+   - users.conf  
+Les fichiers sip.conf et users.conf peuvent être fusionnés en un seul fichier sip.conf mais nous trouvons que cette manière est beaucoup plus clair.  
+Le fichier sip.conf contient les informations de base du service VoIP
+Le fichier extensions.conf contient le plan de numérotation du serveur
+Le fichier voicemail.conf contient des informations sur la configuration, ainsi que les différentes boite mail.  
+Le fichier users.conf contient les différents utilisateurs, avec leurs informations tel que leurs mots de passe, ou le lien vers leurs boites mail
+  
+Nous avons décidé de ne pas modifier le fichier asterisk.conf car la configuration de base suffit à nos besoins.  
 
-- Tout
+
+
