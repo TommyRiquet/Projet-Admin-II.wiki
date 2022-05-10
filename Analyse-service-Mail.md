@@ -6,9 +6,9 @@ Sur base du cahier de charges, le client aurait besoin d'une infrastructure mail
 * un server utilisant un protocole SMTP pour l'envoi de mail
 * un server utilisant un protocole IMAP ou POP pour la consultation et le téléchargement de ses mails 
 
-Le client souhaite utiliser un nom de domaine particulier pour les adresses mail de son entreprise de type @woodytoys.be.   
+Le client souhaite utiliser un nom de domaine particulier pour les adresses mail de son entreprise de type @woodytoys.be.
 
-  Le server mail sera placer en DMZ car c'est un service assez sensible au attaque externe et que le but de cette zone est de protéger les services les plus fragiles 
+Le server mail sera placer en DMZ, car c'est un service assez sensible aux attaques externe et que le but de cette zone est de protéger les services les plus fragiles. 
 
 ## Identification et comparaison des solutions possibles
 
@@ -22,9 +22,9 @@ Le client souhaite utiliser un nom de domaine particulier pour les adresses mail
 
 - Dovecot avec soit : 
    - POP qui vient télécharger les mails en local sur le poste de travail 
-   - IMAP qui synchronise en permanence votre poste de travail et le serve contenant les mails
+   - IMAP qui synchronise en permanence votre poste de travail et le server contenant les mails
 
-    Dovecot etant un serveur POP/IMAP destiné à la gestion et a la récupération de mail sur les systèmes Linux et axer sur la sécurité. Il utilise pour sa configuration les formats mail mbox et Maildir.³
+    Dovecot étants un serveur POP/IMAP destiné à la gestion et a la récupération de mail sur les systèmes Linux et axer sur la sécurité. Il utilise pour sa configuration les formats mail mbox et Maildir.³
 
 ### Comparatif 
 | Solution | open source | Supporter sur | Protocole | Avantage | Inconvénient | Sécurité |
@@ -36,10 +36,10 @@ Le client souhaite utiliser un nom de domaine particulier pour les adresses mail
 ## Choix et justification d'une solution
 
 ### Postfix : 
-Ce service possède de base une bonne sécurité, mais possède la capacité d'ajouter des modules qui pourraient nous intéresser, par exemple un anti-spam est installé de base. De plus, la communication entre Postfixet Dovecot est plutôt simple car ces deux servic sont fait pour marcher avec l'autre.
+Ce service possède de base une bonne sécurité, mais possède la capacité d'ajouter des modules qui pourraient nous intéresser, par exemple un anti-spam est installé de base. De plus, la communication entre Postfixet Dovecot est plutôt simple, car ces deux services sont fait pour marcher avec l'autre.
 
 ### Dovecot : 
-Dovecot avec un protocole IMAP permet une bonne fiabilité du service, et possède une faculté a résoudre certain problème automatiquement. Il possède une sécurité standard et une migration facile déjà intégrer avec la possibilité d'y rajouter des extension. Il possède une capacité autoréparante et une possibilité d'ajout d'extensions ce qui en fait une bonne solution pour nos besoin. 
+Dovecot avec un protocole IMAP permet une bonne fiabilité du service, et possède une faculté de résoudre certains problèmes automatiquement, c'est-à-dire qu'il est capable de chercher et de résoudre seul les problèmes qu'il trouvera. Il possède une sécurité standard et une migration facile déjà intégrée avec la possibilité d'y rajouter des extensions. Grace à sa capacité autoréparante et une possibilité d'ajout d'extensions, ça en fait une bonne solution pour nos besoins. 
 
 ## Liste des tâches
 
