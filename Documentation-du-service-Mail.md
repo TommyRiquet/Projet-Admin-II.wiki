@@ -1,32 +1,49 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service A se trouvent ici (lien vers le répertoire github correspondant). 
+Les fichiers de configuration du service Mail ne sont pas encore implémenter 
 
-Ils ont organisés de la manière suivante : 
+Ils seraient organisés de la manière suivante : 
 
-- Les utilisateurs sont définis dans le fichier xxx.cfg
-- Le service principal est configuré dans le fichier yyy.cfg
-- ... 
-- ... 
+- un service Postfix utilisé pour l'envoie de mail grâce au protocole SMTP.
+- un service Dovecot utilisé pour la réception des mail et leur gestion.
+- une base de données permettant le stockage des utilisateur 
+
+Chacun de ces services serait organiser respectivement comme suite : 
+
+- Postfix : 
+  - main.cf 
+  - master.cf 
+  - mysql-virtual-alias-maps.cf
+  - mysql-virtual-email2email.cf  
+  - mysql-virtual-mailbox-domains.cf     
+  - mysql-virtual-mailbox-maps.cf
+
+- Dovecot : 
+  - dovecot.conf
+  - dovecot-sql.conf.ext
+  - conf.d
+
+- DB : 
+  - user.sql
 
 # Maintenance
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
-<Liste des commandes avec explication de chaque étape>
+ - `sudo apt-get update Postfix` permet de mettre a jour Postfix
+ - `sudo apt-get update Dovecot` permet de mettre a jour Dovecot
 
 ## Procédure en cas d'ajout d'un nouvel utilisateur
 
-<Liste des commandes avec explication de chaque étape>
-
+ - ```     
+   INSERT INTO "mail"."user" ("id", "name", "pssword", "domain")
+   VALUES 
+   (6, exemple@woodytoys.be, PASSWORD('exemple'), woodytoys.be)
 ## Procédure en cas de départ d'un employé
 
-<Liste des commandes avec explication de chaque étape>
-
-## Procédure en cas d'ajout d'une nouvelle page web
-
-<Liste des commandes avec explication de chaque étape>
-
+ - ```
+   DELETE FROM "mail"."user"
+   WHERE name = exemple@woodytoys.be
 # Troubleshooting
 
 ## Procédures et collecte d'information
