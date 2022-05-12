@@ -1,34 +1,64 @@
 ## SOA Interne 
-* Identification des risques
+### Identification des risques
   - DNS Cache poisonning : empoissonnement du cache DNS avec de fausses informations pour rediriger les utilisateurs vers de mauvais sites web
   - Attaque par déni de services  : DDOS ou DOS , saturer de requête le service pour empêcher les vrais utilisateurs de pouvoir l'utiliser
 
-* Contre-mesures contrant les risques identifiés
+### Contre-mesures contrant les risques identifiés
   - Utilisation de DNSSEC 
 
-* Choix des contre-mesures et justification.
+### Choix des contre-mesures et justification.
   - Mise en place de DNSSEC : Il s'agit de la méthode la plus commune et la plus simple de sécuriser un service DNS. DNSSEC permet l'authentification et l'encryptions par clé publique/privée des informations DNS, ce qui empêche les personnes malveillantes d'empoissonner le cache DNS.
 
-* Identification des risques résiduels (non-couverts par des contre-mesures)
-  
+
 ## Résolveur 
-* Identification des risques
+### Identification des risques
   - DNS Spoofing : usurpation d'identité pour rediriger les requêtes vers un résolveur malicieux 
 
-* Contre-mesures contrant les risques identifiés
+### Contre-mesures contrant les risques identifiés
   - Utilisation de DNSSEC 
 
-* Choix des contre-mesures et justification.
+### Choix des contre-mesures et justification.
   - Mise en place de DNSSEC : Il s'agit de la méthode la plus commune et la plus simple de sécuriser un service DNS. DNSSEC permet l'authentification et l'encryptions par clé publique/privée des informations DNS, ce qui empêche les personnes malveillantes d'usurper l'identité d'un résolveur pour rediriger les requêtes. 
 
-* Identification des risques résiduels (non-couverts par des contre-mesures)
-  
+ 
 ## Serveur de fichiers  
-* Identification des risques
+### Identification des risques
+- Accès aux fichiers libres par tous les utilisateurs.
 
-* Contre-mesures contrant les risques identifiés
+### Contre-mesures contrant les risques identifiés
 
-* Choix des contre-mesures et justification.
+- Groupe avec des privilèges d'accès, de lecture et d'écrite de fichiers.
+
+
+### Choix des contre-mesures et justification.
   
-* Identification des risques résiduels (non-couverts par des contre-mesures)
+- L'utilisation de groupe pour définir un ensemble d'utilisateurs qui possèdent un niveau d'accès commun serait une bonne solution à notre problème. Chaque groupe possèderait un niveau de privilèges différents , permettant ainsi la lecture/écriture dans certains fichiers et des droits d'accès à certains répertoires. 
+Par exemple : 
+- Groupe Commerce : Lecture et écriture sur tous les répertoires concernant le marketing.  
+- Groupe Comptabilité : Lecture et écriture sur tous les répertoires  concernant les salaires et la comptabilité 
+- Groupe Direction : Lecture et écriture sur tous les fichiers  
+
+
+
+#### Comment créer/gérer les groupes ?  
+Samba se base sur les groupes systèmes définis dans `/etc/group`  
+Voici quelques commandes utiles : 
+- Créer un groupe :  `groupadd <arguments> <nom du groupe>`
+- Ajouter un utilisateur dans un groupe : `usermod -a -G <nom du groupe> <nom de l'utilisateur>`
+- Afficher les groupes disponibles : `groups`
+- Supprimer un utilisateur d'un groupe : `deluser <nom de l'utilisateur> <nom du groupe>`
+
+#### Comment ajouter des permissions de lecture/écriture pour un groupe ?  
+
+- Aller vous dans le dossier `/etc/samba`  
+- Editer le fichier `smb.conf`  
+- Dans la section de votre répertoire : 
+   - Permission de lecture : `read list = @<nom du groupe> / <nom de l'utilisateur>`
+   - Permission d'écriture : `write list = @<nom du groupe> / <nom de l'utilisateur>`
+   - Permission administratives : `admin users = @<nom du groupe> / <nom de l'utilisateur>`  
+- Redémarrer ensuite le service avec la commande : `sudo systemctl restart smbd.service nmbd.service`
+
+
+
+### Identification des risques résiduels (non-couverts par des contre-mesures)
   
