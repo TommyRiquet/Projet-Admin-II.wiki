@@ -1,17 +1,19 @@
 # Identification des risques  
 
-- Le Spam est l'attaque mail la plus commune, elle consiste à inonder la boite mail de quelqu'un afin de camoufler d'éventuels e-mail important, ou de submergé le serveur mail.
+- Le Spam est l'attaque mail la plus commune, elle consiste à inonder la boite mail de quelqu'un afin de camoufler d'éventuels e-mail important, ou de submergé le serveur mail. Cette attaque peut-être réaliser pour attaquer nos postes clients, mais les attaquants peuvent aussi décider d'utiliser notre serveur SMTP pour spammez d'autres adresses mail.
 
 - Le DDOS, ou attaque par déni de service, consiste à bombarder un service de requête afin de le rendre indisponible pour les autres utilisateurs.
 
 - Le Phishing, ou hameçonnage en français, consiste à envoyer un e-mail contenant un lien vers un site web frauduleux afin de récupérer des informations personnels ou des numéros de carte de crédit, ou encore un virus afin d'infecter l'ordinateur de la cible.
 
-- L'attaque de l'homme du milieu, se passe lorsque la communication entre deux parties est corrompue et qu'un individu malveillant se glisse dans au milieu de celle-ci pour relayer, écouter et peut-être modifier les échanges.
+- L'attaque de l'homme du milieu, se passe lorsque la communication entre deux parties est corrompue et qu'un individu malveillant se glisse dans au milieu de celle-ci pour relayer, écouter et peut-être modifier les échanges.  
+
 
 # Contre-mesures contrant les risques identifiés  
 
 ### Contre-mesure du SPAM : 
 - L'utilisation d'un logiciel anti-spam : ce genre de logiciel se configure pour gérer le SPAM.
+- Configurer le serveur SMTP afin de ne pas être en relai ouvert.
 
 ### Contre-mesure du DDOS : 
 - Reverse Proxy : l'utilisation d'un proxy inverse empêche les attaquants de directement cibler le serveur Web. Ils attaqueront directement le proxy qui est configuré pour gérer les attaques DDOS
@@ -63,6 +65,32 @@ Ensuite, pour activer TLS, il faut :
 # ------ END TLS ------- 
 ```
 4. Sauvegarder le fichier main.cf  
-5. Redemarrez Postfix avec `postfix restart`  
+5. Redémarrez Postfix avec `postfix restart`  
 
 Et voila, votre communication est désormais chiffrer =)
+
+
+### Relai Ouvert  
+Un relai ouvert arrive lorsqu'un serveur SMTP autorise le relai d'emails à travers sa machine.  
+Des personnes malveillantes peuvent donc se connecter au serveur afin de spammer d'autres adresses email.  
+Nous devons donc désactiver cette fonctionnalité sur notre serveur SMTP.  
+##### Configuration 
+- Allez dans `/etc/postfix`
+- Modifier le fichier `main.cf`
+- Rechercher la ligne `smtpd_sender_restrictions = `
+- Ajoutez y les options que vous voulez, Exemple :
+   - reject_unknown_sender_domain : refuse les emails de domaines inconnus
+   - permit_sasl_autheticated : authentification obligatoire pour envoyer des emails  
+
+##### Vérification 
+Afin de vérifier si le relai a bien été fermé , bous pouvons utiliser l'outil gratuit [MXTOOLbox](https://mxtoolbox.com/diagnostic.aspx).  
+Dans notre cas, vu que le service Mail n'a pas été implémenté ,nous ne pouvons pas tester.
+
+
+
+
+
+
+
+
+
