@@ -47,7 +47,7 @@ Dovecot avec un protocole IMAP permet une bonne fiabilité du service, et possè
 - [x] Installation du serveur POP/IMAP avec Dovecot
 - [x] Définition du nom de domaine
 - [x] Attribution des adresses mail aux employés
-- [x] Stocker les identifiants des employés dans un fichier texte 
+- [x] Stocker les identifiants des employés dans une base de données Mysql
 - [x] Les boites mails sont consultables depuis le serveur, l'entreprise et l'extérieur
 - [x] On peut envoyer un mail depuis l'entreprise vers n'importe ou et inversément
 
