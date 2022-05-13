@@ -50,15 +50,27 @@ Chacun de ces services serait organiser respectivement comme suite :
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
-- Logs : Fichiers /X/Y/logs.log
-- Procédure de test 1 : Taper la commande "...." pour tester la joignabilité du service.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
-- Procédure de test 2 : Taper la commande "...." pour tester si le service répond XX à une requête YY.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
+- Vérifiez tout d'abord les logs dans le fichier /var/log
+En fonction du service, différente commende sont a écrire : 
+- tester les sous-domaines : 
+  - `dig smtp.l2-7.ephec.ti.be`
+  - `dig mail.l2-7.ephec-ti.be`
+- tester la configuration Dovecot : 
+  - `dicker exec -it <conteneur> /bin/bash`
+  - `dovecot -a`
+  - `dovecot -n`
+- tester Postfix : 
+  - `docker exec -it <conteneur> /bin/bash`
+  - `#mailq`
+- tester SMTP : 
+  - `docker exec -it <conteneur> /bin/bash`
+  - `netstat -ant | grep <port>`
 
 ## Erreurs fréquentes
 
-- Oubli de la configuration des ports UDP => le service n'est pas joignable
-- Permissions incorrectes sur le fichier XXX  => La page demandée ne s'affiche pas
-- ... 
+- Mauvaise configuration du firewall qui bloque certain mail
+- Vérifier que les ports utiliser pour relay et le retrait des mails soient up 
+- La cache de la mail box est plaine 
 
 
 
