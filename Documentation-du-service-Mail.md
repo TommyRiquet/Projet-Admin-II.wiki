@@ -4,11 +4,11 @@ Les fichiers de configuration du service Mail ne sont pas encore implémenter
 
 Ils seraient organisés de la manière suivante : 
 
-- un service Postfix utilisé pour l'envoie de mail grâce au protocole SMTP.
-- un service Dovecot utilisé pour la réception des mail et leur gestion.
-- une base de données permettant le stockage des utilisateur 
+- Un service Postfix utilisé pour l'envoi de mails grâce au protocole SMTP.
+- Un service Dovecot utilisé pour la réception des mail et leur gestion.
+- Une base de données permettant le stockage des utilisateurs
 
-Chacun de ces services serait organiser respectivement comme suite : 
+Chacun de ces services serait organisé respectivement comme suite : 
 
 - Postfix : 
   - main.cf 
@@ -30,8 +30,8 @@ Chacun de ces services serait organiser respectivement comme suite :
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
- - `sudo apt-get update Postfix` permet de mettre a jour Postfix
- - `sudo apt-get update Dovecot` permet de mettre a jour Dovecot
+ - `sudo apt-get update Postfix` permet de mettre à jour Postfix
+ - `sudo apt-get update Dovecot` permet de mettre à jour Dovecot
 
 ## Procédure en cas d'ajout d'un nouvel utilisateur
 
@@ -51,7 +51,7 @@ Chacun de ces services serait organiser respectivement comme suite :
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
 - Vérifiez tout d'abord les logs dans le fichier /var/log
-En fonction du service, différente commende sont a écrire : 
+En fonction du service, différente commande sont à écrire : 
 - tester les sous-domaines : 
   - `dig smtp.l2-7.ephec.ti.be`
   - `dig mail.l2-7.ephec-ti.be`
@@ -68,9 +68,9 @@ En fonction du service, différente commende sont a écrire :
 
 ## Erreurs fréquentes
 
-- Mauvaise configuration du firewall qui bloque certain mail
-- Vérifier que les ports utiliser pour relay et le retrait des mails soient up 
-- La cache de la mail box est plaine 
+- Mauvaise configuration du firewall qui bloque certains mails
+- Vérifier que les ports utilisés pour relay et le retrait des mails soient up 
+- La cache de la mailbox est plaine 
 
 
 
