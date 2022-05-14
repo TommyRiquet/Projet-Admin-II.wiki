@@ -7,10 +7,25 @@
 ### Contre-mesures contrant les risques identifiés
   - Garder le logiciel mise à jour 
   - Utilisation de DNSSEC 
-
+  - Limiter l'accès à la zone interne  
 ### Choix des contre-mesures et justification.
-  - Mise en place de DNSSEC : Il s'agit de la méthode la plus commune et la plus simple de sécuriser un service DNS. DNSSEC permet l'authentification et l'encryptions par clé publique/privée des informations DNS, ce qui empêche les personnes malveillantes d'empoissonner le cache DNS. ([Voir Mise en place DNSSEC](https://github.com/TommyRiquet/Projet-Admin-II/wiki/S%C3%A9curisation-du-service-Internes#mise-en-place-de-dnssec))
+  - Mise en place de DNSSEC : Il s'agit de la méthode la plus commune et la plus simple de sécuriser un service DNS. DNSSEC permet l'authentification et l'encryptions par clé publique/privée des informations DNS, ce qui empêche les personnes malveillantes d'empoissonner le cache DNS. ([Voir Mise en place DNSSEC](https://github.com/TommyRiquet/Projet-Admin-II/wiki/S%C3%A9curisation-du-service-Internes#mise-en-place-de-dnssec))  
 
+  - Limiter l'accès à la zone interne :  
+    - Aller dans le fichier `named.conf.options`  
+    - Ajouter les lignes suivantes :  
+```
+allow-query {
+		192.168.1.0/24; //Direction
+		192.168.2.0/24; //Commerciaux
+		192.168.3.0/24; //Hangar
+		192.168.4.0/24; //Atelier
+		192.168.5.0/24; //Comptabilité
+		192.168.6.0/24; //Secrétariats
+};
+```
+- 
+    - Sauvegarder le fichier 
 
 ## Résolveur 
 ### Identification des risques
