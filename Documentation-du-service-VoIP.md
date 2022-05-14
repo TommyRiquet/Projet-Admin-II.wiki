@@ -2,16 +2,16 @@
 
 Les fichiers de configuration du service VoIP se trouvent ici [config VoIP](https://github.com/TommyRiquet/Projet-Admin-II/tree/main/DMZ/VOIP). 
 
-Ils ont organisés de la manière suivante : 
+Ils sont organisés de la manière suivante : 
 
-- un fichier config avec les différentes configuration pour les fichier utilisé
+- un fichier config avec les différentes configurations pour les fichiers utilisé
 - un Dockerfile permettant d'installer asterisk 
 
-- dans le dossier config ce trouve : 
-  - extensions.conf qui permet de définir des séquences lors de différent appel 
+- dans le dossier config se trouve : 
+  - extensions.conf qui permet de définir des séquences lors de différents appels 
   - sip.conf ???
-  - user.conf qui nous permet de donner les valeurs pour la configuration de plusieurs utilisateur du réseau
-  - voicemail.conf qui permet de créer différentes boite vocales pour les utilisateurs 
+  - user.conf qui nous permet de donner les valeurs pour la configuration de plusieurs utilisateurs du réseau
+  - voicemail.conf qui permet de créer différentes boites vocales pour les utilisateurs 
 
 # Maintenance
 
@@ -47,8 +47,8 @@ Ils ont organisés de la manière suivante :
 
 ## Procédure en cas de départ d'un employé
 
-- Il suffit de supprimer les différentes configuration vue précédemment étant relier à cet utilisateur  
-- Supprimé les différents liens et chemins relier à cet utilisateur 
+- Il suffit de supprimer les différentes configurations vue précédemment étant relier à cet utilisateur  
+- Supprimé les différents liens et chemins reliés à cet utilisateur 
 
 # Troubleshooting
 
@@ -56,14 +56,14 @@ Ils ont organisés de la manière suivante :
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
-### Vérifier les différent logs 
+### Vérifier les différents logs 
 - `/var/log/asterisk` pour consulter les log généraux
 - `/var/log/asterisk/cdr-csv` pour les logs des erreurs rencontré   
 
 ## Erreurs fréquentes
 
 - Mauvaise ouverture du port 5060
-- Problème de conflit d'adressage dans les adresse SIP utilisateurs
+- Problème de conflit d'adressage dans les adresses SIP utilisateurs
 
 
 
