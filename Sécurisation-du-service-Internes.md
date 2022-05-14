@@ -7,7 +7,6 @@
 ### Contre-mesures contrant les risques identifiés
   - Garder le logiciel mise à jour 
   - Utilisation de DNSSEC 
-  - Limiter l'accès au service à l'environnement interne du réseau 
 
 ### Choix des contre-mesures et justification.
   - Mise en place de DNSSEC : Il s'agit de la méthode la plus commune et la plus simple de sécuriser un service DNS. DNSSEC permet l'authentification et l'encryptions par clé publique/privée des informations DNS, ce qui empêche les personnes malveillantes d'empoissonner le cache DNS. ([Voir Mise en place DNSSEC](https://github.com/TommyRiquet/Projet-Admin-II/wiki/S%C3%A9curisation-du-service-Internes#mise-en-place-de-dnssec))
@@ -15,10 +14,13 @@
 
 ## Résolveur 
 ### Identification des risques
-  - DNS Spoofing : usurpation d'identité pour rediriger les requêtes vers un résolveur malicieux 
+  - DNS Cache poisonning : empoissonnement du cache DNS avec de fausses informations pour rediriger les utilisateurs vers de mauvais sites web  
+  - DNS Spoofing : usurpation d'identité d'un serveur DNS afin de rediriger les utilisateurs
+  - Attaque par déni de services  : DDOS ou DOS , saturer de requête le service pour rendre le service inaccessible. 
 
 ### Contre-mesures contrant les risques identifiés
-  - Utilisation de DNSSEC 
+  - Garder le logiciel mise à jour 
+  - Utilisation de DNSSEC   
 
 ### Choix des contre-mesures et justification.
   - Mise en place de DNSSEC : Il s'agit de la méthode la plus commune et la plus simple de sécuriser un service DNS. DNSSEC permet l'authentification et l'encryptions par clé publique/privée des informations DNS, ce qui empêche les personnes malveillantes d'usurper l'identité d'un résolveur pour rediriger les requêtes. 
