@@ -1,31 +1,54 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service A se trouvent ici (lien vers le répertoire github correspondant). 
+Les fichiers de configuration du service VoIP se trouvent ici [config VoIP](https://github.com/TommyRiquet/Projet-Admin-II/tree/main/DMZ/VOIP). 
 
 Ils ont organisés de la manière suivante : 
 
-- Les utilisateurs sont définis dans le fichier xxx.cfg
-- Le service principal est configuré dans le fichier yyy.cfg
-- ... 
-- ... 
+- un fichier config avec les différentes configuration pour les fichier utilisé
+- un Dockerfile permettant d'installer asterisk 
+
+- dans le dossier config ce trouve : 
+  - extensions.conf qui permet de définir des séquences lors de différent appel 
+  - sip.conf ???
+  - user.conf qui nous permet de donner les valeurs pour la configuration de plusieurs utilisateur du réseau
+  - voicemail.conf qui permet de créer différentes boite vocales pour les utilisateurs 
 
 # Maintenance
 
-## Procédure pour mettre à jour le(s) logiciel(s) serveur
+## Procédure pour mettre à jour asterisk : 
 
-<Liste des commandes avec explication de chaque étape>
+- `service asterisk stop` pour interrompre le service le temps de la maintenance 
+- `cp <source> <destination>` pour sauvegarder une l'ancienne version dans un autre fichier 
+- `apt-get update` `apt-get update asterisk` pour mettre à jour le service 
+- `service asterisk start` pour relancer le service
 
 ## Procédure en cas d'ajout d'un nouvel utilisateur
 
-<Liste des commandes avec explication de chaque étape>
+- Dans le dossier user : 
+  - ```
+    [numero de poste ? ]
+    [username] = ?
+    [type] = ?
+    [password] = ?
+    [type de host] = ?
+    [callerid] = ?
+    [allowtransfer] = ? 
+  - voir exemple dans le [fichier de config](https://github.com/TommyRiquet/Projet-Admin-II/blob/main/DMZ/VOIP/config/users.conf)
+- Dans le dossier extensions : 
+  - précisé étape par étape les différentes actions qui seront effectuer 
+  - ```
+    exten => 50,1,Answer (décrocher)
+    exten => 50,2,Dial(SIP/<utilisateur>,<numéro de poste>) (pour mettre en relation avec un autre poste)
+    ...
+    exten => 50,n,Hangup (raccrocher)
+  - Voir exemple dans le [fichier de config](https://github.com/TommyRiquet/Projet-Admin-II/blob/main/DMZ/VOIP/config/extensions.conf)
+- Dans le dossier voicemail : 
+  - Rajouter finalement la boite vocale du nouvel utilisateur 
 
 ## Procédure en cas de départ d'un employé
 
-<Liste des commandes avec explication de chaque étape>
-
-## Procédure en cas d'ajout d'une nouvelle page web
-
-<Liste des commandes avec explication de chaque étape>
+- Il suffit de supprimer les différentes configuration vue précédemment étant relier à cet utilisateur  
+- Supprimé les différents liens et chemins relier à cet utilisateur 
 
 # Troubleshooting
 
