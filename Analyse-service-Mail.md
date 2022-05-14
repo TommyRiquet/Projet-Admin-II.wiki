@@ -3,12 +3,12 @@
 ## Besoins techniques 
 
 Sur base du cahier de charges, le client aurait besoin d'une infrastructure mail. L'infrastructure doit pouvoir supporter :
-* un server utilisant un protocole SMTP pour l'envoi de mail
-* un server utilisant un protocole IMAP ou POP pour la consultation et le téléchargement de ses mails 
+* un serveur utilisant un protocole SMTP pour l'envoi de mail
+* un serveur utilisant un protocole IMAP ou POP pour la consultation et le téléchargement de ses mails 
 
 Le client souhaite utiliser un nom de domaine particulier pour les adresses mail de son entreprise de type @woodytoys.be.
 
-Le server mail sera placer en DMZ, car c'est un service assez sensible aux attaques externe et que le but de cette zone est de protéger les services les plus fragiles. 
+Le serveur mail sera placer en DMZ, car c'est un service assez sensible aux attaques externe et que le but de cette zone est de protéger les services les plus fragiles. 
 
 ## Identification et comparaison des solutions possibles
 
@@ -22,7 +22,7 @@ Le server mail sera placer en DMZ, car c'est un service assez sensible aux attaq
 
 - Dovecot avec soit : 
    - POP qui vient télécharger les mails en local sur le poste de travail 
-   - IMAP qui synchronise en permanence votre poste de travail et le server contenant les mails
+   - IMAP qui synchronise en permanence votre poste de travail et le serveur contenant les mails
 
     Dovecot étants un serveur POP/IMAP destiné à la gestion et a la récupération de mail sur les systèmes Linux et axer sur la sécurité. Il utilise pour sa configuration les formats mail mbox et Maildir.³
 
@@ -31,7 +31,7 @@ Le server mail sera placer en DMZ, car c'est un service assez sensible aux attaq
 |---   |---   |---   |---   |---   |---   |---   |
 | Exim |  oui | -Unix<br>-Windows<br>⁵ | SMTP | - configuration flexible<br>¹ | - considérer comme peu sécuriser | - antispam<br>⁵ |
 | Postfix | oui | -Unix<br>-MacOS<br>-Linux<br>-etc<br>⁴ | SMTP<br>-SSL<br>-TLS<br>⁶ |- beaucoup de paramètre<br> - grande capacité sur les files d'attente <br>- compatible Dovecot<br>-grosse documentation<br>¹ ² | - difficulté de configuration en fonction de la machine client | - architecture sécuriser<br> - antispam possible à installé<br>⁴ |
-| Sendmail | oui | -Unix | -SMTP |-portable<br> - flexible<br>¹ ² | - difficile à personnaliser <br>- sécurité critiqué<br> - lenteur et maintenance difficile | - sécurité inadéquate |
+| Sendmail | oui | -Unix | -SMTP |-portable<br> - flexible<br>¹ ² | - difficile à personnaliser <br>- sécurité critiquée<br> - lenteur et maintenance difficile | - sécurité inadéquate |
 
 ## Choix et justification d'une solution
 
