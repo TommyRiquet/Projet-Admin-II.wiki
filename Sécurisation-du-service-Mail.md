@@ -40,6 +40,22 @@ MailScanner utilise tout un tas de technologies, de l'anti-virus avec ClamAV jus
 - Ensuite, executez le script /usr/sbin/ms-configure pour commencer la phase de configuration.  
 - Des interfaces utilisateurs sont disponibles pour MailScanner, tel que MailWatch ou MailBorder, mais il est déconseillé de les installer sur un serveur Mail car elles impactent les performances.
 
+##### Comment ça fonctionne ?  
+MailScanner utilise Spamassassin pour contrer le SPAM de boite mail. Celui-ci utilise deux protocoles très connu dans l'implémentation du service Mail, DKIM(DomainKeys Identified Mail) et SPF(Sender Policy Framework).    
+![](https://media.emailonacid.com/wp-content/uploads/2012/12/SpamAssassin-result-example.jpg)  
+  
+Spamassassin utilise DKIM comme lien d'authentification entre le nom de domaine et le message en se basant sur la signature cryptographique du message et de l'entête. Cette signature permet donc de vérifier l'intégrité du message et d'authentifier le domaine de l'expéditeur.  
+  
+
+Spamassassin peut utilisé SPF comme moyen d'authentification, celui-ci empêche des personnes non-authentifié d'envoyer des mails à partir de n'importe quel domaines. Il utilise un Ressource Record SPF contenant la liste des IPs autorisés à utiliser le nom de domaine.  
+Exemple : 
+`v=spf1 ip4:1.2.3.4/24 ip4:5.6.7.8/24 -all`  
+- v = Version du Ressource Record  
+- ip4 = Adresse IPV4 autorisé
+- ip6 = Adresse IPV6 autorisé
+- -all = Indique que les autres adresses IP ne sont pas autorisés  
+
+
 
 ### Chiffrement des communications  
 ##### L'installation du protocole TLS 
