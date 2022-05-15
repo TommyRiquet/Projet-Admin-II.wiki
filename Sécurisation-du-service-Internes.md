@@ -7,9 +7,36 @@
 ### Contre-mesures contrant les risques identifiés
   - Garder le logiciel mise à jour 
   - Utilisation de DNSSEC 
-  - Limiter l'accès à la zone interne  
 ### Choix des contre-mesures et justification.
   - Mise en place de DNSSEC : Il s'agit de la méthode la plus commune et la plus simple de sécuriser un service DNS. DNSSEC permet l'authentification et l'encryptions par clé publique/privée des informations DNS, ce qui empêche les personnes malveillantes d'empoissonner le cache DNS. ([Voir Mise en place DNSSEC](https://github.com/TommyRiquet/Projet-Admin-II/wiki/S%C3%A9curisation-du-service-Internes#mise-en-place-de-dnssec))  
+### Mise en place de DNSSEC  
+- Générer la KSK :   
+`dnssec-keygen -a RSAMD5 -f KSK -b 4096 -n ZONE l2-7.ephec-ti.be `
+- Générer la ZSK :   
+`dnssec-keygen -a RSAMD5 -f ZSK -b 4096 -n ZONE l2-7.ephec-ti.be `  
+- Importer les clés dans le fichier de zone :  
+```
+$INCLUDE "/etc/bind/keys/l2-7.ephec-ti.be.zsk.key" ;
+$INCLUDE "/etc/bind/keys/l2-7.ephec-ti.be.ksk.key" ;
+```  
+- Signer la zone :  
+`dnssec-signzone -g -k ./l2-7.ephec-ti.be.ksk.key -o l2-7.ephec-ti.be ./db.l2-7.ephec-ti.be ./l2-7.ephec-ti.be.zsk.key`
+  
+- Redemarrer BIND :   
+`service bind9 restart`  
+
+
+## Résolveur 
+### Identification des risques
+  - DNS Cache poisonning : empoissonnement du cache DNS avec de fausses informations pour rediriger les utilisateurs vers de mauvais sites web  
+  - DNS Spoofing : usurpation d'identité d'un serveur DNS afin de rediriger les utilisateurs
+  - Attaque par déni de services  : DDOS ou DOS , saturer de requête le service pour rendre le service inaccessible. 
+
+### Contre-mesures contrant les risques identifiés
+  - Garder le logiciel mise à jour 
+  - Limiter l'accès à la zone interne  
+
+### Choix des contre-mesures et justification.
 
   - Limiter l'accès à la zone interne :  
     - Aller dans le fichier `named.conf.options`  
@@ -27,34 +54,6 @@ allow-query {
 - 
     - Sauvegarder le fichier 
 
-## Résolveur 
-### Identification des risques
-  - DNS Cache poisonning : empoissonnement du cache DNS avec de fausses informations pour rediriger les utilisateurs vers de mauvais sites web  
-  - DNS Spoofing : usurpation d'identité d'un serveur DNS afin de rediriger les utilisateurs
-  - Attaque par déni de services  : DDOS ou DOS , saturer de requête le service pour rendre le service inaccessible. 
-
-### Contre-mesures contrant les risques identifiés
-  - Garder le logiciel mise à jour 
-  - Utilisation de DNSSEC   
-
-### Choix des contre-mesures et justification.
-  - Mise en place de DNSSEC : Il s'agit de la méthode la plus commune et la plus simple de sécuriser un service DNS. DNSSEC permet l'authentification et l'encryptions par clé publique/privée des informations DNS, ce qui empêche les personnes malveillantes d'usurper l'identité d'un résolveur pour rediriger les requêtes. 
-
-### Mise en place de DNSSEC  
-- Générer la KSK :   
-`dnssec-keygen -a RSAMD5 -f KSK -b 4096 -n ZONE l2-7.ephec-ti.be `
-- Générer la ZSK :   
-`dnssec-keygen -a RSAMD5 -f ZSK -b 4096 -n ZONE l2-7.ephec-ti.be `  
-- Importer les clés dans le fichier de zone :  
-```
-$INCLUDE "/etc/bind/keys/l2-7.ephec-ti.be.zsk.key" ;
-$INCLUDE "/etc/bind/keys/l2-7.ephec-ti.be.ksk.key" ;
-```  
-- Signer la zone :  
-`dnssec-signzone -g -k ./l2-7.ephec-ti.be.ksk.key -o l2-7.ephec-ti.be ./db.l2-7.ephec-ti.be ./l2-7.ephec-ti.be.zsk.key`
-  
-- Redemarrer BIND :   
-`service bind9 restart`  
 
 ## Serveur de fichiers  
 ### Identification des risques
