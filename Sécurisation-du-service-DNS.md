@@ -1,22 +1,22 @@
 ## Identification des risques  
-* DoS/DDoS ou "attaque par dénis de service" : c'est le fait de surcharger un server en envoyer une surcharge du nombre de requête  
-  * Le but : empêcher l'accès aux utilisateur
-* Spoofing et cache poisoning : l'objectif est de rediriger un utilisateur vers un site frauduleux et/ou malveillant. Ce sont les faiblesse du protocole DNS et son implémentation dans les servers de nom de domaine qui sont utiliser pour cette attaque.
+* DoS/DDoS ou "attaque par dénis de service" : c'est le fait de surcharger un serveur en envoyer une surcharge du nombre de requêtes.  
+  * Le but : empêcher l'accès aux utilisateurs
+* Spoofing et cache poisoning : l'objectif est de rediriger un utilisateur vers un site frauduleux et/ou malveillant. Ce sont les faiblesses du protocole DNS et son implémentation dans les serveurs de nom de domaine qui sont utilisé pour cette attaque.
   * Les buts : 
-     * Rediriger les utilisateur sur des page frauduleuse 
-     * la récupération des données personnel de l'utilisateur 
+     * Rediriger les utilisateurs sur des pages frauduleuses 
+     * La récupération des données personnelles de l'utilisateur 
 
 ##  Contre-mesures contrant les risques identifiés
-* assurer la redondance en cas de server infecter
-* utiliser une version mise a jour du logiciel DNS sur les différents server 
-* surveiller régulièrement l'état des différents server ainsi que leurs configuration 
+* assurer la redondance en cas de serveur infecter
+* utiliser une version mise à jour du logiciel DNS sur les différents serveur 
+* surveiller régulièrement l'état des différents serveur ainsi que leurs configurations 
 * mettre en place un DNSSEC
-* configurer le DNS pour qu'il ne face pas confiance aux autre DNS 
+* configurer le DNS pour qu'il ne fasse pas confiance aux autres DNS 
 * réduire la cache 
 * limiter les requêtes récursives
 
 ##  Choix des contre-mesures et justification.
-* mettre a jour Bind9 : 
+* mettre à jour Bind9 : 
   * `sudo apt-get update;`
   * `sudo apt-get upgrade -y;`
   * `sudo apt-get install bind9 bind9-doc dnsutils;`
@@ -35,10 +35,8 @@
      * `$INCLUDE l2-7.ephec-ti.be.zsk.key`
   * il nous reste plus qu'a signé notre zone dns avec la commande suivante : 
      * `dnssec-signzone -o l2-7.ephec-ti.be -N INCREMENT -t -k l2-7.ephec-ti.be.ksk.key db.l2-7.ephec-ti.be l2-7.ephec-ti.be.zsk.key`
-  * et pour finir référencer ce fichier a la place de l ancien dans le fichier de zone : 
+  * et pour finir référencer ce fichier a la place de l'ancien dans le fichier de zone : 
      * `file"/etc/bind/l2-7.ephec-ti.be.signed";`
-
-##  Identification des risques résiduels (non-couverts par des contre-mesures)
 
 
 #### NAMESHIELD, _3 attaques dns les plus connues_, [en ligne], https://blog.nameshield.com/fr/2017/09/06/3-attaques-dns-plus-communes-combattre/, (consulté le 29/04/2022)
