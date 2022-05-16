@@ -7,7 +7,6 @@ Voici les fonctionnalités qui fonctionnent :
 - Installation d'asterisk
 - Configuration des fichiers
 - Cahier de charges : 
-   - Appel de l'extérieur rediriger vers la secrétaire 
    - La secrétaire peut contacter tous le monde 
    - Le service comptable peut communiquer avec tout le monde sauf le directeur
    - Les commerciaux peuvent communiquer avec tout le monde sauf le directeur
