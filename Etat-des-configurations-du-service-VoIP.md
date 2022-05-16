@@ -15,9 +15,13 @@ Voici les fonctionnalités qui fonctionnent :
    - Les ouvriers peuvent contacter les autres départements
    - Les employés ont une boite vocale
 
+Exemple de l'Atelier qui appelle la secrétaire :  
+
+<img src="https://user-images.githubusercontent.com/71312500/168658584-3f7a7d97-5342-4fe8-b42f-90ce637ec6ff.jpg" width="300px" />  
+  
+Sur l'ordinateur de la secrétaire :  
 ![image](https://user-images.githubusercontent.com/71312500/168658072-0c0b84b0-5024-4817-8ac7-511e3d97c76e.png)
 
-   
 
 ## Organisation des fichiers  
 Nous avons divisé la configuration en 4 fichiers :  
