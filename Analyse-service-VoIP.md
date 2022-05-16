@@ -14,12 +14,17 @@ Statut de l'étape : En cours
 
 ## Identification et comparaison des solutions possibles
 
-* ### Asterisk
-Logiciel Libre utiliser dans Enormement d'entreprise ,possede entre autre des fonctinalité de messagerie vocal , files d'attente redistribution d'appel. Du a ca nature modulaire il est simple de lui ajouter des modules pour la videoconference par example du plus si le module desirer ne conviens pas il est toujour possible de recompilier les sources.
+* ### asterisk
+Logiciel Libre utilisé par un grand nombre d'entreprises, possède entre autres des fonctionnalité de messagerie vocale, de files d'attente et de redistribution d'appel. Grâce à sa nature modulaire, il est simple de lui ajouter des modules supplémentaires, comme celui pour la vidéoconference par exemple. De plus, si le module désiré ne convient pas, il est toujours possible de recompiler les sources.
+
 * ### Issabel  
-Issabel est un logiciel de voip opensource qui offre une interface web pour facilité la configuration. Il est basé sur Asterisk et offre un nombre de fonctionalité suplementaire comme les message instantané et un service d'email.
-* ### 3cx  
-3cx est un logicile proprietaire et payant.Il propose tout les fontionalité standart d'un logiciel de VOIP mais propose aussi une tres bonne integration avec des CRM. malgrer la nature payante du produit une periode d'essay d'un an gratuite est disponible. Les serveur 3CX sont compatible avec Linux et Windows.
+Issabel est un logiciel de VOIP opensource qui offre une interface web afin de faciliter la configuration. Il est basé sur Asterisk et offre un nombre de fonctionnalités suplémentaires, comme les messages instantannés et un service d'email.
+
+* ### 3CX  
+3CX est un logiciel propriétaire et payant. Il propose toutes les fontionnalités standardes d'un logiciel de VOIP et offre également une très bonne intégration avec des CRM. Malgré la nature payante du produit, une période d'essai d'un an gratuite est disponible. Les serveur 3CX sont compatibles à la fois avec Linux et avec Windows.
+
+Après une analyse approfondie des différentes options qui s'offraient à nous, nous avons opté pour Asterisk, qui reprend les critères demandés par notre client. Celui-ci permet le déploiement d'un serveur VoIP accessible à l'extérieur et à l'intérieur de l'entreprise. Asterisk nous permet de mettre en place une boîte vocale ainsi qu'un système d'appel audio et vidéo. Grâce à l'interface web utilisée en tant que softphone, la secrétaire pourra facilement regdiriger les appels vers la direction par exemple. Une application mobile est aussi disponible : « Asterisk Connect ». Elle permet d'utiliser un smartphone pour se connecter à Asterisk, indispensable pour l'equipe commerciale lors de leurs déplacements. Contrairement à 3CX qui nécessite un abonnement par poste, Asterisk est totalement gratuit et libre d'utilisation. De plus, sa documentation et sa communauté sont bien plus considérables comparées à celles de 3CX et d'Issabel. Cette documentation et cette communautée peuvent s'avérer très utliles lors de la configuration et de la maintenance du serveur. Enfin, contrairement à Issabel, Asterisk n'embarque pas de fonctionnalités qui nous seront superflues, comme le mail.
+
 
 
 | Solution |  Prix |   Supporté sur |  Types de communication |   Fonctionnalités |  Avantages |   Désavantages |
