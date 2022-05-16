@@ -14,11 +14,11 @@ Statut de l'étape : En cours
 
 ## Identification et comparaison des solutions possibles
 
-* ### asterisk
-Logiciel Libre utilisé par un grand nombre d'entreprises, possède entre autres des fonctionnalité de messagerie vocale, de files d'attente et de redistribution d'appel. Grâce à sa nature modulaire, il est simple de lui ajouter des modules supplémentaires, comme celui pour la vidéoconference par exemple. De plus, si le module désiré ne convient pas, il est toujours possible de recompiler les sources.
-
 * ### Issabel  
 Issabel est un logiciel de VOIP opensource qui offre une interface web afin de faciliter la configuration. Il est basé sur Asterisk et offre un nombre de fonctionnalités suplémentaires, comme les messages instantannés et un service d'email.
+
+* ### asterisk
+Logiciel Libre utilisé par un grand nombre d'entreprises, possède entre autres des fonctionnalité de messagerie vocale, de files d'attente et de redistribution d'appel. Grâce à sa nature modulaire, il est simple de lui ajouter des modules supplémentaires, comme celui pour la vidéoconference par exemple. De plus, si le module désiré ne convient pas, il est toujours possible de recompiler les sources.
 
 * ### 3CX  
 3CX est un logiciel propriétaire et payant. Il propose toutes les fontionnalités standardes d'un logiciel de VOIP et offre également une très bonne intégration avec des CRM. Malgré la nature payante du produit, une période d'essai d'un an gratuite est disponible. Les serveur 3CX sont compatibles à la fois avec Linux et avec Windows.
@@ -26,8 +26,8 @@ Issabel est un logiciel de VOIP opensource qui offre une interface web afin de f
 
 | Solution |  Prix |   Supporté sur |  Types de communication |   Fonctionnalités |  Avantages |   Désavantages |
 |---  |---  |---  |---  |---  |---  |--- |
-| Asterisk |	Logiciel libre |	Linux |	Vidéoconférence, messagerie SMS, transmission et réception de fax |	Interface web, Voicemail, supporte les softphones, transferts et enregistrements d'appels, possibilité d'y accéder via une application mobile |	Permet un accès au réseau VoIP à distance en connexion WiFi, prise en charge de la plupart des terminaux, boîte vocale, appels vidéos et audios |	Débit dépendant de la bande passante de la connexion internet |
 | Issabel |  Logiciel libre |  Windows, MacOS et Linux |  Fonctionnalités de « Call Center », appels audio et vidéoconférences |  Conversion de fax en emails, softphones et voicemail |  Activement en développement, intégration des CRM les plus utilisés, outils de vidéoconférence |  Peu utilisé comparé aux autres serveurs VoIP, documentation éparse |
+| Asterisk |	Logiciel libre |	Linux |	Vidéoconférence, messagerie SMS, transmission et réception de fax |	Interface web, Voicemail, supporte les softphones, transferts et enregistrements d'appels, possibilité d'y accéder via une application mobile |	Permet un accès au réseau VoIP à distance en connexion WiFi, prise en charge de la plupart des terminaux, boîte vocale, appels vidéos et audios |	Débit dépendant de la bande passante de la connexion internet |
 | 3cx |  Logiciel propriétaire |  Windows, Linux, MacOS, Android, IOS, Web |  appels vidéos ou audios |  Softphones, files d'attente, intégration facebook et CRM |  Fonctionnalité de cloud, simple d'installation et d'administration |  Le système d'abonnement peut devenir très vite coûteux selon le nombre d'employés |
 
 
