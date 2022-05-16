@@ -14,6 +14,9 @@ Voici les fonctionnalités qui fonctionnent :
    - Les appels vers la direction sont redirigés vers la secrétaire
    - Les ouvriers peuvent contacter les autres départements
    - Les employés ont une boite vocale
+
+![image](https://user-images.githubusercontent.com/71312500/168658072-0c0b84b0-5024-4817-8ac7-511e3d97c76e.png)
+
    
 
 ## Organisation des fichiers  
