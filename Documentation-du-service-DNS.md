@@ -14,7 +14,7 @@ Ils ont organisés de la manière suivante :
  * recrée l'image et relancer le service
 
 ### hors de docker :
- * mettre a jour le package de bind avec la commande :`sudo apt update && sudo apt upgrade`
+ * mettre a jour le package de bind avec la commande :`sudo apt update && sudo apt upgrade bind9`
  * redemarer le service avec la commande :`sudo service bind9 restart`
 
 
