@@ -62,7 +62,7 @@ allow-query {
 ### Contre-mesures contrant les risques identifiés
 
 - Groupe avec des privilèges d'accès, de lecture et d'écrite de fichiers.
-
+- Inaccessible de l'extérieur  
 
 ### Choix des contre-mesures et justification.
   
@@ -92,7 +92,12 @@ Voici quelques commandes utiles :
    - Permission administratives : `admin users = @<nom du groupe> / <nom de l'utilisateur>`  
 - Redémarrer ensuite le service avec la commande : `sudo systemctl restart smbd.service nmbd.service`
 
+#### Sécurisation de l'Intranet  
+Les services internes ne doivent pas être accessibles de l'extérieur.  
+Pour vérifier cela, nous pouvons faire un Nmap pour récupérer les ports accessibles de l'extérieur .  
 
+![image](https://user-images.githubusercontent.com/71312500/168874814-f5af54bb-14b2-42ce-ae76-f1a961d8edb0.png)
+ 
 
 ### Identification des risques résiduels (non-couverts par des contre-mesures)
   
