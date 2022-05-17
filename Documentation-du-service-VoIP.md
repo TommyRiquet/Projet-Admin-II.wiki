@@ -9,7 +9,7 @@ Ils sont organisés de la manière suivante :
 
 - dans le dossier config se trouve : 
   - extensions.conf qui permet de définir des séquences lors de différents appels 
-  - sip.conf ???
+  - sip.conf qui permet de préciser le port d'écoute ainsi que les adresses utiles aux utilisateurs
   - user.conf qui nous permet de donner les valeurs pour la configuration de plusieurs utilisateurs du réseau
   - voicemail.conf qui permet de créer différentes boites vocales pour les utilisateurs 
 
