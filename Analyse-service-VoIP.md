@@ -24,13 +24,11 @@ Logiciel Libre utilisé par un grand nombre d'entreprises, possède entre autres
 3CX est un logiciel propriétaire et payant. Il propose toutes les fontionnalités standardes d'un logiciel de VOIP et offre également une très bonne intégration avec des CRM. Malgré la nature payante du produit, une période d'essai d'un an gratuite est disponible. Les serveur 3CX sont compatibles à la fois avec Linux et avec Windows.
 
 
-| Solution |  Prix |   Supporté sur |  Types de communication |   Fonctionnalités |  Avantages |   Désavantages |
+| Solution |  Lible / propriétaire |   Supporté sur |  Types de communication |   Fonctionnalités |  Avantages |   Désavantages |
 |---  |---  |---  |---  |---  |---  |--- |
-| Issabel |  Logiciel libre |  Windows, MacOS et Linux |  Fonctionnalités de « Call Center », appels audio et vidéoconférences |  Conversion de fax en emails, softphones et voicemail |  Activement en développement, intégration des CRM les plus utilisés, outils de vidéoconférence |  Peu utilisé comparé aux autres serveurs VoIP, documentation éparse |
-| Asterisk |	Logiciel libre |	Linux |	Vidéoconférence, messagerie SMS, transmission et réception de fax |	Interface web, Voicemail, supporte les softphones, transferts et enregistrements d'appels, possibilité d'y accéder via une application mobile |	Permet un accès au réseau VoIP à distance en connexion WiFi, prise en charge de la plupart des terminaux, boîte vocale, appels vidéos et audios |	Débit dépendant de la bande passante de la connexion internet |
-| 3cx |  Logiciel propriétaire |  Windows, Linux, MacOS, Android, IOS, Web |  appels vidéos ou audios |  Softphones, files d'attente, intégration facebook et CRM |  Fonctionnalité de cloud, simple d'installation et d'administration |  Le système d'abonnement peut devenir très vite coûteux selon le nombre d'employés |
-
-
+| Issabel |  libre |  Windows, MacOS et Linux |   Call Center , appels audio ,vidéo |  Conversion fax emails, softphones ,voicemail |  En développement, intégration CRM disponible , outils pour de la vidéoconférence |  Petite communauté d'utilisateur, peu de documentation  |
+| Asterisk | libre | Linux | Vidéoconférence, SMS, fax | web, boite vocale, softphones, enregistrements et transferts d'appels, application mobile | la plupart des terminaux sont pris en charge, boîte vocale, appels vidéos et audios |	Limité par le debit du WAN |
+| 3cx |  propriétaire | Linux, Windows, MacOS, Android, IOS, Web |  vidéos et audios |  Telephones logiciel, files d'attente, intégration facebook |  Fonctionnalité de cloud, simple d'installation et d'administration |  Vite couteux à cause de l'abonnement nécésaire pour chaque poste |
 
 
 ## Choix et justification d'une solution
@@ -64,9 +62,9 @@ Le plan de numérotation est organisée de telle façon à avoir un numéro uniq
 Présentation des tâches à effectuer pour configurer le service. Le responsable de la configuration coche les cases réalisées au fur et à mesure de l'avancement.  
 
 En Interne : 
-- [ ] Chaque employé.e a à disposition un identifiant SIP et possède une boite vocale.
+- [ ] Chaque employé(e) a à disposition un id SIP et une boite vocale.
 
-- [ ] La communication entre les services est fonctionnelle.
+- [ ] La communication entre les services fonctionne.
 
 - [ ] Le directeur et la secrétaire peuvent appeler n'importe quel employé.e.
 
