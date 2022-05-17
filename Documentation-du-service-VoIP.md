@@ -48,7 +48,7 @@ Ils sont organisés de la manière suivante :
   - Voir exemple dans le [fichier de config](https://github.com/TommyRiquet/Projet-Admin-II/blob/main/DMZ/VOIP/config/extensions.conf)
 - Dans le dossier voicemail : 
   - Rajouter finalement la boite vocale du nouvel utilisateur dans le fichier voicemail.conf à la suite des autres utilisateur
-  - <numero de post> => <mots de passe>, <nom de la zone> 
+  - `<numero de post> => <mots de passe>, <nom de la zone>`
 ## Procédure en cas de départ d'un employé
 
 - Dans le fichier user.conf, cherchez l'utilisateur aillant quitté l'entreprise et enlever les différentes lignes de configuration correspondant au poste de l'employé.
@@ -67,13 +67,27 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 
 ### Vérifier les utilisateur connecté 
 - Pour obtenir la liste des utilisateurs connecté utilisez : 
-- `sip show peers`
+- `asterisk -rx 'sip show peers'`
 - Cette commande renvoie un tableau avec une liste des employé connecté avec les information tel que 
    - son poste 
    - son adresse IP 
    - son état 
    - la latence 
 - on peut également préciser si on veut un utilisateur particulier : `sip show peers <compte SIP>`
+
+### Inspecter les communication en cours 
+- On peut voir les appels en cours grâce à 
+- `asterisk -rx 'core show channels'`
+- On obtient donc des information tel que 
+   - Qui appel qui 
+   - Combien de personne sont occupé en appel 
+   - Combien d'appel sont en cours 
+   - Combien d'appel on été fait depuis le début 
+- On peut spécifier un channel spécifique avec `core show channel <adresse du channel(voir commande globale)>`
+
+### La perte de paquet 
+- `asterisk -rx 'sip show channelstats'`
+- On peut voir grâce à cette commande, le nombre de paquet envoyer et reçu. On obtient ainsi le taux de perte de nos paquet lors de l'appel
 
 ## Erreurs fréquentes
 
