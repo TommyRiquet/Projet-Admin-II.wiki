@@ -4,7 +4,7 @@ Les fichiers de configuration du service VoIP se trouvent ici [config VoIP](http
 
 Ils sont organisés de la manière suivante : 
 
-- un fichier config avec les différentes configurations pour les fichiers utilisé
+- un dossier config avec les différentes configurations pour les fichiers utilisé
 - un Dockerfile permettant d'installer asterisk 
 
 - dans le dossier config se trouve : 
@@ -26,13 +26,17 @@ Ils sont organisés de la manière suivante :
 
 - Dans le dossier user : 
   - ```
-    [numero de poste ? ]
-    [username] = ?
-    [type] = ?
-    [password] = ?
-    [type de host] = ?
-    [callerid] = ?
-    [allowtransfer] = ? 
+    [numero de poste]
+    username = <name>
+    type = <type>			     
+    host = <type>			
+    dtmfmode = rfc2833		 
+    disallow = all			  
+    allow = ulaw			      
+    secret = <psw>		  
+    context = <context-user>     
+    transfer = yes
+    mailbox = <numero>
   - voir exemple dans le [fichier de config](https://github.com/TommyRiquet/Projet-Admin-II/blob/main/DMZ/VOIP/config/users.conf)
 - Dans le dossier extensions : 
   - précisé étape par étape les différentes actions qui seront effectuer 
@@ -43,12 +47,13 @@ Ils sont organisés de la manière suivante :
     exten => 50,n,Hangup (raccrocher)
   - Voir exemple dans le [fichier de config](https://github.com/TommyRiquet/Projet-Admin-II/blob/main/DMZ/VOIP/config/extensions.conf)
 - Dans le dossier voicemail : 
-  - Rajouter finalement la boite vocale du nouvel utilisateur 
-
+  - Rajouter finalement la boite vocale du nouvel utilisateur dans le fichier voicemail.conf à la suite des autres utilisateur
+  - <numero de post> => <mots de passe>, <nom de la zone> 
 ## Procédure en cas de départ d'un employé
 
-- Il suffit de supprimer les différentes configurations vue précédemment étant relier à cet utilisateur  
-- Supprimé les différents liens et chemins reliés à cet utilisateur 
+- Dans le fichier user.conf, cherchez l'utilisateur aillant quitté l'entreprise et enlever les différentes lignes de configuration correspondant au poste de l'employé.
+- Dans le fichier voicemail.conf, supprimez la boite vocal de l'employé et vérifier bien que dans le dossier '/var/spool/asterisk/voicemail/<zone de travail>/<numero de post>' en accord avec le RGPD 
+- Dans le fichier extensions.conf, enlevez toute les routes vers et venant du poste de l'employé parti 
 
 # Troubleshooting
 
@@ -59,6 +64,16 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 ### Vérifier les différents logs 
 - `/var/log/asterisk` pour consulter les log généraux
 - `/var/log/asterisk/cdr-csv` pour les logs des erreurs rencontré   
+
+### Vérifier les utilisateur connecté 
+- Pour obtenir la liste des utilisateurs connecté utilisez : 
+- `sip show peers`
+- Cette commande renvoie un tableau avec une liste des employé connecté avec les information tel que 
+   - son poste 
+   - son adresse IP 
+   - son état 
+   - la latence 
+- on peut également préciser si on veut un utilisateur particulier : `sip show peers <compte SIP>`
 
 ## Erreurs fréquentes
 
