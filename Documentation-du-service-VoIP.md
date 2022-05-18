@@ -24,7 +24,7 @@ Ils sont organisés de la manière suivante :
 
 ## Procédure en cas d'ajout d'un nouvel utilisateur
 
-- Dans le dossier user : 
+- Dans le fichier user : 
   - ```
     [numero de poste]
     username = <name>
@@ -38,7 +38,7 @@ Ils sont organisés de la manière suivante :
     transfer = yes
     mailbox = <numero>
   - voir exemple dans le [fichier de config](https://github.com/TommyRiquet/Projet-Admin-II/blob/main/DMZ/VOIP/config/users.conf)
-- Dans le dossier extensions : 
+- Dans le fichier extensions : 
   - précisé étape par étape les différentes actions qui seront effectuer 
   - ```
     exten => 50,1,Answer (décrocher)
@@ -46,7 +46,7 @@ Ils sont organisés de la manière suivante :
     ...
     exten => 50,n,Hangup (raccrocher)
   - Voir exemple dans le [fichier de config](https://github.com/TommyRiquet/Projet-Admin-II/blob/main/DMZ/VOIP/config/extensions.conf)
-- Dans le dossier voicemail : 
+- Dans le fichier voicemail : 
   - Rajouter finalement la boite vocale du nouvel utilisateur dans le fichier voicemail.conf à la suite des autres utilisateur
   - `<numero de post> => <mots de passe>, <nom de la zone>`
 ## Procédure en cas de départ d'un employé
