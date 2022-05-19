@@ -11,7 +11,7 @@ Ils seraient organisés de la manière suivante :
 Chacun de ces services serait organisé respectivement comme suite : 
 
 - Postfix : 
-  - main.cf 
+  - main.cf c'est le fichier contenant les élément de base de Postfix 
   - master.cf 
   - mysql-virtual-alias-maps.cf
   - mysql-virtual-email2email.cf  
