@@ -12,19 +12,17 @@ Chacun de ces services serait organisé respectivement comme suite :
 
 - Postfix : 
   - main.cf c'est le fichier contenant les élément de base de Postfix 
-  - master.cf 
-  - mysql-virtual-alias-maps.cf
-  - mysql-virtual-email2email.cf  
-  - mysql-virtual-mailbox-domains.cf     
-  - mysql-virtual-mailbox-maps.cf
+  - master.cf c'est le fichier permet de configurer les différents méthode de livraison de mail
+  - mysql-virtual-mailbox-domains.cf ce fichier permet à Postfix de faire des requêtes vers la DB 
+  - mysql-virtual-mailbox-maps.cf ce fichier permet a Postfix de récupérer des adresses mail 
 
 - Dovecot : 
-  - dovecot.conf
-  - dovecot-sql.conf.ext
-  - conf.d
+  - dovecot.conf c'est le fichier comprenant les éléments principaux de Dovecot 
+  - dovecot-sql.conf.ext c'est le fichier contenant les information pour ce connecter à la DB 
+  - conf.d c'est un dossier contenant de fichier permettant de définir les protocoles utilisés, l'utilisation de SSL, les liens Dovecot -> Postfix  
 
 - DB : 
-  - user.sql
+  - user.sql c'est un fichier SQL contenant la liste des utilisateur du service mail 
 
 # Maintenance
 
@@ -34,13 +32,14 @@ Chacun de ces services serait organisé respectivement comme suite :
  - `sudo apt-get update Dovecot` permet de mettre à jour Dovecot
 
 ## Procédure en cas d'ajout d'un nouvel utilisateur
+- Dans le fichier user.sql rajouter les lignes suivante
 
  - ```     
    INSERT INTO "mail"."user" ("id", "name", "pssword", "domain")
    VALUES 
    (6, exemple@woodytoys.be, PASSWORD('exemple'), woodytoys.be)
 ## Procédure en cas de départ d'un employé
-
+- Dans le fichier user.sql rajouter les lignes suivante
  - ```
    DELETE FROM "mail"."user"
    WHERE name = exemple@woodytoys.be
@@ -57,15 +56,12 @@ En fonction du service, différente commande sont à écrire :
   - `dig mail.l2-7.ephec-ti.be`
 - tester la configuration Dovecot : 
   - `dicker exec -it <conteneur> /bin/bash`
-  - `dovecot -a`
-  - `dovecot -n`
+  - `dovecot -a` 
+  - `dovecot -n` permettent de vérifier les options de configuration 
 - tester Postfix : 
   - `docker exec -it <conteneur> /bin/bash`
-  - `#mailq`
-- tester SMTP : 
-  - `docker exec -it <conteneur> /bin/bash`
-  - `netstat -ant | grep <port>`
-
+  - `#mailq` permet d'afficher la liste des mails en attente 
+  - `netstat -ant | grep <port>` vérification de la connexion sur le port 
 ## Erreurs fréquentes
 
 - Mauvaise configuration du firewall qui bloque certains mails
