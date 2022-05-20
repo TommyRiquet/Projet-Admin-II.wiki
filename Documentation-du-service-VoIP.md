@@ -91,8 +91,8 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 
 ## Erreurs fréquentes
 
-- Mauvaise ouverture du port 5060
-- Problème de conflit d'adressage dans les adresses SIP utilisateurs
+- Mauvaise ouverture du port 5060 => il faut ouvrir le port 5060 en tcp et udp 
+- Problème de conflit d'adressage dans les adresses SIP utilisateurs => supprimé 
 
 
 
