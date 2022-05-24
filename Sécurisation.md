@@ -11,15 +11,44 @@ C'est le principe de surcharger le système afin qu'il ne réponde plus correcte
 Le but étant de s'insérer dans la communication entre un client et un serveur. Il existe différents types de MitM :
 - Le détournement de session :  
 Le principe est de substituer l'adresse IP du client afin que le serveur pence communiqués avec son client de confiance, mais en réalité, il communique avec un ordinateur malveillant.
+- l'usurpation d'IP :  
+L'attaquant envoie au système des communication afin de convaincre celui-ci qu'il est un utilisateur fiable pour accéder aux données. L'usurpateur envoie un paquet avec l'IP d'un utilisateur connu et fiable à la place de la sienne.
+- Relecture :
+L'attaquant ayant intercepté et enregistré une ancienne conversation qu'il a intercepté au préalable peut essayer de les réutiliser plus tard afin de se faire passer pour quelqu'un.
 
-## Contre-mesures contrant les risques identifiés
+## Contre-mesures contrant les risques identifiés et justificatif 
+- contre mesure face au brute force et DoS : 
+  - changer le port ssh par default ce qui permet d'éviter les bots qui attaque automatiquement les ports par default 
+  - configurer Fail2ban qui permet de blacklister les IP qui voudraient forcer l'entrée dans le VPS 
+  - installer un pare-feu affin de filtrer les utilisateurs qui veulent interagir avec le réseau
+  - utiliser des mot de passe compliquer pour cela il est conseillé d'utiliser des majuscules, des caractères spéciaux et des mots/phrase de passe le plus long possible. Eviter aussi d'utiliser plusieurs fois le même mot de passe pour plusieurs services
 
-## Choix des contre-mesures et justification. 
+- contre mesure face au Drive by Download :   
+Afin d'éviter ce genre d'attaque il faut éviter l'installation abusive de différent plug-in qui augmenterais les failles du système. Il est également conseillé de maintenir tous les systèmes d'exploitation à jour sur chaque serveur.
 
-## Identification des risques résiduels (non-couverts par des contre-mesures)
 
-
-# Contre-mesures mises en place
-
-Liste des contre-mesures réellement mises en place sur les VPS et leur configuration (Fail2Ban, Firewall etc.) + état des lieux de leur fonctionnement.  
-
+## Contre-mesures mises en place
+### SSH
+nous avons mis en place une connexion via ssh sur nos VPS avec l'impossibilité de se connecté par mot de passe par la suite 
+- générer les clés    
+`ssh-keygen`
+- copier votre clé   
+`ssh-copy-id -i ~/.ssh/id_rsa.pub <user>@<ip user>`
+- désactiver l'authentification par mots de passe en modifiant la ligne suivante dans /etc/ssh/sshd_config   
+`PasswordAuthentication no`
+- redémarrer enfin le service ssh
+`sudo service sshd restart`
+### Fail2Ban
+Pour contrer et bloquer des personnes ayant effectuer un trop grand nombre de tentative de mot de passe, nous utilisons Fail2ban qui permet de black lister les IP ayant échouer trop de fois à la connexion 
+- le service s'instale et s'active comme ca :  
+  
+   ```
+   sudo apt install fail2ban
+   service start fail2ban
+### Parfeu 
+Pour filtrer l'accès on a installé un Parfeu grâce à ufw
+- le service s'active dès son installation avec :  
+   
+   ```
+   sudo apt install ufw
+   service ufw start
