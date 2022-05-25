@@ -38,7 +38,7 @@ nous avons mis en place une connexion via ssh sur nos VPS avec l'impossibilité 
 `ssh-copy-id -i ~/.ssh/id_rsa.pub <user>@<ip user>`
 - désactiver l'authentification par mots de passe en modifiant la ligne suivante dans /etc/ssh/sshd_config   
 `PasswordAuthentication no`
-- redémarrer enfin le service ssh
+- redémarrer enfin le service ssh   
 `sudo service sshd restart`
 ### Fail2Ban
 Pour contrer et bloquer des personnes ayant effectuer un trop grand nombre de tentative de mot de passe, nous utilisons Fail2ban qui permet de black lister les IP ayant échouer trop de fois à la connexion 
