@@ -26,6 +26,8 @@ L'attaquant ayant intercepté et enregistré une ancienne conversation qu'il a i
 - contre mesure face au Drive by Download :   
 Afin d'éviter ce genre d'attaque il faut éviter l'installation abusive de différent plug-in qui augmenterais les failles du système. Il est également conseillé de maintenir tous les systèmes d'exploitation à jour sur chaque serveur.
 
+- contre-mesure face à l'attaque de l'homme du milieu :   
+Étant donné que le chiffrement et les certificats numériques offrent une sécurisation suffisante contre ce genre d'attaque, permettant de garder l'intégrité des communications ainsi que leurs confidentialités. Il est malgré tout possible de se faire attaquer si l'attaquant injecte directement l'attaque au cœur du système rendant vain le chiffrement de la communication.
 
 ## Contre-mesures mises en place
 ### SSH
