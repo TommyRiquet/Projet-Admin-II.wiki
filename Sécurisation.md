@@ -34,7 +34,7 @@ Afin d'éviter ce genre d'attaque, il faut éviter l'installation abusive de dif
 
 ## Contre-mesures mises en place
 ### SSH
-nous avons mis en place une connexion via ssh sur nos VPS avec l'impossibilité de se connecté par mot de passe par la suite 
+Nous avons mis en place une connexion via ssh sur nos VPS avec l'impossibilité de se connecter par mot de passe par la suite. 
 - générer les clés    
 `ssh-keygen`
 - copier votre clé   
@@ -44,14 +44,14 @@ nous avons mis en place une connexion via ssh sur nos VPS avec l'impossibilité 
 - redémarrer enfin le service ssh   
 `sudo service sshd restart`
 ### SSH root 
-Dans le fichier de configuration /etc/ssh/sshd_config nous avons désactivé les permission root    
+Dans le fichier de configuration /etc/ssh/sshd_config nous avons désactivé les permissions root    
 - `PermitRootLogin no`  
 
 Relancer ensuite le service ssh grâce à : 
 - `systemctl restart sshd`
 ### Fail2Ban
-Pour contrer et bloquer des personnes ayant effectuer un trop grand nombre de tentative de mot de passe, nous utilisons Fail2ban qui permet de black lister les IP ayant échouer trop de fois à la connexion 
-- le service s'instale et s'active comme ca :  
+Pour contrer et bloquer des personnes ayant effectué un trop grand nombre de tentatives de mot de passe, nous utilisons Fail2ban qui permet de black-lister les IP ayant échoué trop de fois à la connexion. 
+- le service s'instale et s'active comme ça :  
   
    ```
    sudo apt install fail2ban
@@ -77,7 +77,7 @@ Pour filtrer l'accès on a installé un Parfeu grâce à ufw
     ```
     sudo apt install ufw
     service ufw start
-- Nous utilisons dans le cadre de notre projet les configuration de base du service ufw. Normalement toute les configurations de base sont correcte mais il faut tout de même vérifier le fichier /etc/default/ufw au cas ou il y aurait eu un problème. Dans ce fichier vérifier l'IPv6 ainsi que les paramètre DEFAULT.
+- Nous utilisons dans le cadre de notre projet les configurations de base du service ufw. Normalement, toutes les configurations de base sont correctes, mais il faut tout de même vérifier le fichier /etc/default/ufw au cas où il y aurait eu un problème. Dans ce fichier vérifier l'IPv6 ainsi que les paramètres DEFAULT.
     ```
      IPV6=yes
      DEFAULT_INPUT_POLICY="DROP"
