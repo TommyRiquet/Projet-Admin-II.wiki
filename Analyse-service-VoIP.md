@@ -37,6 +37,7 @@ Après une analyse approfondie des différentes options qui s'offraient à nous,
 ## Schéma du réseau WoodyToys
 
 [Schema reseau](https://github.com/TommyRiquet/Projet-Admin-II/wiki/Sch%C3%A9ma-WoodyToys)
+![Untitled Diagram (version 34)](https://user-images.githubusercontent.com/71312500/165514822-d9fbaa3a-f0f5-4182-b11a-c10a938e6da4.jpg)
 
 Présenter et justifier l'agencement des éléments de ce service spécifique dans le schéma réseau global de l'infrastructure telle qu'elle pourrait être déployée dans l'entreprise.  
 
