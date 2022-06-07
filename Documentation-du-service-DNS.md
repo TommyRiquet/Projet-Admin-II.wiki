@@ -1,6 +1,6 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service A se trouvent ici (lien vers le répertoire github correspondant). 
+Les fichiers de configuration du service DNS se trouvent ici ([fichiers de config](https://github.com/TommyRiquet/Projet-Admin-II/tree/main/DMZ/DNS/config)). 
 
 Ils ont organisés de la manière suivante : 
 
