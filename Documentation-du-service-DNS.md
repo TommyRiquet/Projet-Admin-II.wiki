@@ -32,6 +32,8 @@ Ils ont organisés de la manière suivante :
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
 - Procédure de test 1 : nslookup <nom de domaine>
+![image](https://user-images.githubusercontent.com/62942458/172429519-b5f6afdc-467c-494c-8927-f4922f0ad779.png)
+
 - Procédure de test 2 : dig [server] [name] [type]
 
 ## Erreurs fréquentes
