@@ -81,6 +81,6 @@ En externe :
 - [ ] Le directeur, la secrétaire, les services commerciaux et les comptables doivent pouvoir joindre l'extérieur.
 
 ## Sources
-* [^1] Asterisk (logiciel) — Wikipédia. (2020). Retrieved 17 May 2022, from https://fr.wikipedia.org/wiki/Asterisk_(logiciel)  
-* [^2]Issabel - Wikipedia. (2022). Retrieved 17 May 2022, from https://en.wikipedia.org/wiki/Issabel  
-* [^3]3CX - Wikipedia. (2022). Retrieved 17 May 2022, from https://en.wikipedia.org/wiki/3CX  
+* [^1] Asterisk (logiciel) — Wikipédia. (2020). Retrieved 17 May 2022, from https://fr.wikipedia.org/w/index.php?title=Asterisk_(logiciel)&oldid=182606094  
+* [^2]Issabel - Wikipedia. (2022). Retrieved 17 May 2022, from https://en.wikipedia.org/w/index.php?title=Issabel&oldid=1041104758
+* [^3]3CX - Wikipedia. (2022). Retrieved 17 May 2022, from https://en.wikipedia.org/w/index.php?title=3CX&oldid=1071529188 
