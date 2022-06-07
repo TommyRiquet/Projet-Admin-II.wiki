@@ -15,7 +15,7 @@ Ils ont organisés de la manière suivante :
 
 ### hors de docker :
  * mettre a jour le package de bind avec la commande :`sudo apt update && sudo apt upgrade bind9`
- * redemarer le service avec la commande :`sudo service bind9 restart`
+ * redémarrer le service avec la commande :`sudo service bind9 restart`
 
 
 ## Procédure en cas d'ajout d'un record
@@ -23,7 +23,7 @@ Ils ont organisés de la manière suivante :
   ajouter le record dans le fichier DNS/conf/db.l2-7.ephec-ti.be et recrée l'image puis relancer le container 
 ### hors de docker :
  * ajouter le record dans le fichier /etc/bind/db.l2-7.ephec-ti.be 
- * redemarer le service avec la commande :`sudo service bind9 restart`
+ * redémarrer le service avec la commande :`sudo service bind9 restart`
 
 # Troubleshooting
 
@@ -31,15 +31,24 @@ Ils ont organisés de la manière suivante :
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
-- Procédure de test 1 : nslookup <nom de domaine>
-![image](https://user-images.githubusercontent.com/62942458/172429519-b5f6afdc-467c-494c-8927-f4922f0ad779.png)
+- Procédure de test 1 : `nslookup <nom de domaine>`  
 
-- Procédure de test 2 : dig [server] [name] [type]
+![image](https://user-images.githubusercontent.com/62942458/172429519-b5f6afdc-467c-494c-8927-f4922f0ad779.png)  
+l'adresse renvoyée doit correspondre a l'adresse publique du dns
+
+- Procédure de test 2 : `dig [server] [name] [type]`  
+
+![image](https://user-images.githubusercontent.com/62942458/172430543-9b38fae0-9439-40e3-93c6-8d899d7a2f1b.png)  
+L'adresse renvoyée doit correspondre a celle du serveur . si elle ne correspond pas le record est probablement mauvais. 
+Si il n'y a pas de réponse le serveur n'est alors pas joignable 
 
 ## Erreurs fréquentes
 
-- Oubli de la configuration des ports UDP => le service n'est pas joignable
-- Mauvais mapping de port a l'execution du container  => le service n'est pas joignable
+- Oubli de la configuration des ports UDP => le service n'est pas joignable  
+  `ufw status` vérifier l'état du firewall . Le port 53 doit être ouvert en TCP et UDP 
+- Mauvais mapping de port a l'exécution du container  => le service n'est pas joignable  
+  `docker ps` => doit afficher que le port 53 du conteneur est mapper au port 53 de l'hôte
+
 
 
 
