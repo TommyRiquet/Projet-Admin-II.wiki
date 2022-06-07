@@ -1,10 +1,8 @@
 # Modélisation du réseau
 
-Explication de comment le réseau WoodyToys est mis en place sur le prototype : Quel service sur quel VPS?  Pourquoi ? Comment les subnets sont représentés?  Quelles limitations existent au niveau du prototype? etc. 
+le réseau Woodytoys est mis en place sur un seul vps , les différentes zones sont crée grâce a des réseaux docker. 
 
 # Schéma du prototype
-
-Affichage et explication du schéma du prototype et de son adressage. 
 
 
 
