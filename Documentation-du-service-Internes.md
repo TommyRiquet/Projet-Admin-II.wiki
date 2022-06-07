@@ -1,31 +1,20 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service A se trouvent ici (lien vers le répertoire github correspondant). 
+Les fichiers de configuration du service Service interne se trouvent [ici](https://github.com/TommyRiquet/Projet-Admin-II/tree/main/service%20interne). 
 
 Ils ont organisés de la manière suivante : 
 
-- Les utilisateurs sont définis dans le fichier xxx.cfg
-- Le service principal est configuré dans le fichier yyy.cfg
-- ... 
-- ... 
+- Les record interne sont définis dans le fichier ./SOA interne/db.internl2-7.ephec-ti.be
 
 # Maintenance
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
+### via docker :
+ * recrée l'image et relancer le service
 
-<Liste des commandes avec explication de chaque étape>
-
-## Procédure en cas d'ajout d'un nouvel utilisateur
-
-<Liste des commandes avec explication de chaque étape>
-
-## Procédure en cas de départ d'un employé
-
-<Liste des commandes avec explication de chaque étape>
-
-## Procédure en cas d'ajout d'une nouvelle page web
-
-<Liste des commandes avec explication de chaque étape>
+### hors de docker :
+ * mettre a jour le package de bind avec la commande :`sudo apt update && sudo apt upgrade bind9`
+ * redémarrer le service avec la commande :`sudo service bind9 restart`
 
 # Troubleshooting
 
@@ -33,15 +22,11 @@ Ils ont organisés de la manière suivante :
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
-- Logs : Fichiers /X/Y/logs.log
-- Procédure de test 1 : Taper la commande "...." pour tester la joignabilité du service.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
-- Procédure de test 2 : Taper la commande "...." pour tester si le service répond XX à une requête YY.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
+voir doc dns 
 
 ## Erreurs fréquentes
 
-- Oubli de la configuration des ports UDP => le service n'est pas joignable
-- Permissions incorrectes sur le fichier XXX  => La page demandée ne s'affiche pas
-- ... 
+voir doc dns 
 
 
 
