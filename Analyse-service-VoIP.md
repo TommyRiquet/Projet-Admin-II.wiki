@@ -14,13 +14,13 @@ Statut de l'étape : En cours
 
 ## Identification et comparaison des solutions possibles
 
-* ### Issabel  
+* ### Issabel  [^2]
 Issabel est un logiciel de VOIP opensource qui offre une interface web afin de faciliter la configuration. Il est basé sur Asterisk et offre un nombre de fonctionnalités suplémentaires, comme les messages instantannés et un service d'email.
 
-* ### asterisk
+* ### asterisk [^1]
 Logiciel Libre utilisé par un grand nombre d'entreprises, possède entre autres des fonctionnalité de messagerie vocale, de files d'attente et de redistribution d'appel. Grâce à sa nature modulaire, il est simple de lui ajouter des modules supplémentaires, comme celui pour la vidéoconference par exemple. De plus, si le module désiré ne convient pas, il est toujours possible de recompiler les sources.
 
-* ### 3CX  
+* ### 3CX  [^3]
 3CX est un logiciel propriétaire et payant. Il propose toutes les fontionnalités standardes d'un logiciel de VOIP et offre également une très bonne intégration avec des CRM. Malgré la nature payante du produit, une période d'essai d'un an gratuite est disponible. Les serveur 3CX sont compatibles à la fois avec Linux et avec Windows.
 
 
@@ -81,6 +81,6 @@ En externe :
 - [ ] Le directeur, la secrétaire, les services commerciaux et les comptables doivent pouvoir joindre l'extérieur.
 
 ## Sources
-Asterisk (logiciel) — Wikipédia. (2020). Retrieved 17 May 2022, from https://fr.wikipedia.org/wiki/Asterisk_(logiciel)  
-Issabel - Wikipedia. (2022). Retrieved 17 May 2022, from https://en.wikipedia.org/wiki/Issabel  
-3CX - Wikipedia. (2022). Retrieved 17 May 2022, from https://en.wikipedia.org/wiki/3CX  
+* [^1] Asterisk (logiciel) — Wikipédia. (2020). Retrieved 17 May 2022, from https://fr.wikipedia.org/wiki/Asterisk_(logiciel)  
+* [^2]Issabel - Wikipedia. (2022). Retrieved 17 May 2022, from https://en.wikipedia.org/wiki/Issabel  
+* [^3]3CX - Wikipedia. (2022). Retrieved 17 May 2022, from https://en.wikipedia.org/wiki/3CX  
