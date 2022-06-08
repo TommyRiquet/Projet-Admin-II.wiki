@@ -49,7 +49,12 @@ Chacun de ces services serait organisé respectivement comme suite :
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
-- Vérifiez tout d'abord les logs dans le fichier /var/log
+- Vérifiez tout d'abord les logs dans le fichier /var/log  
+  - /mail.info pour consulter les détail des différents messages
+     - `postsuper -d queue_id` pour supprimer le message de l'id mentionner
+     - `postsuper -d ALL` pour supprimer toute la file d'attente 
+  - /dovecot.log pour consulter les détails de dovecot 
+
 En fonction du service, différente commande sont à écrire : 
 - tester les sous-domaines : 
   - `dig smtp.l2-7.ephec.ti.be`
@@ -60,8 +65,9 @@ En fonction du service, différente commande sont à écrire :
   - `dovecot -n` permettent de vérifier les options de configuration 
 - tester Postfix : 
   - `docker exec -it <conteneur> /bin/bash`
-  - `#mailq` permet d'afficher la liste des mails en attente 
   - `netstat -ant | grep <port>` vérification de la connexion sur le port 
+  - `#mailq` permet d'afficher la liste des mails en attente 
+  - `/usr/bin/mailq` permet de consulter les statuts des massages 
 ## Erreurs fréquentes
 
 - Mauvaise configuration du firewall qui bloque certains mails
