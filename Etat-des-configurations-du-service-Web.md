@@ -13,4 +13,8 @@ Voici les fonctionnalités qui fonctionnent :
 Ne fonctionne pas : 
 
 Comment vérifier ?:
+
+https://user-images.githubusercontent.com/62942458/172597582-87c712a3-e87b-480f-8eb6-93579d94091f.mp4
+
+
 Ouvrir la page web www.woodytoys.louisdewilde.be ou b2b.woodytoys.louisdewilde.be 
