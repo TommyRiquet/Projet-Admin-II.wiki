@@ -53,7 +53,7 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 
 - Vérifiez tout d'abord les logs dans le fichier /var/log  
   - /mail.info pour consulter les détail des différents messages
-     - `postsuper -d queue_id` pour supprimer le message de l'id mentionner
+     - `postsuper -d queue_id` pour supprimer le message avec l'id mentionner
      - `postsuper -d ALL` pour supprimer toute la file d'attente 
   - /dovecot.log pour consulter les détails de dovecot 
 
@@ -61,7 +61,7 @@ En fonction du service, différente commande sont à écrire :
 - tester les sous-domaines avec dig nous permet de récupérer les enregistrements DNS : 
   - `dig smtp.l2-7.ephec.ti.be`
   - `dig mail.l2-7.ephec-ti.be`
-  - `dig <nom de domaine> MX` avec l'option MX on obtient les information concernant les échange de mail 
+  - `dig <nom de domaine> MX` avec l'option MX, on obtient les informations concernant les échanges de mails 
 - tester la configuration Dovecot : 
   - `docker exec -it <conteneur> /bin/bash`
   - `dovecot -a` et `dovecot -n` permettent de vérifier les options de configuration 
@@ -72,8 +72,9 @@ En fonction du service, différente commande sont à écrire :
   - `/usr/bin/mailq` permet de consulter les statuts des massages 
 ## Erreurs fréquentes
 
-- Mauvaise configuration du firewall qui bloque certains mails => vérifier dans la configuration ufw que les permissions accorder aux mails soient correctes  
-- La cache de la mailbox est plaine => si dans les logs on remarque un trop grand nombres de mail en attente et que ca n'évolue pas on peux utiliser les commandes `postsuper -d` décrite plus haut pour supprimer les mails problématique 
+- Mauvaise configuration du firewall qui bloque certains mails => vérifier dans la configuration ufw que les permissions accorder aux mails soient correctes
+- La cache de la mailbox est plaine => si dans les logs on remarque un trop grand nombre de mails en attente et que ça n'évolue pas on peut utiliser les commandes `postsuper -d` décrite plus haut pour supprimer les mails problématiques 
+
 
 
 
