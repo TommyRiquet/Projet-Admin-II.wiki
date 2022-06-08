@@ -45,7 +45,7 @@ Nous avons mis en place une connexion via ssh sur nos VPS avec l'impossibilité 
 `sudo service sshd restart`
 ### SSH root 
 Dans le fichier de configuration /etc/ssh/sshd_config nous avons désactivé les permissions root    
-- `PermitRootLogin no`  
+- `PermitRootLogin no` uniquement quand toute les configuration fonctionne.
 
 Relancer ensuite le service ssh grâce à : 
 - `systemctl restart sshd`
