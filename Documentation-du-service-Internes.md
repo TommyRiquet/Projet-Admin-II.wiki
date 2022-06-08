@@ -1,19 +1,19 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service Service interne se trouvent [ici](https://github.com/TommyRiquet/Projet-Admin-II/tree/main/service%20interne). 
+Les fichiers de configuration du service "Service interne" se trouvent [ici](https://github.com/TommyRiquet/Projet-Admin-II/tree/main/service%20interne). 
 
-Ils ont organisés de la manière suivante : 
+Ils sont organisés de la manière suivante : 
 
-- Les record interne sont définis dans le fichier ./SOA interne/db.internl2-7.ephec-ti.be
+- Les records interne sont définis dans le fichier ./SOA interne/db.internl2-7.ephec-ti.be
 
 # Maintenance
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 ### via docker :
- * recrée l'image et relancer le service
+ * recréer l'image et relancer le service
 
 ### hors de docker :
- * mettre a jour le package de bind avec la commande :`sudo apt update && sudo apt upgrade bind9`
+ * mettre à jour le package de bind avec la commande :`sudo apt update && sudo apt upgrade bind9`
  * redémarrer le service avec la commande :`sudo service bind9 restart`
 
 # Troubleshooting
@@ -22,11 +22,11 @@ Ils ont organisés de la manière suivante :
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
-voir doc dns 
+voir documentation DNS 
 
 ## Erreurs fréquentes
 
-voir doc dns 
+voir documentation DNS 
 
 
 
