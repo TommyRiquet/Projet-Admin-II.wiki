@@ -1,7 +1,52 @@
-* Identification des risques
+# Les Risques
+* Attaque par déni de service ou déni de service distribuer
+Une attaque par déni de service a pour but de surcharger de fausse requête une infrastructure affin de la rendre indisponible pour le real clients 
+* Injection SQL
+Une attaque par injection SQL vise a introduire du code malicieux dans une requête lier a la base de donnée pour exécuter ce dernier sur la base de données 
+* Man in the middle
+Dans une attaque Man in the middle le pirate ce place entre le client et le serveur et relai les donnée tout en les lisant
 
-* Contre-mesures contrant les risques identifiés
+# Contre-mesures contrant les risques identifiés
 
-* Choix des contre-mesures et justification.
+## Injection SQL
+Il suffit simplement de formater toute les donnée entrée par des utilisateur en temps que chaine de caractère pour qu'elle ne soit pas interprétée par la DB.  
+Dans notre cas PDO s'en charge grâce a ces lignes de code:
+``` 
+$sql ="INSERT INTO Produits(nomProduit, prodPrix) VALUES (?, ?)";
+$requete_insertion = $bdd -> prepare($sql);
+$requete_insertion-> bindParam("si",$_POST["nomDuProduit"],$_POST["prixDuProduit"]);
+$requete_insertion->execute();
+```  
+## Man in the middle 
+Pour ce protéger des attaque de ce type in suffit d'utiliser l'https au lieux de l'http
+Il faut tout d'abord ajouter le module SSL a apache : 
+`RUN a2enmod ssl`
+Pour cella on génère des certificats et des clés pour chaque site avec la commande:
+`sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout www.key -out www.crt`
 
-* Identification des risques résiduels (non-couverts par des contre-mesures)
+Il suffit alors de modifier les configuration en dupliquant le Virtual host.  
+Une fois dupliquer il suffit de changer le port de 80 a 443, d'activer SSL et d'ajouter l'emplacement des certificats grâce a ces lignes de code :
+```
+SSLEngine on
+SSLCertificateFile /etc/apache2/ssl/b2b/b2b.crt
+SSLCertificateKeyFile /etc/apache2/ssl/b2b/b2b.key
+```
+Pour une protection complète il suffit de rediriger les utilisateur en http vers l'https.   
+Cela est fait avec le module rewrite qui est installer avec la commande suivante : 
+`RUN a2enmod rewrite`.  
+Aux configurations des Virtual host en http on ajoute ensuite 
+```
+RewriteEngine on
+RewriteCond %{HTTPS} !=on
+RewriteRule ^/?(.*) https://%{SERVER_NAME}/$1 [R=301,L]
+
+<Directory /var/www/html/WoodyToys/b2b>
+      Options -Indexes +FollowSymLinks
+      # .htaccess config
+      AllowOverride All
+</Directory>
+
+``` 
+
+## Déni de service 
+Les attaque par déni de service (surtout distribuée) sont les plus compliquer a contrée c'est pour cela que nous allons utiliser un service de Cloudflare qui limitera le trafic sur notre site via une file d'attente. 
