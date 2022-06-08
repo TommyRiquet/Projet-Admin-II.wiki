@@ -38,11 +38,13 @@ Chacun de ces services serait organisé respectivement comme suite :
    INSERT INTO "mail"."user" ("id", "name", "pssword", "domain")
    VALUES 
    (6, exemple@woodytoys.be, PASSWORD('exemple'), woodytoys.be)
+- On exécute ensuite le fichier, si l'utilisateur existe déjà, rien ne ce passe sinon il est ajouter 
 ## Procédure en cas de départ d'un employé
 - Dans le fichier user.sql rajouter les lignes suivante
  - ```
    DELETE FROM "mail"."user"
    WHERE name = exemple@woodytoys.be
+- On exécute le fichier, si l'utilisateur à déjà été supprimé rien ne ce passe sinon il est supprimer ainsi que ses données.
 # Troubleshooting
 
 ## Procédures et collecte d'information
@@ -56,13 +58,13 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
   - /dovecot.log pour consulter les détails de dovecot 
 
 En fonction du service, différente commande sont à écrire : 
-- tester les sous-domaines : 
+- tester les sous-domaines avec dig nous permet de récupérer les enregistrements DNS : 
   - `dig smtp.l2-7.ephec.ti.be`
   - `dig mail.l2-7.ephec-ti.be`
+  - `dig <nom de domaine> MX` avec l'option MX on obtient les information concernant les échange de mail 
 - tester la configuration Dovecot : 
-  - `dicker exec -it <conteneur> /bin/bash`
-  - `dovecot -a` 
-  - `dovecot -n` permettent de vérifier les options de configuration 
+  - `docker exec -it <conteneur> /bin/bash`
+  - `dovecot -a` et `dovecot -n` permettent de vérifier les options de configuration 
 - tester Postfix : 
   - `docker exec -it <conteneur> /bin/bash`
   - `netstat -ant | grep <port>` vérification de la connexion sur le port 
@@ -70,9 +72,8 @@ En fonction du service, différente commande sont à écrire :
   - `/usr/bin/mailq` permet de consulter les statuts des massages 
 ## Erreurs fréquentes
 
-- Mauvaise configuration du firewall qui bloque certains mails
-- Vérifier que les ports utilisés pour relay et le retrait des mails soient up 
-- La cache de la mailbox est plaine 
+- Mauvaise configuration du firewall qui bloque certains mails => vérifier dans la configuration ufw que les permissions accorder aux mails soient correctes  
+- La cache de la mailbox est plaine => si dans les logs on remarque un trop grand nombres de mail en attente et que ca n'évolue pas on peux utiliser les commandes `postsuper -d` décrite plus haut pour supprimer les mails problématique 
 
 
 
