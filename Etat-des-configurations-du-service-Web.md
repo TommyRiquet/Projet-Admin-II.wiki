@@ -14,7 +14,10 @@ Ne fonctionne pas :
 
 Comment vérifier ?:
 
-https://user-images.githubusercontent.com/62942458/172597582-87c712a3-e87b-480f-8eb6-93579d94091f.mp4
+
+https://user-images.githubusercontent.com/62942458/172598162-0a55c6cd-e1e5-4f54-b0b4-1e97fcc078e4.mp4
+
+
 
 
 Ouvrir la page web www.woodytoys.louisdewilde.be ou b2b.woodytoys.louisdewilde.be 
