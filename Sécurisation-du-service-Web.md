@@ -12,10 +12,11 @@ Dans une attaque Man in the middle le pirate ce place entre le client et le serv
 Il suffit simplement de formater toute les donnée entrée par des utilisateur en temps que chaine de caractère pour qu'elle ne soit pas interprétée par la DB.  
 Dans notre cas PDO s'en charge grâce a ces lignes de code:
 ``` 
-$sql ="INSERT INTO Produits(nomProduit, prodPrix) VALUES (?, ?)";
-$requete_insertion = $bdd -> prepare($sql);
-$requete_insertion-> bindParam("si",$_POST["nomDuProduit"],$_POST["prixDuProduit"]);
-$requete_insertion->execute();
+$requete_insertion = $bdd -> prepare('INSERT INTO Produits(nomProduit, prodPrix) VALUES (:nomProduit_param, :prodPrix_param)');
+$requete_insertion->execute(array(
+			'nomProduit_param' => $_POST["nomDuProduit"],
+			'prodPrix_param' => $_POST["prixDuProduit"]
+		));
 ```  
 ## Man in the middle 
 Pour ce protéger des attaque de ce type in suffit d'utiliser l'https au lieux de l'http
