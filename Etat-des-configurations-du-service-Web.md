@@ -15,9 +15,6 @@ Ne fonctionne pas :
 Comment vérifier ?:
 
 
-https://user-images.githubusercontent.com/62942458/172598162-0a55c6cd-e1e5-4f54-b0b4-1e97fcc078e4.mp4
-
-
-
+une vidéo de démonstration est disponible https://github.com/TommyRiquet/Projet-Admin-II/blob/main/demo/demo_cofig_secu_webmp4.mp4
 
 Ouvrir la page web www.woodytoys.louisdewilde.be ou b2b.woodytoys.louisdewilde.be 
