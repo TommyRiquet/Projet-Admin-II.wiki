@@ -29,12 +29,14 @@ Nous avons divisé la configuration en 5 fichiers :
    - extensions.conf
    - voicemail.conf
    - users.conf  
-   - features.conf
-Les fichiers sip.conf et users.conf peuvent être fusionnés en un seul fichier sip.conf mais nous trouvons que cette manière est beaucoup plus clair.  
+   - features.conf  
+
+
+Les fichiers sip.conf et users.conf peuvent être fusionnés en un seul fichier sip.conf mais nous trouvons que cette manière est beaucoup plus clair.   
 Le fichier sip.conf contient les informations de base du service VoIP
 Le fichier extensions.conf contient le plan de numérotation du serveur
 Le fichier voicemail.conf contient des informations sur la configuration, ainsi que les différentes boite mail.  
-Le fichier users.conf contient les différents utilisateurs, avec leurs informations tel que leurs mots de passe, ou le lien vers leurs boites mail
+Le fichier users.conf contient les différents utilisateurs, avec leurs informations tel que leurs mots de passe, ou le lien vers leurs boites mail  
 Le fichier features.conf contient les différentes fonctionnalités ajouté à notre service VoIP (redirection)
 
 Nous avons décidé de ne pas modifier le fichier asterisk.conf car la configuration de base suffit à nos besoins.  
