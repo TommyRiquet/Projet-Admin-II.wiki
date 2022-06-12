@@ -13,7 +13,7 @@
 - Générer la KSK :   
 `dnssec-keygen -a RSAMD5 -f KSK -b 4096 -n ZONE l2-7.ephec-ti.be `
 - Générer la ZSK :   
-`dnssec-keygen -a RSAMD5 -f ZSK -b 4096 -n ZONE l2-7.ephec-ti.be `  
+`dnssec-keygen -a RSAMD5 -b 4096 -n ZONE l2-7.ephec-ti.be `  
 - Importer les clés dans le fichier de zone :  
 ```
 $INCLUDE "/etc/bind/keys/l2-7.ephec-ti.be.zsk.key" ;
