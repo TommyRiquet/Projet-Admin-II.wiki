@@ -48,5 +48,59 @@ Pour finir il faut donner a fail2ban l'acces au log du service pour qu'il puisse
 
 ## Snifing des communication:
 
+### Risques: 
+   un attaquant pourais intecepter un appel et obtenir des information confidentielle
+
+### Contre-mesures:
+ pour contrer ces attaques nous allons chiffrer les communications.
+
+Pour cela il suffi d'activer le chiffrement dans le fichier `sip.conf`
+`
+tlsenable=yes
+tlsbindaddr=0.0.0.0
+tlscertfile=/etc/asterisk/keys/asterisk.pem
+tlscafile=/etc/asterisk/keys/ca.crt
+`
+il nous faut aussi générer des certificats pour cela nous utilisons un script fourni par Asterix  (http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-16-current.tar.gz)
+`./contrib/scripts/ast_tls_cert -C pbx.l2-7.ephec-ti.be -O "Woodytoys" -d /etc/asterisk/keys -b 2048`
+
+Une fois le TLS activé il nous faut aussi specifier le transport TLS pour les utilisateurs en ajoutant `transport=tls`
+`
+[compta]
+type=peer
+secret=COmpt4bilité ;ce mot de passe n'est pas securisé
+host=dynamic
+context=local
+dtmfmode=rfc2833
+disallow=all
+allow=g722
+transport=tls
+`
+
+Il nous faut aussi modifier le fichier sip.conf et y ajouter ces lignes a la section [general]
+`[general]
+... 
+context=bogus 
+allowguest=no 
+alwaysauthreject=yes 
+...`
+
+il faut aussi definir le contexte `bogus` comme vide pour empecher au attaquant de connaire les extention instalée et de crée des comptes anonymes.
+
+## Usurpation d'utilisatuer:
+### risque: 
+l'attaquant peu ce faire passer pour un employer de l'entreprise en prenant le controle d'un compte utilisateur. 
+### contre mesure : 
+Les compte utilisateur utilise des mots de passe fort et ces derniers sont changer regulierement. 
 
 
+
+
+# Sources 
+"Secure Calling Tutorial - Asterisk Project - Asterisk Project Wiki". Wiki.Asterisk.Org, 2022, https://wiki.asterisk.org/wiki/display/AST/Secure+Calling+Tutorial. Accessed 10 July 2022.
+
+"How To Protect SSH With Fail2ban On Ubuntu 14.04 | Digitalocean". Digitalocean.Com, 2022, https://www.digitalocean.com/community/tutorials/how-to-protect-ssh-with-fail2ban-on-ubuntu-14-04. Accessed 10 July 2022.
+
+"Install and configure Fail2ban with Docker" https://www.the-lazy-dev.com/en/install-fail2ban-with-docker/ Accessed 10 July 2022.
+
+"Sécurité Pour Asterisk - Telium". Telium, 2022, https://telium.io/fr/securite-pour-asterisk/. Accessed 10 July 2022.
