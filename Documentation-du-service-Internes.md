@@ -8,7 +8,7 @@ Ils sont organisés de la manière suivante :
 - Les Fichier de configuration de SMB ./service interne/server file/smb.conf
 
 
-#DNS (SOA et resolver)
+# DNS (SOA et resolver)
 # Maintenance
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 ### via docker :
@@ -40,7 +40,7 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
   Pour résoudre cela il suffit de faire écouter bind sur le port 53 en ajoutant cette ligne a la configuration : `listen-on port 53 { any; };`
 
 
-#Samba:
+# Samba:
 # Maintenance
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 ### via docker :
@@ -52,5 +52,5 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 
 # Troubleshooting
 ## Erreurs fréquentes
-*Le path vers le dossier partager n'est pas correct 
-*Les user n'ont pas les les autorisations pour accéder au fichiers
+* Le path vers le dossier partager n'est pas correct 
+* Les user n'ont pas les les autorisations pour accéder au fichiers
