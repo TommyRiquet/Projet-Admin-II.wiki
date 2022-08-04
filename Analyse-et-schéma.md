@@ -39,5 +39,7 @@ pour la zone utilisateur nous avons décidé d'attribuer un ensemble de sous ré
 
 # Schéma du prototype
 
-![Untitled Diagram (version 34)](https://user-images.githubusercontent.com/71312500/165514822-d9fbaa3a-f0f5-4182-b11a-c10a938e6da4.jpg)
+
+![Diagramme prototype drawio](https://user-images.githubusercontent.com/62942458/182823976-e4783885-6145-43d6-967e-8947b1bfad6c.png)
+
 
