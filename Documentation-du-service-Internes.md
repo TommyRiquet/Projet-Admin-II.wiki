@@ -4,8 +4,8 @@ Les fichiers de configuration du service "Service interne" se trouvent [ici](htt
 
 Ils sont organisés de la manière suivante : 
 
-- Les records interne sont définis dans le fichier ./SOA interne/db.internl2-7.ephec-ti.be
-- Les Fichier de configuration de SMB ./service interne/server file/smb.conf
+- Les records internes sont définis dans le fichier ./SOA interne/db.internl2-7.ephec-ti.be
+- Les fichiers de configuration de SMB ./service interne/server file/smb.conf
 
 
 # DNS (SOA et resolver)
@@ -15,13 +15,13 @@ Ils sont organisés de la manière suivante :
  * recréer l'image et relancer le service
 
 ### hors de docker :
- * mettre à jour le package de bind avec la commande :`sudo apt update && sudo apt upgrade bind9`
+ * mettre à jour le package de Bind avec la commande :`sudo apt update && sudo apt upgrade bind9`
  * redémarrer le service avec la commande :`sudo service bind9 restart`
 
-###Procedure d'ajoute de Ressource Record 
+### Procédure d'ajout de Ressource Record 
 
-* Il faut ajouter le recorde dans le fichier de zone (service interne/SOA interne/db.internl2-7.ephec-ti.be)
-* `www IN A 192.168.3.3` Le `IN` spécifiant le type d'enregistrement DNS. Le A spécifie que le Ressource Record pointe vers une addresse IPv4 qui est celle spécifié juste après.
+* Il faut ajouter le record dans le fichier de zone (service interne/SOA interne/db.internl2-7.ephec-ti.be)
+* `www IN A 192.168.3.3` Le `IN` spécifiant le type d'enregistrement DNS. Le A spécifie que le Ressource Record pointe vers une adresse IPv4 qui est celle spécifiée juste après.
 
 
 # Troubleshooting
@@ -37,7 +37,7 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 ## Erreurs fréquentes
 
 * Oublier de rendre visible le service , une erreur sera "connection timed out"
-  Pour résoudre cela il suffit de faire écouter bind sur le port 53 en ajoutant cette ligne a la configuration : `listen-on port 53 { any; };`
+  Pour résoudre cela il suffit de faire écouter Bind sur le port 53 en ajoutant cette ligne a la configuration : `listen-on port 53 { any; };`
 
 
 # Samba:
@@ -53,4 +53,4 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 # Troubleshooting
 ## Erreurs fréquentes
 * Le path vers le dossier partager n'est pas correct 
-* Les user n'ont pas les les autorisations pour accéder au fichiers
+* Les utilisateurs et groupes n'ont pas les autorisations pour accéder au fichiers
