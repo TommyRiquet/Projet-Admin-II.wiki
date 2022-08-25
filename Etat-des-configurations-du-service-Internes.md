@@ -15,7 +15,11 @@ Voici les fonctionnalités qui fonctionnent :
         listen-on-v6 { any; };
         // Accept queries from those sources
         allow-query {
-                any;
+                172.17.0.4;
+                172.17.0.5;
+                172.17.0.6;
+                172.17.0.7;
+                172.17.0.8;
         };
 
         // SOA do not accept recursive requests
@@ -51,12 +55,25 @@ Voici les fonctionnalités qui fonctionnent :
      @           IN      NS      ns.l2-7.ephec-ti.be.
                 MX      10      mail
             
-     ns              IN      A        176.96.231.192
-     resolv          IN      A        176.96.231.192
-     file            IN      A        176.96.231.192
-     voip            IN      A        176.96.231.192
-     _sip._tcp	86400	IN	   SRV	  10	  100	  5060	  voip.internl2-7.ephec-ti.be.
-     _sip._udp	86400	IN	   SRV	  10	  100	  5060	  voip.internl2-7.ephec-ti.be.
+     ns              IN      A        172.17.0.5
+     resolv          IN      A        172.17.0.5
+     file            IN      A        172.17.0.5
+   - le fichier reverse
+   - ```
+     $ORIGIN 0.17.172.in-addr.arpa.
+     $TTL 86400
+     @               IN     SOA      ns.internl2-7.ephec-ti.be.     contact.l2-7.ephec-ti.be. (
+                                     2001062501 ; 
+                                     21600      ; 
+                                     3600       ; 
+                                     604800     ; 
+                                     86400 )    ; 
+
+     @       IN     NS         ns.internl2-7.ephec-ti.be. ;
+
+     7        PTR        resolv.intranet.ephec-ti.be.
+     5        PTR        ns.intranet.ephec-ti.be.
+     6        PTR        file.intranet.ephec-ti.be.
 
 - Ensuite le resolver : 
    - les options 
@@ -69,11 +86,19 @@ Voici les fonctionnalités qui fonctionnent :
         listen-on-v6 { any; };
         // Accept queries from those sources
         allow-query {
-                any;
+                172.17.0.4;
+                172.17.0.5;
+                172.17.0.6;
+                172.17.0.7;
+                172.17.0.8;
         };
 
        allow-recursion {
-           any;
+                172.17.0.4;
+                172.17.0.5;
+                172.17.0.6;
+                172.17.0.7;
+                172.17.0.8;
         };
         recursion yes;
         
