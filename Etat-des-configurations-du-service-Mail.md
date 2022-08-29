@@ -4,10 +4,7 @@ Toutes les fonctionnalités ont été configurées (cfr [lien vers la liste des 
 
 Voici les fonctionnalités qui fonctionnent : 
 
-- Fonctionnalité 1
-- Fonctionnalité 2
-- ... 
+- les utilisateurs peuvent connecter leurs clien au serveur mail
+- les utilisateurs sont capable de recevoir et d'envoyer des mail.
 
-Ne fonctionnent pas : 
 
-- Fonctionnalité X : Accès refusés aux clients internes.  Message de log : <..... >.  Pistes suivies : <........ >
