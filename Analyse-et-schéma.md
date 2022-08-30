@@ -41,8 +41,8 @@ pour la zone utilisateur nous avons décidé d'attribuer un ensemble de sous-ré
 ![shemaProto](https://user-images.githubusercontent.com/62942458/187392613-601c9445-6fab-4444-ad3c-cfc97b29709c.png)
 
 # Adéquation avec le réseau réel.
-Si ce prototype devait réelement être déployer dans une entreprise, les differents servises devraient être déplacé dans des machines virtuelle ou physique au lieus de docker et les postes de travail simulé remplacer par des postes réel.  
-Nous risquons aussi de devoir modifier certaine configuration pour tenir compte d'incompatibilité matierielle.  
-Simuler nos service nous donne l'avantage de na pas tennir compte deces incompatibilité. De plus il y aurra plus de postes pour les differents employer que simuler ici. 
+Si ce prototype devait réelement être déployer dans une entreprise, les differents servises devraient être déplacé dans des machines virtuelle ou physique au lieus de docker et les postes de travail simulé remplacer par des postes réel.     
+Nous risquons aussi de devoir modifier certaine configuration pour tenir compte d'incompatibilité matierielle.     
+Simuler nos service nous donne l'avantage de na pas tennir compte deces incompatibilité. De plus il y aurra plus de postes pour les differents employer que simuler ici.    
 Dans un cas concret il faut aussi moddifier le nom de dommaine et toute les reference qui y sont faite dans les configuration affin de le remplacer par celui de l'entreprise. Il faudra aussi regénérer les certificas SSL avec ce nouveau nom de dommaine.  
 
