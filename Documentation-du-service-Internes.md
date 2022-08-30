@@ -51,6 +51,16 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
  * redémarrer le service avec la commande :`sudo service samba restart`
 
 # Troubleshooting
+## Collecte d'information.
+Samba ne collecte par default pas de log mais ces derniérs peuvent être activé dans le fichier de configuration et ce trouve par default dans le fichier `/var/log/samba/`   
+Pour configurer les logs il faut ajouter ceci au fichier de configuration smb.conf:
+`log level = 3
+log file = /var/log/samba/log.%m
+max log size = 50`   
+`log level` indique le niveau d'erreur et sur quel classe les logs enregistrent.    
+`log file` indique l'emplacement des fichiers de logs generer par samba. Lors d'une connection samba generera un fichier de log par poste utilisateur en fonction du log level demander.    
+`max log size` indique en Ko la taile maximale des fichiers de logs.
+
 ## Erreurs fréquentes
 * Si lorsque le clien ce connecte au partage de fichier samba la connection échoue cela est probalement du a un path vers le dossier passager erroné. Ce path défini le nom du partage et si il n'est pas correct la connection ne peu se faire.    
 Pour corriger ce probleme il suffit simplement de vérifier que le chemin vers le dossier partager est correct dans les fichier de configuration et lors de la connection.
