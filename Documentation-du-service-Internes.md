@@ -56,4 +56,5 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 Pour corriger ce probleme il suffit simplement de vérifier que le chemin vers le dossier partager est correct dans les fichier de configuration et lors de la connection.
  
 * Si une fois la connection établie il est imposible de naviger, lire,écrire ou exécuter les ficher et les dossier dans le partage, il est fort probable que les utilisateurs et groupes n'ai pas les autorisations suffisante pour accéder au fichiers dans le filesystem.   
+Pour determiner si un utilisateur peu accedé a un dossier ou un ficher samba lit les droits de cet utilisateur dirrectement dans le filesystme linux. 
 Il suffit  de modifier les droits d'accès au dossier/fichier voulu affin de permettre l'accès à l'utilisateur. 
