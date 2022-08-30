@@ -52,5 +52,8 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 
 # Troubleshooting
 ## Erreurs fréquentes
-* Le path vers le dossier partager n'est pas correct 
-* Les utilisateurs et groupes n'ont pas les autorisations pour accéder au fichiers
+* Si lorsque le clien ce connecte au partage de fichier samba la connection échoue cela est probalement du a un path vers le dossier passager erroné. Ce path défini le nom du partage et si il n'est pas correct la connection ne peu se faire.    
+Pour corriger ce probleme il suffit simplement de vérifier que le chemin vers le dossier partager est correct dans les fichier de configuration et lors de la connection.
+ 
+* Si une fois la connection établie il est imposible de naviger, lire,écrire ou exécuter les ficher et les dossier dans le partage, il est fort probable que les utilisateurs et groupes n'ai pas les autorisations suffisante pour accéder au fichiers dans le filesystem.   
+Il suffit  de modifier les droits d'accès au dossier/fichier voulu affin de permettre l'accès à l'utilisateur. 
